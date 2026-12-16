@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the benchmark, cite this version. Report the model and evaluation split."
 title: "RateLens-Bench: Checking numbers and reasons in business explanations"
 type: dataset
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: "Salunke"
     given-names: "Pradeep"

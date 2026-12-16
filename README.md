@@ -6,6 +6,14 @@
 
 The dataset contains **450 synthetic records** and 900 paired statements. Hotels account for 360 records across five metrics and nine reason families. Retail, finance and transportation add 90 exploratory records. A separate set of **810 model-generated explanations** lets researchers study errors that were never injected.
 
+## Version 1.1.0 · Larger models and error analysis
+
+The [updated evaluation](supplement/README.md) preserves the original test set. It includes two judges given the same coded inputs as the rules, a 30B generator and extractor, [precision and recall](supplement/classes.csv), [risk–coverage curves](supplement/risk-coverage.png) and an [audit of the 87 original false alarms](supplement/false-alarms.csv).
+
+On 810 test statements, 30B extraction with a post-hoc reason boundary check gave **771 exact labels (95.2%)**, seven false alarms on 405 clean claims and 27 reviews. The same extractor without that check scored 85.6%. A control programmed for all six known sentence forms scored 97.4%, the best result here. The templates make this an easier problem than verifying unrestricted prose.
+
+Run `python3 -B -m unittest discover -s supplement -v` and `python3 -B supplement/analyze.py` for the new tables. The historical results below use the original v1.0.0 protocol. The supplementary audit separates presentation failures from observable factual errors. Independent human validation remains pending.
+
 ## Start here
 
 ~~~sh
@@ -25,7 +33,7 @@ On 62 hotel reversals with phrases absent from development, Qwen extraction plus
 
 The signed Qwen hybrid made 87 false alarms on 405 clean statements. This matters for anyone considering automatic rejection. The benchmark is designed for research on verification and review.
 
-## Verification results
+## Original verification results
 
 Each of 405 test records has one supported statement and one controlled error. There are 81 each of wrong magnitude, wrong direction, different reason, unsupported reason and reversed reason. The remaining 45 records are for development. Review counts as an exact-label miss.
 
@@ -46,7 +54,7 @@ Each of 405 test records has one supported statement and one controlled error. T
 
 Both zero-example forced judges always selected “supported”. Three demonstrations changed the answers but neither model classified both members of any pair correctly. The grammar handles only three of six sentence forms. Hybrid checks consume a coded log category and state, while direct judges see the raw text. This experiment compares specific pipelines under these conditions. It cannot establish a general advantage over direct judging.
 
-## Generation results
+## Original generation results
 
 Each model wrote one explanation per test record under a copy-and-compute prompt. A separate automated surface audit scored their outputs. Counts overlap. The second column includes wrong direction or magnitude. Unit errors include omitted currency symbols.
 
@@ -59,7 +67,7 @@ These are synthetic, template-based stress tests. Labels are programmatic, and i
 
 ## How to cite
 
-Pradeep Salunke (2026). *RateLens-Bench: Checking Numbers and Reasons in Business Explanations*. Dataset and evaluation code, version 1.0.0.
+Pradeep Salunke (2026). *RateLens-Bench: Checking Numbers and Reasons in Business Explanations*. Dataset and evaluation code, version 1.1.0.
 
 Use [BibTeX](HOW_TO_CITE.bib) or [CITATION.cff](CITATION.cff). Report the split, model revision, prompt condition and handling of reviews. Please cite the model creators separately when using their models.
 
