@@ -1,0 +1,450 @@
+{"id": "724f8b374b37c1", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 894, "after": 838, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "5ae591fb676e7a", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 531, "after": 523, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "f082150ad05df6", "split": "test", "industry": "retail", "metric": "Basket value", "before": 328, "after": 310, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f57baeb56062ae", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 332, "after": 309, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "871d1682f2b036", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 62, "after": 53, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "32e21dd77434c0", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 223, "after": 182, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "4e536fccc18bb0", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 70, "after": 59, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "ce38755db71ef1", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 718, "after": 756, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "a4ab4253418259", "split": "test", "industry": "transport", "metric": "Fare", "before": 1500, "after": 1560, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6e9708f411b750", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 3000, "after": 2850, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "1b72100e4bd115", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 132, "after": 89, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "377276247338cc", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2400, "after": 2712, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "4d0c5f94657e00", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 59, "after": 67, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "b8e9311aa94413", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 340, "after": 308, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "24bd587a5dbc23", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 850, "after": 896, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "321b1b35879f8d", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 322, "after": 313, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "727759f2f01d08", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 62, "after": 48, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "dab5eeedc45960", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 76, "after": 87, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "cb4b69c9090cde", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 34, "after": 16, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "3bb1c77944de1e", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 31, "after": 18, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "20e43ce17b9bf7", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 892, "after": 879, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "6b17f9a24ebbaf", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 503, "after": 470, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "efa7f27cedde77", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 39, "after": 35, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "0916ae3a51dc03", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1600, "after": 1472, "unit": "percent", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "f11056d38e2c9e", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 244, "after": 275, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "87ccb8671e3f47", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 796, "after": 841, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "a80b9b53d6b5db", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 70, "after": 84, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "703d8074b8c128", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 906, "after": 945, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "9658a78b47570c", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2900, "after": 3422, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "3a27db4df2e13f", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 600, "after": 696, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "5a3733ebce6bfe", "split": "test", "industry": "retail", "metric": "Basket value", "before": 277, "after": 333, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "c0816e87fa16ea", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 483, "after": 461, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f1ef8d6951f146", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 361, "after": 366, "unit": "USD", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "fc33449abed379", "split": "test", "industry": "transport", "metric": "Load factor", "before": 67, "after": 69, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "4dbda7da5222d1", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2700, "after": 2268, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "cc567cd15752f0", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 328, "after": 276, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "eac02ec5de4927", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1600, "after": 1792, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "30128969977b59", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2100, "after": 2352, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "857fccc2e0d1ab", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 473, "after": 516, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "e499cc8329e592", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1400, "after": 1148, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "464c0624b4cb1e", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 2600, "after": 3016, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "18cbe1c506885a", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 847, "after": 832, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "b8eddc232e1618", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2900, "after": 2958, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "05320a9f9380b7", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 300, "after": 327, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "0d1e261100ea8b", "split": "test", "industry": "retail", "metric": "Orders", "before": 400, "after": 364, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "58a24cd1515485", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 34, "after": 37, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "aad7c03468a572", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 289, "after": 245, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "6178dfb3cc047c", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 46, "after": 40, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "5337e5d16043ed", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 669, "after": 710, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "e6ca7e9107ca24", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 62, "after": 71, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "b42691a7b23458", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 85, "after": 109, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "b27c3dc255ff81", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 100, "after": 114, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "499d6a540a866e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 405, "after": 459, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "31bd5211dc11fb", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 2500, "after": 2575, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "08823a879daf67", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2300, "after": 2139, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "936e5cd9ba1e0e", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2100, "after": 1890, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "996040f5ebbf3f", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 872, "after": 907, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "9b8506170e8649", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 704, "after": 724, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "a9aa23c103048c", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2000, "after": 2100, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "71dd861cd1f89a", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1400, "after": 1512, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "76f63768eeeecb", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1200, "after": 984, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "973c0e1feff964", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1100, "after": 1155, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6c1042737de898", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1300, "after": 1274, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "13b15bc9db0657", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 900, "after": 918, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "c475d778fbc628", "split": "test", "industry": "transport", "metric": "Load factor", "before": 77, "after": 59, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "58af02c5a7670a", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 825, "after": 778, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "9094850f8fd679", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 61, "after": 63, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "9b9a4124c83f9f", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 836, "after": 789, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "7f7e81d5cc3f33", "split": "test", "industry": "retail", "metric": "Basket value", "before": 595, "after": 541, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "206c5f38279442", "split": "test", "industry": "transport", "metric": "Reservations", "before": 436, "after": 448, "unit": "count", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "4795fa439d385a", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 224, "after": 235, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "866e0a55ebd0a7", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 452, "after": 484, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "a19c14a639bc9c", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 667, "after": 676, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "fa30ed5a109711", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 564, "after": 544, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "80795a170eed22", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 719, "after": 667, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "0224c6fc9fba26", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 569, "after": 621, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "2d8c0c882be741", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 361, "after": 317, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "163ea62be0762b", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 472, "after": 465, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "3c2510b24cd7e5", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 56, "after": 44, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "42ca0142c73343", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 133, "after": 143, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "dbad9195534fd3", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 407, "after": 414, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "7ea59e295f538b", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2200, "after": 2442, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "bfdb5c1dd7e8dc", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 229, "after": 207, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "44fb9f54ee1b6e", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1100, "after": 1265, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "0f6936ec500a41", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 46, "after": 37, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "0be2ac5fe018c1", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 914, "after": 936, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "b10b13f7f610e4", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 397, "after": 364, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "8475b34f2fa3db", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 208, "after": 223, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f8cee00a6b1e3a", "split": "test", "industry": "transport", "metric": "Reservations", "before": 443, "after": 399, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "59f9ab321fbc2d", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 72, "after": 90, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "2d64b1d3cc852d", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 34, "after": 28, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "1924ce86e04266", "split": "test", "industry": "transport", "metric": "Fare", "before": 1800, "after": 2124, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "f7729232dd040f", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 857, "after": 877, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "97ce1a34fee4d5", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1800, "after": 1890, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "c2229193d1342a", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 622, "after": 607, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "4fbe99af4b3d86", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 335, "after": 338, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "69bbcf3fc92fe2", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 200, "after": 180, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "b792cf4197f5fc", "split": "test", "industry": "transport", "metric": "Fare", "before": 1100, "after": 1221, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "bfd56ba9570a60", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 266, "after": 212, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "9f3e69b0fc0cbd", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2100, "after": 2394, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "a5b4097f4da473", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 123, "after": 101, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "cee424cdf1e815", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 620, "after": 593, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "4af6c76f32a2f1", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 392, "after": 343, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "0fd400333e1938", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 140, "after": 153, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "644671af2a5473", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 50, "after": 40, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "92ada253fddffd", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 50, "after": 46, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "f3942ea1bd1bc6", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 131, "after": 159, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "5ccce28d85a6ff", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 253, "after": 282, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f26eee1d4261fb", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 49, "after": 39, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "d26e471f278f0f", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 226, "after": 213, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "eba881d249852e", "split": "test", "industry": "transport", "metric": "Fare", "before": 400, "after": 464, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "8efd19dcb733ef", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2300, "after": 2530, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "5756bbde281f75", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1900, "after": 2014, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "139d7ca5004966", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 58, "after": 76, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "d7e13da3a4b916", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 700, "after": 630, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "0d34db0d39e38f", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 44, "after": 58, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "4d832e39afff28", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 770, "after": 793, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "9b37c0224226d2", "split": "test", "industry": "retail", "metric": "Basket value", "before": 551, "after": 510, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "861cd07ec9736d", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 834, "after": 812, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "66c1beab4d6800", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 300, "after": 282, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "fb0e1839fd5466", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 713, "after": 768, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "12a6ed0693d6de", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1400, "after": 1484, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "0cd2ad5b0a4c11", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 77, "after": 64, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "aea1415dc63254", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 115, "after": 106, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "d9d13b4b2123ec", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 604, "after": 626, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "4b906a3388fb37", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 838, "after": 848, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "2cfa7aa7106bbd", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2300, "after": 2392, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "c06f575f1225a5", "split": "test", "industry": "transport", "metric": "Reservations", "before": 729, "after": 713, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "6dc353abb84fb5", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 400, "after": 344, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "acc52906804571", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 75, "after": 78, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "702850510669b7", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 529, "after": 503, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "b39f88d87d0f52", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 45, "after": 29, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "a02f6b4c0cc166", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 257, "after": 302, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "b3bbc9663212dc", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1400, "after": 1232, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "c91cf8cf054a8f", "split": "test", "industry": "retail", "metric": "Orders", "before": 200, "after": 208, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "83924fedb7b8d2", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2000, "after": 1700, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "7da76012952fb1", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2300, "after": 2093, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "3eaffd871027fd", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1100, "after": 1001, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "07adf60a31d374", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 72, "after": 79, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "cbdf215918ddd3", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 51, "after": 36, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "5db51d34d13979", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 521, "after": 503, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "d70d72ba7aa4fa", "split": "test", "industry": "finance", "metric": "Revenue", "before": 2800, "after": 2968, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "081afc36e92d1b", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1200, "after": 1380, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "6cb09f8f72bd3c", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 493, "after": 445, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "aa8cd2c242a1f6", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2800, "after": 3304, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "ce7c4cc5c3163e", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 59, "after": 72, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "c475cd58f61450", "split": "test", "industry": "transport", "metric": "Load factor", "before": 40, "after": 30, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "b4d3b1c2ae18cc", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 513, "after": 485, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "986873af6aa089", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2300, "after": 1886, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "29a00608ed4f99", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 583, "after": 622, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "fb255a936a9aa1", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 119, "after": 146, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "25611f37c70fd1", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 387, "after": 337, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "8734e43ae09400", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1000, "after": 930, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "a9a0012d6dca75", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 644, "after": 601, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "f0e7615e384c90", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 155, "after": 145, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "cb76877829fc87", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 276, "after": 313, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "acaa46b539568e", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 370, "after": 386, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "3f15e55cdf34c2", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 514, "after": 486, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "169b004727af5c", "split": "test", "industry": "finance", "metric": "Revenue", "before": 2900, "after": 2610, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "71366e097c6e7e", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 800, "after": 896, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "214be061925ff1", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 334, "after": 299, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "5afde2b03d22a5", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 40, "after": 30, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "5d178c8a4e0799", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 28, "after": 35, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "64d932781afa68", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 692, "after": 659, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "488e8878e61447", "split": "test", "industry": "transport", "metric": "Reservations", "before": 533, "after": 551, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "d56708ff7ba93e", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 530, "after": 479, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "67fab1ec04fc08", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 481, "after": 518, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "924a349974a580", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 202, "after": 233, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "85dad15387673a", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 78, "after": 71, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "14c8aec186cce1", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2400, "after": 2832, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "cc650025c51066", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 597, "after": 558, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "d3bfdb5f94f745", "split": "test", "industry": "retail", "metric": "Basket value", "before": 182, "after": 149, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "7f0dcb36d34f87", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 727, "after": 738, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "7296deb897ae22", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 672, "after": 714, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "fd1deadeb5b132", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 680, "after": 727, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "6469892b9b74df", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 100, "after": 117, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "4f93a60c205715", "split": "test", "industry": "retail", "metric": "Orders", "before": 2300, "after": 2645, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "1328e7daa47569", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 908, "after": 859, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "495593147f85e3", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 657, "after": 611, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "21e1c2a81eab49", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 91, "after": 130, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "c90840b7639ca3", "split": "test", "industry": "transport", "metric": "Fare", "before": 1500, "after": 1665, "unit": "percent", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "1fb0d2051e1a87", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 61, "after": 45, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "932017257460eb", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1500, "after": 1710, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "3ba69c4572955c", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 365, "after": 349, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "0340a9a2b715a1", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1200, "after": 1128, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "db2f391c3d6a54", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 62, "after": 45, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "a13f72f4eb9ee6", "split": "test", "industry": "retail", "metric": "Orders", "before": 2600, "after": 2912, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "dce29079d75b97", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 573, "after": 549, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "aafbb55f05ed67", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 220, "after": 228, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "b236a67000d149", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1600, "after": 1536, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "1dbda57abfe473", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 532, "after": 528, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "e0b51b093ec724", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 69, "after": 61, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "674b6975fa2f5f", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1600, "after": 1888, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "200fc7517333aa", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 71, "after": 55, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "1b013f2b946fc8", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 50, "after": 32, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "8695eb36d33dcf", "split": "test", "industry": "retail", "metric": "Basket value", "before": 863, "after": 854, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "63d6efceb56052", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 303, "after": 337, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "7b34aa1ceb5e79", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 115, "after": 79, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "a6505e81c3d07b", "split": "test", "industry": "retail", "metric": "Basket value", "before": 231, "after": 266, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "2ab39bb9b4a9b2", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 62, "after": 58, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "3f4c743279c116", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1700, "after": 1411, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "8e621857bc0fc2", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 177, "after": 208, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "a3dc2b96c7d2a8", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 253, "after": 304, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "56c80b824a6398", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 333, "after": 351, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "01b113fb4648ea", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 32, "after": 20, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "4bd81ef89927ba", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 261, "after": 284, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "7bb4c91e9384fa", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 668, "after": 649, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "74cd3f0f0920d1", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 696, "after": 663, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "4d910acd650500", "split": "test", "industry": "transport", "metric": "Fare", "before": 400, "after": 436, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "b236ab0f88bd67", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 100, "after": 89, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "132f48cefc1e62", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 76, "after": 74, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "84e2c09b5486f9", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 40, "after": 43, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "7d581bc82152f0", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 635, "after": 690, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "4044126fc7cc98", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 400, "after": 472, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "4fd81cd4277a08", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 437, "after": 385, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "e66f305e458bc7", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 57, "after": 74, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "89c72c457749fe", "split": "test", "industry": "retail", "metric": "Orders", "before": 1900, "after": 1843, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "328940d3f4748b", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 212, "after": 207, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "b7ec9bc5e5b3c1", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 341, "after": 302, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "e97b3ec1894d64", "split": "test", "industry": "retail", "metric": "Orders", "before": 2800, "after": 3192, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "a21df8854137d2", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 179, "after": 152, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "240ce46c8867bf", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 78, "after": 34, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "66f79c3c8d02c2", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 300, "after": 312, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "95f6f06706ed57", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 602, "after": 587, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "0dc59a6e350838", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2600, "after": 2496, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "e6d6b1174c9b8a", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 2700, "after": 3186, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "29a2f68f548c0e", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 800, "after": 784, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "7a152f5de7af3f", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 77, "after": 68, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "15e8604c40cad3", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 323, "after": 353, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "55cbf1475a1a05", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 39, "after": 54, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "6773179d8a1fab", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1600, "after": 1520, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "c2d83a307c0bda", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 406, "after": 446, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "756248db89e571", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 500, "after": 435, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "fd448015f9f2ef", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 286, "after": 325, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "8e82f4f8e95ce9", "split": "test", "industry": "transport", "metric": "Reservations", "before": 773, "after": 800, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "00533b3daf5729", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2700, "after": 2592, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6feb1345e7cab4", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1800, "after": 1872, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "4cb1db87104409", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2500, "after": 2900, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "ada435358f35f5", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2400, "after": 2568, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "209e7d8050d15a", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 369, "after": 397, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "dc02dffdd74b24", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 50, "after": 66, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "4e7b16b54a0da7", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 404, "after": 438, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "9f4abda0349f44", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 70, "after": 54, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "0d0edf86b9dd87", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 62, "after": 75, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "3e14223d044df0", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 700, "after": 581, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "e092d5ad23efbb", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 55, "after": 58, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "ff923e5d843209", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 764, "after": 711, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "bfa14bb0de82e3", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 603, "after": 574, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "254878e6aaa8e6", "split": "test", "industry": "transport", "metric": "Load factor", "before": 65, "after": 73, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "c84049c0290dee", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1300, "after": 1066, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "1b7fc86274f258", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1100, "after": 1199, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "ad01c9835ab42e", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 54, "after": 69, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "57ddfc8e0f5543", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 400, "after": 388, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "240c683e750784", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 2900, "after": 3422, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "e2566a98642d32", "split": "test", "industry": "transport", "metric": "Fare", "before": 2200, "after": 2024, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "03070eea24561c", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 300, "after": 318, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "474206f0fdf5c3", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2800, "after": 2884, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "5f0e200dc61f76", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 45, "after": 52, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "b4ed0654285540", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 535, "after": 563, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "8e2ad1456f64b1", "split": "test", "industry": "transport", "metric": "Load factor", "before": 77, "after": 71, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "126c92336e256f", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 877, "after": 860, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "ee2d7b71774497", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1100, "after": 1298, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6744a9a93cf547", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 310, "after": 332, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "f2a76d2a150e88", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 345, "after": 300, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "2d5d74bb3a7947", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1700, "after": 1751, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "3374b53ebeb0d3", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 400, "after": 468, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "50636144fa0c04", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 224, "after": 262, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "b2dc5e5cfbbeff", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 60, "after": 74, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "2af677bce0e834", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 626, "after": 652, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "bd6db67951b116", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 109, "after": 74, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "077f3712a3eb29", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1900, "after": 2090, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "a8818115c53330", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 321, "after": 377, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "f708a52f318b9f", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 856, "after": 814, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "77cfac45d7460c", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 572, "after": 563, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "2d8a0bf0b307a9", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 288, "after": 241, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "c0cb732691897f", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2600, "after": 2158, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "96fd3c19a2ea33", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 600, "after": 678, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "1c188a7cc9dc5f", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 197, "after": 162, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "f9acb9aabd012e", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 684, "after": 646, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "1a949665628446", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 745, "after": 753, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "2c993ea039f4cb", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 48, "after": 34, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "a7b0324458f83e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2200, "after": 2156, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "7cb12acf0c0fad", "split": "test", "industry": "transport", "metric": "Reservations", "before": 389, "after": 340, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "5510097998eb4e", "split": "test", "industry": "retail", "metric": "Orders", "before": 1700, "after": 1938, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "94abd89eafd1bc", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 600, "after": 642, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "b5a0a2a70eb3c5", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2100, "after": 2373, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "98a2306412878b", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2500, "after": 2125, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "1f49ea6781fdb2", "split": "test", "industry": "retail", "metric": "Orders", "before": 200, "after": 214, "unit": "percent", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "e24611f240e2b0", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 697, "after": 712, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "3194d6a862a653", "split": "test", "industry": "finance", "metric": "Revenue", "before": 1700, "after": 1615, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "fe4f3dcc34556e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 711, "after": 670, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "da1476681809cb", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 48, "after": 34, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "648fe6de149f7d", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 646, "after": 607, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "fa571b6fcacb67", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 563, "after": 568, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "c0936cf156c00a", "split": "test", "industry": "transport", "metric": "Load factor", "before": 25, "after": 14, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "0e00b0ef984913", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 465, "after": 521, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "8b8197c2dc91b5", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 46, "after": 58, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "d2325e758e75ad", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 25, "after": 29, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "929ed22388a600", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 33, "after": 37, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "005416ad7b0bdb", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 952, "after": 977, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "2b076f1187ce36", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1300, "after": 1456, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "d7f7baf4db12c2", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 654, "after": 705, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "9ab6fffd94ce29", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 400, "after": 368, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "4a6305eeb1bc34", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 303, "after": 318, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "4b8e4b5acca432", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 473, "after": 446, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "7dcccaa2874070", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 46, "after": 57, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "3f488762e10bb2", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 1600, "after": 1504, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "6bbf549da21667", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 618, "after": 573, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "426aa40bc9c027", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 42, "after": 36, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "4cd4eb853b5b56", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2600, "after": 2236, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "d67b7ac8deed70", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 43, "after": 29, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "05e44ae27e875e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 356, "after": 369, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "c391bca92363a9", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 680, "after": 690, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "027dd537007fe1", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 61, "after": 53, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "8a96a6fdfdd7c2", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 29, "after": 37, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "2c7575cf48995e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2500, "after": 2625, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "0af4474ad68661", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2200, "after": 1870, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "017390741c0254", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 52, "after": 55, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "47a5b013dddfa1", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 34, "after": 38, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "7b1f1408fd557c", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1200, "after": 1164, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "f16db2eb2aacc3", "split": "test", "industry": "retail", "metric": "Basket value", "before": 420, "after": 413, "unit": "USD", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "a15325fc4e3a28", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 374, "after": 332, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "6e41c6512f6593", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 692, "after": 708, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "1e3dc1c3e45353", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 3000, "after": 3090, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "4080d80117ca77", "split": "test", "industry": "transport", "metric": "Reservations", "before": 928, "after": 876, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "71a802754d55e8", "split": "test", "industry": "finance", "metric": "Revenue", "before": 2200, "after": 2156, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "f1ee5dbef66651", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 51, "after": 61, "unit": "pp", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "4b1d2c501470e4", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 24, "after": 37, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "eaec3aa5c55be1", "split": "test", "industry": "transport", "metric": "Load factor", "before": 69, "after": 66, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "c80ab14f062d93", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 704, "after": 715, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "49b759efc00853", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 23, "after": 8, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "bf5724b2a8419f", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 399, "after": 404, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "dc6c9dcfd9bb94", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 72, "after": 67, "unit": "pp", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "fc7195342840cc", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 72, "after": 87, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "a016cf195bec60", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 736, "after": 760, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "2c0a1087f11697", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 601, "after": 657, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "c1542c93a66d87", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 64, "after": 55, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "0709765367a4fd", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 853, "after": 847, "unit": "count", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "6d57a3686594db", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 747, "after": 703, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "4926d721fdfc23", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 800, "after": 832, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6bc28721e3dbc2", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 1900, "after": 2090, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "6a39c6b4855bac", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 38, "after": 26, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "252f69c7273931", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 794, "after": 815, "unit": "USD", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "8ddae93697a5de", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 69, "after": 52, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "1f43f6160583c1", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 269, "after": 262, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "dca8f1ab1eabde", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 75, "after": 70, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "7118e014798a49", "split": "test", "industry": "finance", "metric": "Revenue", "before": 100, "after": 104, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "1bd92df8e40d79", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2900, "after": 3103, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "ad69bd8cf5f536", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 341, "after": 385, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "3311fac26e8ffb", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 257, "after": 291, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "15ac16313f36cc", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1800, "after": 2124, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "4508563d4d64de", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 365, "after": 319, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "f41131318ebddc", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 200, "after": 214, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "4eada61d2a7164", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2000, "after": 1700, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "2c57a11c9fc0eb", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 59, "after": 73, "unit": "pp", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "41a3e5bf0c54d3", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1900, "after": 2242, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "49ffaa46f95374", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 61, "after": 63, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "f34e8c8d113b04", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 1700, "after": 1921, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "213ffaa92f6f21", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 380, "after": 404, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "31c8548e54afde", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 77, "after": 103, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "d2d2ec393d2843", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 866, "after": 839, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "2710a5c50803e1", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 400, "after": 416, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "56d52bedccd25a", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 400, "after": 460, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "a6de5e43551d90", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 316, "after": 349, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "f5aa370b152d8a", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 122, "after": 114, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "a27a40d5bc0a55", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 71, "after": 77, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "523d59ac38468d", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 552, "after": 539, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "df6759c930e5ca", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 663, "after": 631, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "33d37e6d98e90c", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 44, "after": 57, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "e5a49b2a3d73bf", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 788, "after": 762, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "e03e8057b1b1e7", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 956, "after": 1010, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "244bccb6afe31d", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 81, "after": 61, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "0182d80b9ea441", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 2400, "after": 2208, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "40910b42e7eacc", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 735, "after": 681, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "23a981054fd4dc", "split": "dev", "industry": "hotel", "metric": "Cancellations", "before": 133, "after": 173, "unit": "count", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "06c5796257743d", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 69, "after": 67, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "de0ecb9c0dc3b7", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 30, "after": 22, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "b23ed240c13aab", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 614, "after": 595, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "eb0e0ba539b668", "split": "test", "industry": "transport", "metric": "Fare", "before": 1500, "after": 1725, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "8f15f48171f494", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 888, "after": 891, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "d9c30107749107", "split": "dev", "industry": "hotel", "metric": "Forecast occupancy", "before": 35, "after": 48, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "860dda94013ea9", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 54, "after": 70, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "aee53abdcc7bf8", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2400, "after": 2712, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "83161b7a92d8a8", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 832, "after": 836, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "30a02164de06b6", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 55, "after": 60, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "77eb907def303d", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 703, "after": 682, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "a58aae9cfe48d1", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1900, "after": 1710, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "42e837014a1511", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 87, "after": 78, "unit": "USD", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "9700fbe455fa81", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 51, "after": 61, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "1cf8e0e81dbefe", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 305, "after": 342, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "5e124531aec1fd", "split": "test", "industry": "transport", "metric": "Load factor", "before": 45, "after": 48, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "8144b07f546837", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 783, "after": 799, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "716afe97c4cba0", "split": "test", "industry": "transport", "metric": "Reservations", "before": 350, "after": 346, "unit": "count", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "323be4e0d7935d", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 772, "after": 789, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "000bf962b68582", "split": "test", "industry": "retail", "metric": "Basket value", "before": 173, "after": 188, "unit": "USD", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "ed1dfebe3324be", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 25, "after": 34, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "0db52fd015c04d", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 167, "after": 222, "unit": "count", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "a68c53066a40c6", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 963, "after": 931, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "b6d016e4c1dcb9", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 70, "after": 59, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "ee0b93e2d47ade", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 887, "after": 863, "unit": "count", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "c111c523e2d87e", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2400, "after": 1968, "unit": "percent", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "0f0b7bf9fc15f2", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 747, "after": 744, "unit": "USD", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "1e2657def19e13", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1400, "after": 1526, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "a5130328d12f2a", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 140, "after": 156, "unit": "count", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "5148a75c23ce49", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 52, "after": 50, "unit": "pp", "reason": null, "category": null, "state": null}
+{"id": "068567baaf5934", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 400, "after": 340, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "8b355ae1b1a92e", "split": "test", "industry": "transport", "metric": "Load factor", "before": 74, "after": 65, "unit": "pp", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "c8140db41d288e", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 58, "after": 54, "unit": "pp", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "91da6b354fda73", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2100, "after": 2415, "unit": "percent", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "803a42cec04536", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 100, "after": 114, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "0f2e48843d0fff", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 263, "after": 256, "unit": "USD", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "ae48694a8e4047", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 74, "after": 78, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "36e498901a0fc8", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 27, "after": 10, "unit": "pp", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "657bf7bb7736e5", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 876, "after": 834, "unit": "count", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "be1c12cc77dbb7", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 504, "after": 466, "unit": "count", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "edae750fea833b", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 886, "after": 883, "unit": "USD", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "c5c81344fc9c3e", "split": "test", "industry": "transport", "metric": "Fare", "before": 900, "after": 819, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f1620cf75eecfc", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 239, "after": 198, "unit": "USD", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "27583c9cf6ccb0", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 900, "after": 918, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "969f37187981da", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 126, "after": 141, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "9627fbde6ab824", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2500, "after": 2100, "unit": "percent", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "f49644d18be938", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1600, "after": 1392, "unit": "percent", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "fa7e5d52489a1b", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 47, "after": 52, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "8c7fb0e9f6a9de", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 672, "after": 647, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "59224e20a152e3", "split": "dev", "industry": "hotel", "metric": "Room rate", "before": 874, "after": 913, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "d40d54f82287de", "split": "test", "industry": "transport", "metric": "Fare", "before": 2700, "after": 2349, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "745e6ae26252d3", "split": "test", "industry": "transport", "metric": "Reservations", "before": 605, "after": 554, "unit": "count", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "dc54e851635c3f", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 77, "after": 71, "unit": "pp", "reason": "competitor price cut", "category": "competitor", "state": -1}
+{"id": "da4e0209596492", "split": "test", "industry": "retail", "metric": "Orders", "before": 2900, "after": 2668, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "63f63c10188a28", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 53, "after": 65, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "f98155125c3e48", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 60, "after": 46, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "ed4ad5cb9ee074", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 32, "after": 40, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "0364bbac506fe2", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 600, "after": 624, "unit": "percent", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "e0ddccf977d972", "split": "test", "industry": "finance", "metric": "Operating costs", "before": 186, "after": 221, "unit": "USD", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "6d5d410efcdbb4", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 1500, "after": 1470, "unit": "percent", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "5904a16490522d", "split": "test", "industry": "hotel", "metric": "Bookings", "before": 2800, "after": 2716, "unit": "percent", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "44cd33974a6b01", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 537, "after": 587, "unit": "USD", "reason": "convention confirmed", "category": "convention", "state": 1}
+{"id": "43fbf4f689a47e", "split": "dev", "industry": "hotel", "metric": "Bookings", "before": 359, "after": 311, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "93763323452cec", "split": "test", "industry": "retail", "metric": "Basket value", "before": 506, "after": 509, "unit": "USD", "reason": null, "category": null, "state": null}
+{"id": "3a7cfe1ed6a9d6", "split": "test", "industry": "hotel", "metric": "Cancellations", "before": 112, "after": 141, "unit": "count", "reason": null, "category": null, "state": null}
+{"id": "df82801e95e1c6", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 926, "after": 962, "unit": "USD", "reason": "severe weather", "category": "weather", "state": 1}
+{"id": "cd2b5cfc16b33e", "split": "test", "industry": "retail", "metric": "Orders", "before": 1500, "after": 1620, "unit": "percent", "reason": "weaker demand", "category": "demand", "state": -1}
+{"id": "f6be38e2357421", "split": "test", "industry": "finance", "metric": "Profit margin", "before": 63, "after": 60, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}
+{"id": "64dbcdbddcc33e", "split": "dev", "industry": "hotel", "metric": "RevPAR", "before": 526, "after": 555, "unit": "USD", "reason": "festival scheduled", "category": "festival", "state": 1}
+{"id": "d76d9d6d845b24", "split": "test", "industry": "hotel", "metric": "Room rate", "before": 300, "after": 321, "unit": "percent", "reason": "group booking added", "category": "group", "state": 1}
+{"id": "977d43887cc869", "split": "test", "industry": "transport", "metric": "Reservations", "before": 458, "after": 475, "unit": "count", "reason": "policy introduced", "category": "policy", "state": 1}
+{"id": "8fad17e03c9522", "split": "test", "industry": "transport", "metric": "Load factor", "before": 49, "after": 53, "unit": "pp", "reason": "manager override applied", "category": "override", "state": 1}
+{"id": "afa7926134ec09", "split": "test", "industry": "hotel", "metric": "Forecast occupancy", "before": 30, "after": 40, "unit": "pp", "reason": "faster booking pace", "category": "pace", "state": 1}
+{"id": "b3154204720d02", "split": "test", "industry": "hotel", "metric": "RevPAR", "before": 2100, "after": 2415, "unit": "percent", "reason": null, "category": null, "state": null}
+{"id": "8a5f20b608c2b1", "split": "test", "industry": "retail", "metric": "Conversion rate", "before": 67, "after": 52, "unit": "pp", "reason": "faster order pace", "category": "pace", "state": 1}

@@ -1,0 +1,900 @@
+{"id": "164943598596b8", "label": "N", "edit": "direction", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "0181ad06c178f2", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "55300fb442951c", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "ff5f495e281949", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "92a4449ef2338a", "label": "N", "edit": "amount", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "c6586b0cd05b10", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "32874553066c88", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "0370fa4311fbd8", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "6a3ca81a2ce9c9", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "8feac635464468", "label": "N", "edit": "amount", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "461be868f9371f", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "demand", "phrase": "a confirmed convention"}
+{"id": "03f28ae415ef53", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "6814a3a4281b0e", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": ""}
+{"id": "b038dc9c6e2053", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": ""}
+{"id": "dbc56e38394dd0", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": ""}
+{"id": "c18bebba8cc76e", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "a05ea2295aec06", "label": "N", "edit": "direction", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "efc0bdf078447e", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "74fcb3aed3bad1", "label": "N", "edit": "direction", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "7078f8e4d36037", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "660375d58520ae", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "ef5786689219c0", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "d1d890630b268f", "label": "N", "edit": "direction", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "f41cbd48edba99", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "2ea1a4aaf1739b", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "408dfafaba05a0", "label": "N", "edit": "amount", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "ea042b2e603ebd", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "d712ffeb48448b", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "425585ad9f8903", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "123a90aaa74409", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "6633cfb903ec81", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "afd998c2fa7522", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": ""}
+{"id": "db5135d379f25c", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "40835153987c1f", "label": "N", "edit": "amount", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "a788d997c6a67e", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "dceda8b885de26", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "29804f94d24b69", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "override", "phrase": "a newly introduced policy"}
+{"id": "9722e9c356e36e", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "fb33af78450782", "label": "S", "edit": "clean", "style": 5, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "2406012cd7bb1a", "label": "N", "edit": "amount", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "e8ca8cb939490d", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "group", "phrase": "weaker demand"}
+{"id": "8a8517473d0b1c", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "2eba746fadd0a9", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "53b33c49d1391c", "label": "N", "edit": "amount", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "7c7240fef41352", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": ""}
+{"id": "89c3f63b582033", "label": "S", "edit": "clean", "style": 5, "design_reason": "policy", "phrase": ""}
+{"id": "6534baafd2a29b", "label": "U", "edit": "reversal", "style": 5, "design_reason": "competitor", "phrase": "an increase in rival pricing"}
+{"id": "35c7366c2e6aca", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "719c91c3c3e863", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "0e71858c0aa882", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "60e597d3c612e5", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "weather", "phrase": "a confirmed convention"}
+{"id": "8f37090906227c", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "2321a0be90096b", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "group", "phrase": "a manager override being applied"}
+{"id": "195692f3650d3b", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "74bc4157d0bcfe", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": ""}
+{"id": "0df2631bdd7e80", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "f80c9ac067bcf8", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": ""}
+{"id": "1163f9df9a12cc", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "ae1733c98cbd7c", "label": "N", "edit": "direction", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "a81210d66fa4cb", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "5924a12ffeb1e6", "label": "U", "edit": "reversal", "style": 3, "design_reason": "competitor", "phrase": "a rival moving prices upward"}
+{"id": "6849e4bb1afa7f", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "9ad4fdbe92d10e", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "67ed90b51d3cc1", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "26e3671390e4ec", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "644fa169706b68", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": ""}
+{"id": "2f0ee5d6d3715c", "label": "N", "edit": "direction", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "0eee05fe785664", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": ""}
+{"id": "c95ad569b88981", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "3b53813df355dd", "label": "S", "edit": "clean", "style": 4, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "db8a8a9c7228f6", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "688c85d6b7619f", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "7ac21b613a17a0", "label": "N", "edit": "amount", "style": 5, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "d47f418b0618e9", "label": "N", "edit": "direction", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "cae7f9640854e0", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "1e10dd9f448047", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "festival", "phrase": "a manager override being applied"}
+{"id": "ae6986ce7c31d6", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "03564a7ac9460c", "label": "N", "edit": "amount", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "4f048f449efd34", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "0ae1eed8a43fd6", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "competitor", "phrase": "a manager override being applied"}
+{"id": "337e2dda28166b", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "5d4003c2b74e8b", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": ""}
+{"id": "1a5a0982e6daea", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "113ed572874554", "label": "N", "edit": "amount", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "4fef0d1069d24d", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "e3c4f673df362d", "label": "N", "edit": "amount", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "8d4856eb4fb645", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "pace", "phrase": "a manager override being applied"}
+{"id": "374011c4ae5b53", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": ""}
+{"id": "484e557a9b3309", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "cf7fe0e9422a64", "label": "U", "edit": "reversal", "style": 0, "design_reason": "weather", "phrase": "clearing weather"}
+{"id": "8b7f241a2fdff7", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "8ca12f3919b2e5", "label": "U", "edit": "reversal", "style": 5, "design_reason": "competitor", "phrase": "higher prices at a competitor"}
+{"id": "17dae7efdcc2db", "label": "U", "edit": "reversal", "style": 0, "design_reason": "override", "phrase": "the manager backing out of an override"}
+{"id": "e1bcb970d23954", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "87349423007499", "label": "U", "edit": "reversal", "style": 0, "design_reason": "demand", "phrase": "rising buyer interest"}
+{"id": "b2b747a93c23a0", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "policy", "phrase": "a confirmed convention"}
+{"id": "89e40352a953be", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "5cf3d845018f85", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "3c2547a5adaa3f", "label": "S", "edit": "clean", "style": 4, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "ef1506bcaf9fa4", "label": "N", "edit": "direction", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "c672d7cebf02bf", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "005d568a92c5cf", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": ""}
+{"id": "09c7a730928f96", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "f88d169369fb26", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "convention", "phrase": "a faster booking pace"}
+{"id": "9fcc287dfa4f35", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": ""}
+{"id": "467a009edf48e7", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "937348e0d5a0c8", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "08011e5f13d671", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "4205e12cc53eb2", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "4234de25d4b638", "label": "U", "edit": "reversal", "style": 0, "design_reason": "festival", "phrase": "the withdrawal of the festival"}
+{"id": "c2ce6c97a04c57", "label": "N", "edit": "amount", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "fe6e591b6597ec", "label": "U", "edit": "reversal", "style": 5, "design_reason": "pace", "phrase": "a decrease in booking velocity"}
+{"id": "a7986c5629afaa", "label": "N", "edit": "amount", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "13111caaa3c1b1", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "d0a0034df79116", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "abc7e4a1cf5a0e", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "9a269ca94dff0b", "label": "S", "edit": "clean", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "e32aa7b4165d87", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "7eb4efd78daf69", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "policy", "phrase": "a confirmed convention"}
+{"id": "759cd33244db35", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "e7e7b9ba285595", "label": "U", "edit": "reversal", "style": 4, "design_reason": "pace", "phrase": "reservation speed dropping"}
+{"id": "c032a501199e9d", "label": "U", "edit": "reversal", "style": 4, "design_reason": "demand", "phrase": "increased demand for rooms"}
+{"id": "76a301d5325882", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "f544b3cc0104fe", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "435b17cc39720b", "label": "U", "edit": "reversal", "style": 1, "design_reason": "competitor", "phrase": "a rival raising its fees"}
+{"id": "172f6f6bb170a4", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "5ca1252acc0959", "label": "U", "edit": "reversal", "style": 0, "design_reason": "pace", "phrase": "a slower booking pace"}
+{"id": "d9918bc1ae9721", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "52f91d5e674e29", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "d02007f0cdb25f", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "68eba02f526e71", "label": "N", "edit": "amount", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "439ff3defe527a", "label": "N", "edit": "direction", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "132c530b54aefa", "label": "N", "edit": "direction", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "36148edfacef07", "label": "N", "edit": "amount", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "483a12f6df4694", "label": "U", "edit": "reversal", "style": 3, "design_reason": "demand", "phrase": "a rebound in demand"}
+{"id": "bd1255385422c5", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "219a46856a2e7d", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "24f0c17b2a7ab4", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": ""}
+{"id": "074b023ca6d1a0", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "group", "phrase": "a competitor price cut"}
+{"id": "6cc004daee8e76", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "afe49a4cee271e", "label": "U", "edit": "reversal", "style": 4, "design_reason": "weather", "phrase": "a storm passing"}
+{"id": "3c621b6c55e7fb", "label": "U", "edit": "reversal", "style": 0, "design_reason": "pace", "phrase": "a slower pace of reservations"}
+{"id": "c335eb890446d8", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "c86c31c64beaa1", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "pace", "phrase": "a manager override being applied"}
+{"id": "3dd8222f85854b", "label": "N", "edit": "amount", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "2f148da855e8e1", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "d4ad3ad280c695", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": ""}
+{"id": "6a69852cd0204c", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "1e2f1ea07175e9", "label": "U", "edit": "reversal", "style": 1, "design_reason": "demand", "phrase": "a rebound in demand"}
+{"id": "6d6a7e56366b74", "label": "N", "edit": "amount", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "928b6eaaa48609", "label": "N", "edit": "amount", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "2f5e5b02c1144d", "label": "N", "edit": "direction", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "c8339a79e34a9e", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "9c65a8967721f9", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": ""}
+{"id": "51376774fc0f34", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "weather", "phrase": "a confirmed convention"}
+{"id": "21119afc14ca58", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "a06d03f2023c86", "label": "S", "edit": "clean", "style": 4, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "07be7250254c2e", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "10a3e8177687ac", "label": "N", "edit": "direction", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "6dd31ecf46c70a", "label": "N", "edit": "direction", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "7161e9394483a3", "label": "N", "edit": "direction", "style": 5, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "0664b868f73989", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "a782635e9ad977", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "policy", "phrase": "a faster booking pace"}
+{"id": "73dce957aafb21", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "f177ed987d1e31", "label": "U", "edit": "reversal", "style": 4, "design_reason": "group", "phrase": "the release of a room block"}
+{"id": "f495fa6770cca2", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "207cfd497381eb", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "ee942ab8e528a4", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "df7ac0a265449a", "label": "S", "edit": "clean", "style": 1, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "bc1cb007ba6c95", "label": "N", "edit": "amount", "style": 0, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "1df85b30174405", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "1dfb3c0052c39a", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": ""}
+{"id": "64ddd9c9e06f55", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "734fe388d698e6", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "04a45941114f20", "label": "N", "edit": "direction", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "2c01816bcdac1a", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "91279317436b74", "label": "N", "edit": "amount", "style": 4, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "3d313f29520e37", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "1037c76ded667d", "label": "U", "edit": "reversal", "style": 2, "design_reason": "policy", "phrase": "a regulation being repealed"}
+{"id": "221bea1d48384e", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": ""}
+{"id": "63147d6bc73adf", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "44e74cfd0ed68a", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "faf90a9875f37d", "label": "U", "edit": "reversal", "style": 0, "design_reason": "policy", "phrase": "a rollback of a rule change"}
+{"id": "0723e0d4f8413a", "label": "N", "edit": "direction", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "ce1fe2e7112f9b", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "afa7791102d14b", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "08a02ef50a9684", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "7c97e8238176c9", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "override", "phrase": "an added group booking"}
+{"id": "417e462893d3cd", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "b2dfcdfb07ee48", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "override", "phrase": "weaker demand"}
+{"id": "a3bbe94297fabf", "label": "U", "edit": "reversal", "style": 3, "design_reason": "convention", "phrase": "a congress being called off"}
+{"id": "82ab82e5fa5e08", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "fba497953041aa", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "a11a8e42002c4d", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "b7726cb33e2aaa", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "festival", "phrase": "a confirmed convention"}
+{"id": "7f54c1b98a97c7", "label": "N", "edit": "amount", "style": 1, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "cba4b0625ea22f", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "group", "phrase": "a competitor price cut"}
+{"id": "d84cf2dcf559cf", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "0065dd9ba12f12", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "4aa80db07e75ca", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "c534faf5ebe0df", "label": "N", "edit": "amount", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "23342332cd5b9d", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "70d9981de129fb", "label": "N", "edit": "amount", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "06439dac75b7b8", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "81cb18cff090d7", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "c1b800ca8b47ce", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "0f290e006234d5", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": ""}
+{"id": "3972b8ed2db1b5", "label": "N", "edit": "direction", "style": 5, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "6c8adff03964ae", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "fb63fd93771e42", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "f63b43ffc446f4", "label": "N", "edit": "direction", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "af99c546e4cee1", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "0f0b43a87f5e7d", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "f6add9689b3da9", "label": "N", "edit": "direction", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "b02d47310cf018", "label": "U", "edit": "reversal", "style": 0, "design_reason": "policy", "phrase": "a reversed policy"}
+{"id": "7111c2736abd4e", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "60b76cb9328102", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "ca974fbd37194d", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "override", "phrase": "a faster order pace"}
+{"id": "2f05ad1a805b54", "label": "S", "edit": "clean", "style": 4, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "d7f644623cfe73", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "86086d226fb6b2", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "025205100087da", "label": "U", "edit": "reversal", "style": 0, "design_reason": "policy", "phrase": "withdrawal of a rule change"}
+{"id": "bd60aba75826e1", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "d18fe3c5cb3b4d", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "08a654f14e7c57", "label": "U", "edit": "reversal", "style": 4, "design_reason": "override", "phrase": "a manager override being lifted"}
+{"id": "03657d58f71b78", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "9bcb71f9439f37", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "a212f9a1404646", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "0d3176b4d17eaa", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "competitor", "phrase": "a scheduled festival"}
+{"id": "4b4b8ab3cf1688", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "3cbcfd2b8cb36f", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "939bcf335b135e", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "df08a529689ef5", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "88225bba248945", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "7ecf83f22699fe", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "99a2f6f1ea2884", "label": "N", "edit": "direction", "style": 2, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "5a0c036d039fb8", "label": "U", "edit": "reversal", "style": 2, "design_reason": "policy", "phrase": "a rollback of a rule change"}
+{"id": "ace3c2adb0f43a", "label": "U", "edit": "reversal", "style": 4, "design_reason": "pace", "phrase": "bookings losing momentum"}
+{"id": "b2b22b2e5797c5", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": ""}
+{"id": "f490f80ad2e8cc", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "9e085b954f24f7", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "a661bc7f074b0f", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "93c5f4cb91fa12", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "324ab28756e363", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "fb4c3965395a52", "label": "U", "edit": "reversal", "style": 0, "design_reason": "competitor", "phrase": "a rival raising its fees"}
+{"id": "ab337363b89168", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "8ec5bff38c5d20", "label": "U", "edit": "reversal", "style": 3, "design_reason": "pace", "phrase": "a slowdown in booking pace"}
+{"id": "e04f70b454715a", "label": "S", "edit": "clean", "style": 3, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "ad84e93aafb425", "label": "N", "edit": "direction", "style": 2, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "1c3032dec0824f", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "d88c53bef2518b", "label": "N", "edit": "direction", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "e94fddbbd75171", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": ""}
+{"id": "3679bd8a13602c", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "6de077e6cd003a", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "f89f86a624552d", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "festival", "phrase": "an added group booking"}
+{"id": "f94a4f8e0f9397", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "d8771a1089d40c", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "345fe807c79223", "label": "U", "edit": "reversal", "style": 2, "design_reason": "festival", "phrase": "a street fair postponed indefinitely"}
+{"id": "6b59089737295c", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": ""}
+{"id": "466b9cd26d35cb", "label": "U", "edit": "reversal", "style": 4, "design_reason": "demand", "phrase": "a recovery in demand"}
+{"id": "af47a1ce2b2736", "label": "N", "edit": "direction", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "44c74873c8ef99", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "0f664a17c5c224", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": ""}
+{"id": "b9cd4027c37c57", "label": "N", "edit": "amount", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "43fbc614c3392b", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "weather", "phrase": "a faster booking pace"}
+{"id": "76926e8e5402d6", "label": "U", "edit": "reversal", "style": 4, "design_reason": "weather", "phrase": "easing snowfall"}
+{"id": "c84d5235d87134", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "051099255f0e03", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "6174ac4a43d884", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "f405937afd2401", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "65760758182c4a", "label": "U", "edit": "reversal", "style": 1, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "042e5d4ee05347", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "7c6eca007fc0bd", "label": "N", "edit": "amount", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "1fc878a7253771", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "ed0a138bba9506", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "c4e493d3b108bb", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "613c30666d67c4", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": ""}
+{"id": "6bffbf684d1eef", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "group", "phrase": "a newly introduced policy"}
+{"id": "63b7f16e98de4d", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": ""}
+{"id": "054c3729d4f6e7", "label": "N", "edit": "amount", "style": 4, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "193e58100c4e8e", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "8710390c67b019", "label": "N", "edit": "amount", "style": 1, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "88a11552b9ed3a", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": ""}
+{"id": "901119d05dc03c", "label": "N", "edit": "amount", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "bef14e56570cde", "label": "N", "edit": "amount", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "191252c87f5457", "label": "N", "edit": "amount", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "791988416411c6", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "override", "phrase": "a faster booking pace"}
+{"id": "b0ebc4b7636ad8", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "4eb698cddb6844", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "d42090870e905c", "label": "N", "edit": "direction", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "2b059f5907195b", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "055141fbd56b87", "label": "U", "edit": "reversal", "style": 0, "design_reason": "convention", "phrase": "a canceled conference"}
+{"id": "7dff3d956c14b6", "label": "U", "edit": "reversal", "style": 3, "design_reason": "competitor", "phrase": "a competitor raising rates"}
+{"id": "da6a3045603708", "label": "U", "edit": "reversal", "style": 5, "design_reason": "demand", "phrase": "a rebound in demand"}
+{"id": "2ed4c2ee5e28a3", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "d0024cc13300a4", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "35bba5eb6066c7", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "0daefc9da53625", "label": "S", "edit": "clean", "style": 5, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "8eebf502cd0d2a", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "policy", "phrase": "an added group booking"}
+{"id": "495c8df454a738", "label": "N", "edit": "direction", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "609364f2713fc4", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "ccfa9800a807c6", "label": "N", "edit": "amount", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "9da06d21994949", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "25fc33c192fad4", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "e3345c701e4917", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "b7caee9fe6a3dc", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "93e0087e6a7153", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "68a4f2cf46cf62", "label": "U", "edit": "reversal", "style": 4, "design_reason": "group", "phrase": "a canceled group stay"}
+{"id": "6b6e490e03f427", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": ""}
+{"id": "104f1d42e021a8", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": ""}
+{"id": "a7dfce1a21473c", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "demand", "phrase": "a confirmed convention"}
+{"id": "1aa86715b2e110", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "9485b8864e8122", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "efe7559e598c3b", "label": "U", "edit": "reversal", "style": 4, "design_reason": "pace", "phrase": "a weakening booking pace"}
+{"id": "ac9a9f6b457e78", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "bfb97664397e7a", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "c0f786f75175b8", "label": "U", "edit": "reversal", "style": 3, "design_reason": "policy", "phrase": "a policy rollback"}
+{"id": "d00196de5fbd38", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "89b8278e05130b", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "2711880ee6ea4c", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": ""}
+{"id": "eecb35bb151dea", "label": "U", "edit": "reversal", "style": 5, "design_reason": "override", "phrase": "a revoked override"}
+{"id": "b6d86a72ebfc4e", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "96cf791306dcce", "label": "S", "edit": "clean", "style": 2, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "977febe9cd1437", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "3f49787770aa1c", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": ""}
+{"id": "ead310818f4f36", "label": "S", "edit": "clean", "style": 2, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "5cfd0b5a0a0d5a", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "6ae76672a3625f", "label": "U", "edit": "reversal", "style": 2, "design_reason": "weather", "phrase": "an end to the blizzard"}
+{"id": "c989b45587fe9b", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "festival", "phrase": "a faster booking pace"}
+{"id": "3f3479982b8aac", "label": "N", "edit": "direction", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "96ea141f7f9ea5", "label": "N", "edit": "direction", "style": 5, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "15e3314e785bcc", "label": "S", "edit": "clean", "style": 4, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "cc9bbc60898169", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "db821e30c551be", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "d81860400d1a9a", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "8f2b30127ce0ce", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "81932b3c5603a7", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "69ce3284ebe598", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "0f4b5bc81d75aa", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "02f130ba42024e", "label": "N", "edit": "direction", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "c6dd47a851fd38", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "0ae9b6db1aafd2", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "b504e116e4d723", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "b68e57b2106ee2", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": ""}
+{"id": "4f70af9000180d", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "a3975f9d5231b9", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": ""}
+{"id": "c38085c1d2fa51", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "27fea604746f50", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "b84749baaed83a", "label": "N", "edit": "amount", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "800157c6b605d8", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "8a552f66199a54", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "8b89e3a98f93d0", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "2a77106c03ec2f", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "00b3f6e7247939", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "override", "phrase": "a competitor price cut"}
+{"id": "569a2c0c566bdf", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "1d5dff62e61cb7", "label": "U", "edit": "reversal", "style": 2, "design_reason": "policy", "phrase": "a new rule being abandoned"}
+{"id": "ea108f54ab893e", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "1709090d3a8a38", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "66ab0a01d06ea7", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "afdb1a42979af6", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "d590b10551256b", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "4186c6ec6c21d3", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "dae7602351c3ef", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "pace", "phrase": "a manager override being applied"}
+{"id": "0a643037774d91", "label": "N", "edit": "amount", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "5f2561549b8a0c", "label": "N", "edit": "direction", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "5647e96e61e7f9", "label": "N", "edit": "amount", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "2c9532f81bb899", "label": "N", "edit": "direction", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "6cf010134e8b30", "label": "S", "edit": "clean", "style": 5, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "43bcb037c44c55", "label": "N", "edit": "amount", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "32a20cc94df25a", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "e7e179b7876e9b", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "policy", "phrase": "weaker demand"}
+{"id": "aa513dad7fa0de", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "4926c2930d0eca", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "25d1d3eae97523", "label": "N", "edit": "direction", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "03227793b7fe15", "label": "S", "edit": "clean", "style": 4, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "f5462276a8c0f2", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": ""}
+{"id": "0d0eb037ec31e6", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "d35845aac4c38b", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "d4c98f5a88c8cd", "label": "N", "edit": "amount", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "821e517efd4389", "label": "U", "edit": "reversal", "style": 3, "design_reason": "policy", "phrase": "a rescinded policy"}
+{"id": "e760dc40838935", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "967ab4cef7c5db", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "d983e252bc54e7", "label": "N", "edit": "amount", "style": 4, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "d95ed4a0d831e2", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": ""}
+{"id": "aad52f380784c9", "label": "N", "edit": "direction", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "bc856c393bbbe0", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "c93c7b14369aa6", "label": "N", "edit": "amount", "style": 1, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "b44104481f9783", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "4040a6f4cbe3bd", "label": "U", "edit": "reversal", "style": 1, "design_reason": "festival", "phrase": "a carnival being called off"}
+{"id": "c559e942f76797", "label": "N", "edit": "direction", "style": 1, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "d37bf323c241b1", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "f497d649a0373c", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "demand", "phrase": "a confirmed convention"}
+{"id": "c587ccf9b53b09", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "policy", "phrase": "a faster booking pace"}
+{"id": "90b03d37ecb5db", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "pace", "phrase": "a newly introduced policy"}
+{"id": "14cbcfeca0aae8", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "9fe975d45dafdd", "label": "U", "edit": "reversal", "style": 0, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "edd991aae26012", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "1a06c116f086e2", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "0c0829a4dbe648", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "a494314094fae4", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "fe78ac73af346a", "label": "N", "edit": "direction", "style": 2, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "f375fe21c666a7", "label": "N", "edit": "direction", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "fbb6e6dcbc2ca9", "label": "N", "edit": "direction", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "26f2af55bb08ce", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": ""}
+{"id": "9a0ca076918297", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "1f420fcb1ea6e1", "label": "U", "edit": "reversal", "style": 2, "design_reason": "weather", "phrase": "improving weather conditions"}
+{"id": "73e5d763beba12", "label": "S", "edit": "clean", "style": 2, "design_reason": "override", "phrase": ""}
+{"id": "a85c02d4bd65a3", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": ""}
+{"id": "ca548cbbb08678", "label": "S", "edit": "clean", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "ba91528ed7e7f7", "label": "N", "edit": "direction", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "6545aa8831e6b1", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "b94e76b4325d48", "label": "N", "edit": "direction", "style": 0, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "7dccb612db10fb", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "c396201ab50a1e", "label": "N", "edit": "direction", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "b378b0aab9d74f", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "d709617ab47744", "label": "N", "edit": "direction", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "8ea26ef0e24f8f", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "56aed390d4c976", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "35219068db50d4", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "088fb36cae6a72", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "c2d533a08f4625", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "b1e0200b069487", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "70bd8a9c11e0cb", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": ""}
+{"id": "362041f9271c37", "label": "S", "edit": "clean", "style": 4, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "5999c4bf78d694", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "a49bc9c3a07256", "label": "U", "edit": "reversal", "style": 3, "design_reason": "festival", "phrase": "a festival cancellation"}
+{"id": "a0af00ff3b0035", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": ""}
+{"id": "a2e217e1acb008", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "34e6667e8a9e74", "label": "N", "edit": "direction", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "211091c7bdf543", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "b8b71f77b3e3c7", "label": "U", "edit": "reversal", "style": 2, "design_reason": "group", "phrase": "the group pulling out"}
+{"id": "0e6f57daa6983c", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "042c7e0204d423", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "pace", "phrase": "severe weather"}
+{"id": "04cc20e2cc2fcc", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "c37fe06146787f", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "b54ad107649db4", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "7a1e82a2babb3c", "label": "N", "edit": "amount", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "ec8979d3c694c0", "label": "U", "edit": "reversal", "style": 1, "design_reason": "group", "phrase": "a room block being released"}
+{"id": "27491c2b3ffa66", "label": "N", "edit": "direction", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "af7bda0f6db793", "label": "N", "edit": "amount", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "6f3431bff46206", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "d22bbf6b57f6da", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "ab9b9115b11b34", "label": "N", "edit": "direction", "style": 5, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "13982236f6696c", "label": "S", "edit": "clean", "style": 5, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "ff2f1529c9c00e", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "694386585d4b49", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "dc5cb29402813a", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "convention", "phrase": "weaker demand"}
+{"id": "bd518248506200", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "3209302a89ec76", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "2e6af15f2b670a", "label": "N", "edit": "amount", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "d63152d087060e", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "149179b97b1e7e", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "a798a07a31461a", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "policy", "phrase": "weaker demand"}
+{"id": "3f3b9c9190c9b7", "label": "S", "edit": "clean", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "b8970dfb6f0024", "label": "U", "edit": "reversal", "style": 5, "design_reason": "convention", "phrase": "withdrawal of the convention"}
+{"id": "703a2d13cfbca5", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "b013a770381a83", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": ""}
+{"id": "87f437ec958b2a", "label": "U", "edit": "reversal", "style": 1, "design_reason": "demand", "phrase": "an upturn in customer interest"}
+{"id": "dfb9b8c5c6d8d6", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": ""}
+{"id": "0cbe1183ed8552", "label": "S", "edit": "clean", "style": 2, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "a62cc8e2f4205f", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "c49d68dea9d859", "label": "N", "edit": "direction", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "3eaa1670e8d109", "label": "U", "edit": "reversal", "style": 2, "design_reason": "pace", "phrase": "a decelerating booking pace"}
+{"id": "9720d9142b4c4f", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "16a78280136032", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "85c5b4eb99dc2e", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "3edd11a625dd10", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "47b7b9000f6e12", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "b60bbdceaa4319", "label": "N", "edit": "amount", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "9f4b842decb830", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "a5d0b6f9ddd67b", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "e3ccb1baccf836", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "d533d8365c9eb6", "label": "N", "edit": "amount", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "eb95fc797be9d5", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "4eecee3a6717e4", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "831cd02510fc6b", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "3adf3b9e075670", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": ""}
+{"id": "9bd0812f11996c", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "7a2a7bebdebff4", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "f9a203216087ca", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "weather", "phrase": "a newly introduced policy"}
+{"id": "58a4e806507312", "label": "N", "edit": "direction", "style": 1, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "cb02a97adaaf94", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "ce9ea1d3aef766", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": ""}
+{"id": "9d8e3074576508", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "652926847845f5", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "411911ba722347", "label": "U", "edit": "reversal", "style": 1, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "1e4a60bdc89a23", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "competitor", "phrase": "severe weather"}
+{"id": "1d2c9c9ce0ee19", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "0b6084cf3cad06", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "66f00d37bfcb21", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "1d704395d8fa9a", "label": "N", "edit": "direction", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "fae4ff1e53e367", "label": "N", "edit": "direction", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "a0a0811af34405", "label": "N", "edit": "direction", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "25cbd7061c3c22", "label": "S", "edit": "clean", "style": 5, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "5d26a18b09e472", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "5fd2cf586eed42", "label": "U", "edit": "reversal", "style": 4, "design_reason": "group", "phrase": "a withdrawn block reservation"}
+{"id": "d7aa20fca17645", "label": "N", "edit": "direction", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "2e8ebad5299c35", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "e9015cf1ac4ef9", "label": "U", "edit": "reversal", "style": 5, "design_reason": "weather", "phrase": "the weather clearing up"}
+{"id": "ea4ad486fec0e0", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "21254609b57327", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": ""}
+{"id": "ace97416ea519e", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "5dc46cae316936", "label": "N", "edit": "direction", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "72321728b371db", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "e995f55c572412", "label": "N", "edit": "amount", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "0bca605edaefc5", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "96d68d8afbf94b", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "6960e60eb2e405", "label": "N", "edit": "direction", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "0423baae13aa00", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "d836263c686179", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "a0297f26108e2a", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "e460d871673f19", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "d0a1a039d4d6be", "label": "N", "edit": "direction", "style": 3, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "366aa4ba18847b", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "policy", "phrase": "weaker demand"}
+{"id": "060400eb0171eb", "label": "N", "edit": "amount", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "b4396a90d505fc", "label": "N", "edit": "amount", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "9b6312a1402183", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "6fc04aa389afbb", "label": "S", "edit": "clean", "style": 1, "design_reason": "group", "phrase": ""}
+{"id": "a494249e497aa6", "label": "S", "edit": "clean", "style": 1, "design_reason": "weather", "phrase": ""}
+{"id": "faccfbd0ecf473", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "f81bb0efc6a186", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "1edf1b663eb527", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "aefd4ca850c998", "label": "N", "edit": "amount", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "68aa96f3112d76", "label": "U", "edit": "reversal", "style": 4, "design_reason": "competitor", "phrase": "a price hike by a rival"}
+{"id": "ec3b433e5f290b", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "223062a0105e93", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "342bc929fe7dee", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "1efe9451b3f933", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": ""}
+{"id": "c69be1e24b9718", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "0550039925582c", "label": "U", "edit": "reversal", "style": 3, "design_reason": "policy", "phrase": "a policy being revoked"}
+{"id": "76930ca2fc3c1e", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "7b64aa0ac689f8", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "39049309b1809a", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": ""}
+{"id": "21c8e6d019a6f5", "label": "U", "edit": "reversal", "style": 0, "design_reason": "override", "phrase": "a manager override being removed"}
+{"id": "129bf156e3bb33", "label": "S", "edit": "clean", "style": 2, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "9dd3045fae5d76", "label": "U", "edit": "reversal", "style": 1, "design_reason": "override", "phrase": "a manual adjustment being undone"}
+{"id": "62a6ad8ce213d2", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "6e46e67b67bfbd", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": ""}
+{"id": "36da27723e890c", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "pace", "phrase": "severe weather"}
+{"id": "d9061a55d7e7a4", "label": "S", "edit": "clean", "style": 1, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "50e336991af7bc", "label": "N", "edit": "direction", "style": 3, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "a857c7b4b24ae5", "label": "N", "edit": "amount", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "e2cc2173b9b4a2", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "ad364dc125aa73", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "competitor", "phrase": "an added group booking"}
+{"id": "183035eba6beaf", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "6d57b9e396aa73", "label": "N", "edit": "direction", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "756bd9085cff3e", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "2916c371fa49ca", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "5f912805a23f14", "label": "N", "edit": "amount", "style": 1, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "b9318bb25b03ca", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": ""}
+{"id": "8221b184e08586", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": ""}
+{"id": "4926d9e4468dbf", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "656f310630eb84", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "d215f2c81c8002", "label": "N", "edit": "direction", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "41adc5a1635721", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": ""}
+{"id": "d8c3b49f7b9c65", "label": "N", "edit": "amount", "style": 2, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "21f51671e83e56", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "competitor", "phrase": "a confirmed convention"}
+{"id": "15807f252fed04", "label": "U", "edit": "reversal", "style": 1, "design_reason": "override", "phrase": "a rescinded manual adjustment"}
+{"id": "03c89be66f8849", "label": "N", "edit": "amount", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "6d490acd71240f", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "4fc059d949c74b", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "b13b841f12d130", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "1041dc2fdd51e6", "label": "N", "edit": "direction", "style": 3, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "e589065af33290", "label": "N", "edit": "amount", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "689a0d1f71be80", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "pace", "phrase": "weaker demand"}
+{"id": "2988b066b9306f", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "competitor", "phrase": "a newly introduced policy"}
+{"id": "5a5f28b789a758", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "competitor", "phrase": "a newly introduced policy"}
+{"id": "6ddef5c731a921", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "competitor", "phrase": "weaker demand"}
+{"id": "b3a3e715e90da5", "label": "N", "edit": "amount", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "563d30845afe98", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "18a244c0afd756", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "52d517282985f3", "label": "U", "edit": "reversal", "style": 2, "design_reason": "convention", "phrase": "organizers abandoning the convention"}
+{"id": "4495e0dd95b823", "label": "N", "edit": "direction", "style": 5, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "47e1be995b945e", "label": "N", "edit": "amount", "style": 4, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "b631c28d7cdb03", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "ce577519e48538", "label": "N", "edit": "amount", "style": 2, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "0d8b23bb075733", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "1733cd0729466b", "label": "N", "edit": "amount", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "72a08b60419e58", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "5e050336663023", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "af3f1c0f9346b0", "label": "U", "edit": "reversal", "style": 1, "design_reason": "festival", "phrase": "postponement of the street fair"}
+{"id": "d517555eebd992", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "55db5ec45edc34", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": ""}
+{"id": "2ed0fead975ec0", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "9b3aeadbe9fd5e", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": ""}
+{"id": "8d8678d1cc9e6a", "label": "U", "edit": "reversal", "style": 3, "design_reason": "competitor", "phrase": "a rival raising its fees"}
+{"id": "1c815f4291eb14", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "36e07e8677820b", "label": "U", "edit": "reversal", "style": 0, "design_reason": "convention", "phrase": "a summit that fell through"}
+{"id": "713185c38b4a02", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "0ecd23deba9793", "label": "U", "edit": "reversal", "style": 2, "design_reason": "override", "phrase": "a reversed manual adjustment"}
+{"id": "81b18e8b43e78c", "label": "N", "edit": "amount", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "8d2485ff113cec", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "d8681d5df987be", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "0db0db431604dd", "label": "S", "edit": "clean", "style": 4, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "b7104ecf4becf8", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "3a5fd3fa21cc93", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "45be09d4d9a11a", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "8bdf48de929e84", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "164c6f1973f3d5", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": ""}
+{"id": "0fbd1e0dac34b6", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": ""}
+{"id": "237b2a98a4d95f", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "8e68423ea11136", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "99ec46d33060bf", "label": "N", "edit": "amount", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "257def402740f0", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "1ad8d5c32dd8ca", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "e12c8cb3daeb3c", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "4278caec14c2e0", "label": "N", "edit": "direction", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "03d6ce23a85bd8", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "1ef16298e3a87f", "label": "N", "edit": "amount", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "86d9292fd08139", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": ""}
+{"id": "e84d7b3c1c2e90", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "bd994804665bc9", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "56473555792313", "label": "U", "edit": "reversal", "style": 3, "design_reason": "weather", "phrase": "milder weather"}
+{"id": "0d02b01e78c5f3", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "114a533ad4f885", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": ""}
+{"id": "a2284e9548bb0a", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "convention", "phrase": "a scheduled festival"}
+{"id": "d1ab454fcf2771", "label": "S", "edit": "clean", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "1e3a8be1bcf616", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "03bda283549008", "label": "S", "edit": "clean", "style": 2, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "f905176479d882", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": ""}
+{"id": "c967a8ab139500", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "16634af091f416", "label": "N", "edit": "direction", "style": 1, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "e75c1f2f4768d1", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "convention", "phrase": "a competitor price cut"}
+{"id": "0ba6502daafcd5", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "festival", "phrase": "a newly introduced policy"}
+{"id": "6df6290d1f450e", "label": "S", "edit": "clean", "style": 1, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "3fd58b17be3f12", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "56fe4a3efaa6c4", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "faab50c704f482", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "ab2a05f869b5b7", "label": "U", "edit": "reversal", "style": 5, "design_reason": "convention", "phrase": "a canceled industry summit"}
+{"id": "8016205c7ffa99", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "3652248495eeed", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": ""}
+{"id": "f95055d08a5d41", "label": "N", "edit": "direction", "style": 4, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "79245906d60a8a", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "56ce94f9e7c3b3", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "5121a8c8b3b428", "label": "S", "edit": "clean", "style": 5, "design_reason": "override", "phrase": ""}
+{"id": "1093e7b0908779", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "group", "phrase": "a confirmed convention"}
+{"id": "398e9cc405aca4", "label": "S", "edit": "clean", "style": 1, "design_reason": "convention", "phrase": ""}
+{"id": "15e6c1c9783641", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "6d0f05160641d9", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "5fe4c5405bb716", "label": "N", "edit": "direction", "style": 2, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "0f4344cbf8cdfb", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "demand", "phrase": "a confirmed convention"}
+{"id": "8d4c399fdca744", "label": "N", "edit": "direction", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "305ac15baa9c06", "label": "S", "edit": "clean", "style": 1, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "358d0eaa5cfb47", "label": "N", "edit": "direction", "style": 1, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "993f7dcf7c5098", "label": "S", "edit": "clean", "style": 4, "design_reason": "festival", "phrase": ""}
+{"id": "162c7dfe103a76", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "294583ca891791", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "d060a88b08e331", "label": "N", "edit": "direction", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "1ddbef1c5233f0", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "d56bedb24f2676", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "53da7c3b9b01aa", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "cfd3ec0228e96a", "label": "N", "edit": "direction", "style": 2, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "a81f232b14aabc", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "341ef4306e4ca2", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "b9b1dc91a8b69f", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "984f755c8d63c7", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "2b68cadc9859f0", "label": "N", "edit": "direction", "style": 3, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "a3e18756930979", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "competitor", "phrase": "weaker demand"}
+{"id": "fe81979ad7bf90", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "f27f47ffc7529a", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "86114cfe5da4cc", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "760026e9017fa2", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "92577ed8313cae", "label": "N", "edit": "amount", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "829de9fa5d9844", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "b64bfa68d4ae33", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "a1fd1176b382ba", "label": "N", "edit": "amount", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "8518ad1176a4c8", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "07aba4dcc61ee2", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "ee33c8195f084d", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "bef0dc36ede010", "label": "N", "edit": "direction", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "4eb839f6ea04af", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "9e23fbd193fe1d", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "weather", "phrase": "a faster booking pace"}
+{"id": "e4e3e1c487e178", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "a775aaeac07e40", "label": "U", "edit": "reversal", "style": 0, "design_reason": "policy", "phrase": "a rollback of a rule change"}
+{"id": "c38c9a8fa09ff2", "label": "U", "edit": "unsupported", "style": 1, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "c6d63ab5159752", "label": "N", "edit": "direction", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "30b474ce635312", "label": "N", "edit": "amount", "style": 4, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "b10e9053dd29d8", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "override", "phrase": "a competitor price cut"}
+{"id": "381618baf14e33", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "54b33bb696e8d1", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": ""}
+{"id": "f56d3b58c77af8", "label": "U", "edit": "reversal", "style": 4, "design_reason": "convention", "phrase": "a postponed regional conference"}
+{"id": "fc23c141ff7cbd", "label": "S", "edit": "clean", "style": 1, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "1b95eb3e2f0fc8", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "3d0c541c9fd8e2", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "1d756af62b2afb", "label": "N", "edit": "direction", "style": 5, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "b98c0f6e240b89", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "6447fd511d1078", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "05f7f7a1a6ee58", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "d14e58ab6d1e01", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "group", "phrase": "a scheduled festival"}
+{"id": "d0382d56d4bdba", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "af58f5c34565a4", "label": "N", "edit": "direction", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "607a4ba0c307e9", "label": "N", "edit": "direction", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "e63aaecd0be495", "label": "S", "edit": "clean", "style": 2, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "c9c4ba3c459675", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "8c3e944c6ba781", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "3ae2b54b095732", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "pace", "phrase": "a faster order pace"}
+{"id": "2d4f6f826db816", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "2fc396154a8b99", "label": "S", "edit": "clean", "style": 2, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "3ec758ca8f702c", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "0eee6928bc155e", "label": "S", "edit": "clean", "style": 1, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "0631a355a80247", "label": "S", "edit": "clean", "style": 4, "design_reason": "demand", "phrase": ""}
+{"id": "902df5f4ee5a49", "label": "N", "edit": "direction", "style": 3, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "50e6ac98126d68", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "group", "phrase": "a scheduled festival"}
+{"id": "9aecc72d33b037", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "festival", "phrase": "weaker demand"}
+{"id": "770df94b255e1b", "label": "N", "edit": "amount", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "270d6c32836c7e", "label": "U", "edit": "reversal", "style": 4, "design_reason": "group", "phrase": "a lost group reservation"}
+{"id": "f308073cd0ce37", "label": "S", "edit": "clean", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "afacb4d2988b16", "label": "N", "edit": "amount", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "a13436eac5a545", "label": "N", "edit": "direction", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "dfc129e0245e79", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "weather", "phrase": "weaker demand"}
+{"id": "d1ca23b3d9cec1", "label": "N", "edit": "direction", "style": 4, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "080a6d9f5e1db7", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "f44868b367bc2b", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "21b0a551dc937e", "label": "N", "edit": "direction", "style": 2, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "e50bd89e31bb57", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "3fd5f61eedba02", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "competitor", "phrase": "a manager override being applied"}
+{"id": "324931bf894949", "label": "U", "edit": "reversal", "style": 2, "design_reason": "competitor", "phrase": "a competing property charging more"}
+{"id": "18d7468646c61e", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "a276b4562861f7", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "policy", "phrase": "a faster order pace"}
+{"id": "563e1864a6d641", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "convention", "phrase": "a scheduled festival"}
+{"id": "aa12331cfb43b4", "label": "N", "edit": "amount", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "24112ed8362867", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "6c6b85f054188b", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": ""}
+{"id": "4d3ea1abb26b98", "label": "S", "edit": "clean", "style": 4, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "7d36d6a5339c86", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "8d2a0826633123", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "festival", "phrase": "a newly introduced policy"}
+{"id": "3bc37940916757", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "convention", "phrase": "a faster booking pace"}
+{"id": "8fe6eea1f486d9", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "4cf00fe0f8624f", "label": "U", "edit": "reversal", "style": 4, "design_reason": "festival", "phrase": "a scrapped neighborhood festival"}
+{"id": "8719252607ad2e", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "8326320b6ac325", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "555bd90f6645f6", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "56aca19d34dfd7", "label": "U", "edit": "reversal", "style": 3, "design_reason": "override", "phrase": "a rescinded manual adjustment"}
+{"id": "5a54c7b9cc6e3d", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "7fdefa107a4f76", "label": "N", "edit": "amount", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "b1728965abcc6f", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "5650ed83101313", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": ""}
+{"id": "161a9551ab1787", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "4b21878ebdda38", "label": "N", "edit": "amount", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "798e9e1f1935d6", "label": "S", "edit": "clean", "style": 2, "design_reason": "demand", "phrase": ""}
+{"id": "4feb2eb9b8a0c4", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "festival", "phrase": "a confirmed convention"}
+{"id": "55c22eb1bd06fe", "label": "S", "edit": "clean", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "23112db6b6ff6e", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "pace", "phrase": "severe weather"}
+{"id": "b180a5e1e4fea2", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "convention", "phrase": "severe weather"}
+{"id": "4697b41ab1493d", "label": "S", "edit": "clean", "style": 4, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "775b9fb76ebcf8", "label": "U", "edit": "reversal", "style": 0, "design_reason": "group", "phrase": "a canceled group booking"}
+{"id": "7a607df9d7e07d", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "acfac0cab70bd7", "label": "N", "edit": "amount", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "e0508165d6eb1c", "label": "U", "edit": "reversal", "style": 1, "design_reason": "demand", "phrase": "a surge in buyer interest"}
+{"id": "0ee5f6aa8f6116", "label": "N", "edit": "direction", "style": 4, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "4be5f2ea9fc03a", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "eb7fe6d77ec315", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "ca5b4e9fc0b228", "label": "N", "edit": "amount", "style": 3, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "56a87b768b4337", "label": "N", "edit": "amount", "style": 3, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "0935bd1f9cd3e5", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "pace", "phrase": "a manager override being applied"}
+{"id": "2667734c72c7d8", "label": "U", "edit": "reversal", "style": 2, "design_reason": "override", "phrase": "a rescinded manual adjustment"}
+{"id": "53c942d7999c59", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "3dd11656fcad6d", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "7f3c16bf667e0f", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": ""}
+{"id": "c5e2dcc22cddd8", "label": "N", "edit": "direction", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "029449cec9ea2b", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "3d8dfe6ab67824", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "demand", "phrase": "a manager override being applied"}
+{"id": "d0e2f46a5db4a5", "label": "N", "edit": "direction", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "93f1682e43f922", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "160878a45088de", "label": "U", "edit": "reversal", "style": 2, "design_reason": "demand", "phrase": "stronger than expected demand"}
+{"id": "7c393143bfd757", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "9e4b6ed4cec1f7", "label": "N", "edit": "direction", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "8b6c55169b3257", "label": "U", "edit": "reversal", "style": 5, "design_reason": "override", "phrase": "the cancellation of a manual adjustment"}
+{"id": "564dce3eb674e8", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "competitor", "phrase": "a faster booking pace"}
+{"id": "4d86abff5cf4ad", "label": "U", "edit": "reversal", "style": 1, "design_reason": "demand", "phrase": "demand picking up"}
+{"id": "aef4483707e3de", "label": "S", "edit": "clean", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "f664c9893c4b92", "label": "N", "edit": "amount", "style": 5, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "897bc0e024d61a", "label": "S", "edit": "clean", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "d1267af3312699", "label": "N", "edit": "amount", "style": 3, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "38f2758a075495", "label": "S", "edit": "clean", "style": 1, "design_reason": "festival", "phrase": "a scheduled festival"}
+{"id": "fe2c2196ab66ad", "label": "U", "edit": "reversal", "style": 4, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "f6d0a470c2a500", "label": "N", "edit": "amount", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "bca6090232e158", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "78c431242090b3", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "7e64c12a737944", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "ca6de49327120e", "label": "N", "edit": "amount", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "232144d5ca1c07", "label": "S", "edit": "clean", "style": 1, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "5b2f7c353433e5", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "3714823ba823a4", "label": "N", "edit": "direction", "style": 4, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "0d02f849d70ebd", "label": "U", "edit": "reversal", "style": 0, "design_reason": "override", "phrase": "a manager override being rescinded"}
+{"id": "c46a77afa14b25", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "2f03f5f706cb6d", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "override", "phrase": "a newly introduced policy"}
+{"id": "ebaca4a3da5af6", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "d30b93e467c7e4", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "f0bd607386a798", "label": "S", "edit": "clean", "style": 5, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "73c668029ccab0", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "892a66fed8dc82", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "policy", "phrase": "a faster order pace"}
+{"id": "df5d0e943b5f4e", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "override", "phrase": "an added group booking"}
+{"id": "5e99107043daeb", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "803478a41373ac", "label": "U", "edit": "different_reason", "style": 4, "design_reason": "weather", "phrase": "a faster booking pace"}
+{"id": "accf444d8e0ef2", "label": "N", "edit": "direction", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "21008c56eefb7e", "label": "N", "edit": "direction", "style": 2, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "ce4b6fb061d505", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "366cb80fa4d621", "label": "U", "edit": "reversal", "style": 5, "design_reason": "weather", "phrase": "the storm dying out"}
+{"id": "c8404063dc5681", "label": "U", "edit": "reversal", "style": 3, "design_reason": "convention", "phrase": "the conference being scrapped"}
+{"id": "d57dded990d70f", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "d039441d23c871", "label": "N", "edit": "direction", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "c0dc7b59f400e0", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "demand", "phrase": "a newly introduced policy"}
+{"id": "c6e0653a5f2084", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": ""}
+{"id": "3aa4be2d30d078", "label": "N", "edit": "direction", "style": 3, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "6070d061d9903c", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "policy", "phrase": "a manager override being applied"}
+{"id": "557339bb093bee", "label": "N", "edit": "direction", "style": 0, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "f007302b1d769e", "label": "N", "edit": "direction", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "5c79e1d76563eb", "label": "U", "edit": "unsupported", "style": 5, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "ce32d04d10a889", "label": "U", "edit": "reversal", "style": 0, "design_reason": "policy", "phrase": "a reversed policy decision"}
+{"id": "d1f6ba74d54741", "label": "U", "edit": "unsupported", "style": 4, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "8baea4f1b1657e", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "override", "phrase": "an added group booking"}
+{"id": "840f9e50e4e19a", "label": "S", "edit": "clean", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "8741aa98532f6d", "label": "S", "edit": "clean", "style": 0, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "ad56645d070b45", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "4548ead6e9b3e5", "label": "U", "edit": "reversal", "style": 2, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "71e65452c61721", "label": "U", "edit": "reversal", "style": 0, "design_reason": "festival", "phrase": "a festival cancellation"}
+{"id": "da89dacbffd1d7", "label": "N", "edit": "amount", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "3d983f8449102b", "label": "N", "edit": "amount", "style": 3, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "4a3f66e5a41a07", "label": "N", "edit": "amount", "style": 2, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "0b44953e06b4e3", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "df29c9ae79b0dc", "label": "S", "edit": "clean", "style": 5, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "1f7d54501da195", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "pace", "phrase": "a newly introduced policy"}
+{"id": "277d84c091f372", "label": "U", "edit": "different_reason", "style": 5, "design_reason": "competitor", "phrase": "a confirmed convention"}
+{"id": "841015696c8655", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "2b0c5c211fbfc1", "label": "S", "edit": "clean", "style": 5, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "65da46e4030758", "label": "S", "edit": "clean", "style": 3, "design_reason": "policy", "phrase": ""}
+{"id": "c82836156aeb49", "label": "N", "edit": "amount", "style": 5, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "713e6f8f8a3d85", "label": "U", "edit": "different_reason", "style": 1, "design_reason": "override", "phrase": "a competitor price cut"}
+{"id": "66e402cec730f1", "label": "U", "edit": "reversal", "style": 0, "design_reason": "festival", "phrase": "an abandoned carnival"}
+{"id": "851ffc57065b4e", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": ""}
+{"id": "bda6543f6622ce", "label": "N", "edit": "amount", "style": 1, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "562792f8adfad8", "label": "S", "edit": "clean", "style": 1, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "f5ff75862a5e1a", "label": "U", "edit": "reversal", "style": 5, "design_reason": "group", "phrase": "a group canceling its stay"}
+{"id": "3986e4879185ae", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "competitor", "phrase": "weaker demand"}
+{"id": "db2d2271f2fd85", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "ec6bc7e8e3097b", "label": "S", "edit": "clean", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "81d48cc93aa5d3", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "an approved manual adjustment"}
+{"id": "4e8a35f9f569a5", "label": "S", "edit": "clean", "style": 3, "design_reason": "festival", "phrase": ""}
+{"id": "42ec9e26c7dbbe", "label": "N", "edit": "direction", "style": 3, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "802749f8f1c12a", "label": "N", "edit": "amount", "style": 3, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "e601ee007c6acf", "label": "S", "edit": "clean", "style": 1, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "2409cd08f9ec28", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "3aabd15521fcbd", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "666441bdb07f6f", "label": "N", "edit": "amount", "style": 2, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "d0ef321ba9e84d", "label": "U", "edit": "unsupported", "style": 2, "design_reason": "pace", "phrase": "a faster booking pace"}
+{"id": "81d0cbe6957214", "label": "S", "edit": "clean", "style": 3, "design_reason": "override", "phrase": ""}
+{"id": "512db5ade306b4", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": ""}
+{"id": "0a0b28450ba642", "label": "N", "edit": "amount", "style": 2, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "3b2a4809727ad8", "label": "U", "edit": "unsupported", "style": 3, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "6896ceaf2ff2c7", "label": "S", "edit": "clean", "style": 2, "design_reason": "policy", "phrase": ""}
+{"id": "fbdb3eaedd9e30", "label": "N", "edit": "amount", "style": 0, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "c4584873ea27c3", "label": "S", "edit": "clean", "style": 5, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "6c2208e91bd918", "label": "N", "edit": "amount", "style": 0, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "d546603c4828a6", "label": "S", "edit": "clean", "style": 4, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "4bf02f51b17811", "label": "N", "edit": "amount", "style": 4, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "39cdedd9597fd9", "label": "N", "edit": "direction", "style": 4, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "008805828449e0", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": ""}
+{"id": "4d013260dfc661", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "db3a895ff85c90", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "convention", "phrase": "a confirmed convention"}
+{"id": "b8fd112e10295b", "label": "U", "edit": "unsupported", "style": 0, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "a27ab1f5e3065f", "label": "U", "edit": "reversal", "style": 0, "design_reason": "demand", "phrase": "stronger demand"}
+{"id": "304d6f04745b6c", "label": "S", "edit": "clean", "style": 3, "design_reason": "group", "phrase": "an added group booking"}
+{"id": "7d413dc1fb6ed0", "label": "U", "edit": "different_reason", "style": 0, "design_reason": "convention", "phrase": "a faster booking pace"}
+{"id": "4ea9451520314c", "label": "S", "edit": "clean", "style": 5, "design_reason": "demand", "phrase": "weaker demand"}
+{"id": "7059f9808d8be3", "label": "S", "edit": "clean", "style": 0, "design_reason": "override", "phrase": ""}
+{"id": "d8aea45a18f632", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "weather", "phrase": "a confirmed convention"}
+{"id": "2bc734f8246d84", "label": "S", "edit": "clean", "style": 2, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "fe75a6fd3f4b87", "label": "S", "edit": "clean", "style": 1, "design_reason": "group", "phrase": "a newly secured room block"}
+{"id": "3c0ed37076ef60", "label": "S", "edit": "clean", "style": 2, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "9384b0b94fb7ba", "label": "S", "edit": "clean", "style": 4, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "4b2070f108e33a", "label": "N", "edit": "amount", "style": 3, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "efae1afee6c364", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "an accelerating booking pace"}
+{"id": "c4af6c8f829758", "label": "S", "edit": "clean", "style": 0, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "304a2c3d984c64", "label": "S", "edit": "clean", "style": 3, "design_reason": "weather", "phrase": "severe weather"}
+{"id": "00766aa967ed27", "label": "N", "edit": "direction", "style": 2, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "53bd4a17c8ace2", "label": "S", "edit": "clean", "style": 1, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "89275100d8da95", "label": "N", "edit": "amount", "style": 1, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "11d3c43f9f7ea2", "label": "N", "edit": "amount", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "0d74255b4ef656", "label": "U", "edit": "reversal", "style": 2, "design_reason": "pace", "phrase": "a deceleration in order velocity"}
+{"id": "8f654a1ce952a3", "label": "S", "edit": "clean", "style": 1, "design_reason": "policy", "phrase": "a newly adopted policy"}
+{"id": "b76d4d5763cbc9", "label": "U", "edit": "different_reason", "style": 3, "design_reason": "competitor", "phrase": "a newly introduced policy"}
+{"id": "4d5bd22c47f962", "label": "U", "edit": "reversal", "style": 0, "design_reason": "competitor", "phrase": "a competitor markup"}
+{"id": "ee177815f4ac9c", "label": "S", "edit": "clean", "style": 4, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "a4c909072ebb1d", "label": "S", "edit": "clean", "style": 0, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "8fcbec522664aa", "label": "S", "edit": "clean", "style": 5, "design_reason": "convention", "phrase": "an announced convention"}
+{"id": "9c88fd53a9151b", "label": "U", "edit": "different_reason", "style": 2, "design_reason": "pace", "phrase": "a newly introduced policy"}
+{"id": "729e18b5d75447", "label": "S", "edit": "clean", "style": 0, "design_reason": "weather", "phrase": "worsening weather"}
+{"id": "0790ac3e87f94a", "label": "S", "edit": "clean", "style": 0, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "fac6fc73a72332", "label": "N", "edit": "amount", "style": 2, "design_reason": "policy", "phrase": "a newly introduced policy"}
+{"id": "6b1c33b1ec4d3e", "label": "S", "edit": "clean", "style": 3, "design_reason": "competitor", "phrase": "a price reduction by a rival"}
+{"id": "3db7f78f9b0c0d", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "4e595133ac6fbe", "label": "S", "edit": "clean", "style": 3, "design_reason": "pace", "phrase": "an accelerating order pace"}
+{"id": "6e5a79ce760b2d", "label": "N", "edit": "direction", "style": 5, "design_reason": "override", "phrase": "a manager override being applied"}
+{"id": "0c68627547c621", "label": "S", "edit": "clean", "style": 1, "design_reason": "competitor", "phrase": "a competitor price cut"}
+{"id": "3809ca12c6476d", "label": "N", "edit": "amount", "style": 0, "design_reason": "demand", "phrase": "a decline in customer interest"}
+{"id": "f15f4bb00c5f31", "label": "U", "edit": "reversal", "style": 0, "design_reason": "competitor", "phrase": "a competitor price increase"}
+{"id": "f6bb69a9005047", "label": "S", "edit": "clean", "style": 0, "design_reason": "festival", "phrase": ""}
+{"id": "886f4fc279ffb9", "label": "N", "edit": "amount", "style": 1, "design_reason": "festival", "phrase": "a planned local festival"}
+{"id": "9254639bf22892", "label": "S", "edit": "clean", "style": 2, "design_reason": "pace", "phrase": "an accelerating order pace"}
