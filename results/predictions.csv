@@ -1,0 +1,811 @@
+id,record,industry,metric,form,gold,edit,grammar_plain,oracle_plain,grammar_signed,oracle_signed,qwen_strict,qwen_choice,qwen_few,qwen_plain,qwen_signed,smol_strict,smol_choice,smol_few,smol_plain,smol_signed
+f94a4f8e0f9397,0dc59a6e350838,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,R,R
+f89f86a624552d,cee424cdf1e815,hotel,Bookings,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+44e74cfd0ed68a,4d832e39afff28,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+ed0a138bba9506,5ccce28d85a6ff,hotel,Bookings,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+25d1d3eae97523,027dd537007fe1,hotel,Forecast occupancy,3,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,N,R
+2f148da855e8e1,cc567cd15752f0,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+0c0829a4dbe648,dc02dffdd74b24,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+425585ad9f8903,5a3733ebce6bfe,retail,Basket value,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+660375d58520ae,068567baaf5934,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+3c621b6c55e7fb,8e621857bc0fc2,hotel,Room rate,0,U,reversal,S,S,U,U,R,S,B,S,U,R,S,S,S,U
+b98c0f6e240b89,6773179d8a1fab,hotel,Bookings,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+9c65a8967721f9,15ac16313f36cc,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,U,U
+563e1864a6d641,31bd5211dc11fb,hotel,Room rate,4,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,R,R,R
+8ca12f3919b2e5,24bd587a5dbc23,hotel,Cancellations,5,U,reversal,R,S,R,U,R,S,B,R,R,R,S,B,N,B
+257def402740f0,3374b53ebeb0d3,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+e3345c701e4917,7dcccaa2874070,finance,Profit margin,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+7c7240fef41352,b3154204720d02,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+555bd90f6645f6,ed1dfebe3324be,hotel,Forecast occupancy,4,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,B,B,B
+ead310818f4f36,214be061925ff1,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+a7dfce1a21473c,6a39c6b4855bac,hotel,Forecast occupancy,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+bca6090232e158,e2566a98642d32,transport,Fare,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+d836263c686179,91da6b354fda73,hotel,Bookings,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+ba91528ed7e7f7,a9aa23c103048c,hotel,RevPAR,3,N,direction,R,N,R,N,S,S,R,N,N,R,S,R,R,R
+2ed4c2ee5e28a3,2c0a1087f11697,hotel,Room rate,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+36148edfacef07,426aa40bc9c027,hotel,Forecast occupancy,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,B,N,N
+edd991aae26012,2c7575cf48995e,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,R,R,R,S,R,S,S
+35219068db50d4,4dbda7da5222d1,hotel,Bookings,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,S,S
+0181ad06c178f2,7296deb897ae22,hotel,Bookings,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+ff5f495e281949,702850510669b7,hotel,Bookings,3,U,unsupported,R,U,R,U,R,S,B,B,B,R,S,R,B,B
+f88d169369fb26,98a2306412878b,hotel,RevPAR,4,U,different_reason,R,U,R,U,R,S,R,U,U,R,S,R,U,U
+e2cc2173b9b4a2,c1542c93a66d87,retail,Conversion rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,R,R
+5cfd0b5a0a0d5a,9b37c0224226d2,retail,Basket value,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+9f4b842decb830,63d6efceb56052,hotel,Room rate,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+c0f786f75175b8,71dd861cd1f89a,hotel,Room rate,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,S,S,U
+58a4e806507312,b2dc5e5cfbbeff,hotel,Forecast occupancy,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+2321a0be90096b,6d57a3686594db,hotel,Room rate,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+d37bf323c241b1,fd1deadeb5b132,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,S,N,N,R,S,R,N,R
+d8c3b49f7b9c65,214be061925ff1,hotel,RevPAR,2,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+43bcb037c44c55,7d581bc82152f0,hotel,Bookings,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,B,N,R
+fe2c2196ab66ad,f1ef8d6951f146,finance,Operating costs,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,S,U
+b84749baaed83a,cc650025c51066,hotel,Bookings,0,N,amount,N,N,N,N,R,S,B,N,N,R,S,B,R,R
+1c3032dec0824f,1328e7daa47569,hotel,Bookings,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,S,R,R
+0d3176b4d17eaa,3f15e55cdf34c2,hotel,Cancellations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+0550039925582c,0dc59a6e350838,hotel,Cancellations,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,R,R
+821e517efd4389,8b8197c2dc91b5,hotel,Forecast occupancy,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,N,B
+a775aaeac07e40,e092d5ad23efbb,finance,Profit margin,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,N,B
+fb63fd93771e42,7d581bc82152f0,hotel,Bookings,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,R
+f905176479d882,71a802754d55e8,finance,Revenue,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+60e597d3c612e5,f1ee5dbef66651,hotel,Forecast occupancy,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+3d8dfe6ab67824,ad01c9835ab42e,finance,Profit margin,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+760026e9017fa2,5db51d34d13979,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+cc9bbc60898169,495593147f85e3,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+2988b066b9306f,7dcccaa2874070,finance,Profit margin,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+8ea26ef0e24f8f,5904a16490522d,hotel,Bookings,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,R,R
+a2284e9548bb0a,a3dc2b96c7d2a8,hotel,Bookings,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,B,B
+f80c9ac067bcf8,8f15f48171f494,hotel,RevPAR,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+70d9981de129fb,4eada61d2a7164,hotel,Cancellations,1,N,amount,N,N,N,N,S,S,B,N,N,R,S,B,R,R
+b10e9053dd29d8,7cb12acf0c0fad,transport,Reservations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+1c815f4291eb14,b792cf4197f5fc,transport,Fare,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+f495fa6770cca2,eac02ec5de4927,hotel,RevPAR,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,R,R
+6cc004daee8e76,aad7c03468a572,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+d8681d5df987be,e0b51b093ec724,hotel,Forecast occupancy,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+65760758182c4a,000bf962b68582,retail,Basket value,1,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,S,U
+8710390c67b019,8efd19dcb733ef,hotel,Cancellations,1,N,amount,N,N,N,N,S,S,B,N,N,R,S,B,R,R
+221bea1d48384e,18cbe1c506885a,hotel,Bookings,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,S,R,R
+18a244c0afd756,c0936cf156c00a,transport,Load factor,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,S,B,B
+76a301d5325882,132f48cefc1e62,retail,Conversion rate,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,B,N,R
+68a4f2cf46cf62,edae750fea833b,hotel,Room rate,4,U,reversal,R,S,R,U,R,S,S,S,U,R,S,B,S,U
+e995f55c572412,4fbe99af4b3d86,hotel,RevPAR,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+92a4449ef2338a,252f69c7273931,finance,Operating costs,3,N,amount,R,N,R,N,S,S,B,N,N,R,S,R,N,N
+0f0b43a87f5e7d,213ffaa92f6f21,hotel,Room rate,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+fe78ac73af346a,a21df8854137d2,hotel,Bookings,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,R,R
+0eee6928bc155e,c5c81344fc9c3e,transport,Fare,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+b6d86a72ebfc4e,8144b07f546837,hotel,Bookings,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+3d0c541c9fd8e2,0fd400333e1938,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+5a5f28b789a758,fc33449abed379,transport,Load factor,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,S,B,B
+faf90a9875f37d,9700fbe455fa81,retail,Conversion rate,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,S,N,B
+b2b747a93c23a0,377276247338cc,hotel,Bookings,0,U,different_reason,U,U,U,U,S,S,B,U,U,R,S,S,U,U
+a0a0811af34405,dc54e851635c3f,hotel,Forecast occupancy,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,R,R
+6d57b9e396aa73,12a6ed0693d6de,hotel,Room rate,0,N,direction,N,N,N,N,S,S,B,N,N,R,S,S,R,R
+223062a0105e93,acc52906804571,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,N,N
+9254639bf22892,0916ae3a51dc03,finance,Revenue,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+4ea9451520314c,da4e0209596492,retail,Orders,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+fe81979ad7bf90,0182d80b9ea441,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,S,S
+a1fd1176b382ba,0d1e261100ea8b,retail,Orders,5,N,amount,R,N,R,N,S,S,S,N,N,R,S,R,R,R
+0370fa4311fbd8,648fe6de149f7d,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+042e5d4ee05347,aee53abdcc7bf8,hotel,Bookings,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,S,S
+da89dacbffd1d7,67fab1ec04fc08,hotel,Cancellations,0,N,amount,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+a3e18756930979,c1542c93a66d87,retail,Conversion rate,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,S,B,B
+d8aea45a18f632,6773179d8a1fab,hotel,Bookings,2,U,different_reason,U,U,U,U,S,S,B,U,U,R,S,R,U,U
+366cb80fa4d621,76f63768eeeecb,hotel,Cancellations,5,U,reversal,R,S,R,R,R,S,B,N,R,R,S,B,R,R
+35bba5eb6066c7,2d8c0c882be741,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+7dccb612db10fb,06c5796257743d,hotel,Forecast occupancy,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+55c22eb1bd06fe,57ddfc8e0f5543,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+f63b43ffc446f4,74cd3f0f0920d1,hotel,RevPAR,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+6b1c33b1ec4d3e,2d8a0bf0b307a9,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+3972b8ed2db1b5,cb76877829fc87,hotel,Cancellations,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+7a607df9d7e07d,6bbf549da21667,hotel,Room rate,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+609364f2713fc4,c391bca92363a9,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,N,N
+688c85d6b7619f,6feb1345e7cab4,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,R,R,R,S,B,R,R
+c989b45587fe9b,ce7c4cc5c3163e,hotel,Forecast occupancy,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+27491c2b3ffa66,2b076f1187ce36,hotel,Cancellations,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+6545aa8831e6b1,18cbe1c506885a,hotel,Bookings,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+886f4fc279ffb9,1cf8e0e81dbefe,hotel,Room rate,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+63b7f16e98de4d,5148a75c23ce49,finance,Profit margin,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+90b03d37ecb5db,c90840b7639ca3,transport,Fare,1,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+ace3c2adb0f43a,3eaffd871027fd,hotel,Cancellations,4,U,reversal,R,R,R,R,R,S,B,R,R,R,S,B,R,R
+0d0eb037ec31e6,377276247338cc,hotel,Bookings,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+b180a5e1e4fea2,44cd33974a6b01,hotel,Room rate,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+9c88fd53a9151b,0916ae3a51dc03,finance,Revenue,2,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+36e07e8677820b,f11056d38e2c9e,hotel,Cancellations,0,U,reversal,S,S,R,R,R,S,B,S,R,R,S,R,N,R
+277d84c091f372,de0ecb9c0dc3b7,hotel,Forecast occupancy,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+8a552f66199a54,1328e7daa47569,hotel,Bookings,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+04cc20e2cc2fcc,7f0dcb36d34f87,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+9fe975d45dafdd,5afde2b03d22a5,finance,Profit margin,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,B,N,B
+ec3b433e5f290b,eba881d249852e,transport,Fare,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+e7e7b9ba285595,be1c12cc77dbb7,hotel,Bookings,4,U,reversal,R,S,R,R,R,S,B,S,R,R,S,B,N,R
+07be7250254c2e,30a02164de06b6,hotel,Forecast occupancy,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,B,B
+4186c6ec6c21d3,5510097998eb4e,retail,Orders,3,U,unsupported,R,U,R,U,S,S,S,U,U,R,S,R,U,U
+411911ba722347,5e124531aec1fd,transport,Load factor,1,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,N,B
+6b6e490e03f427,64d932781afa68,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+892a66fed8dc82,c06f575f1225a5,transport,Reservations,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+e63aaecd0be495,efa7f27cedde77,hotel,Forecast occupancy,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,N
+6960e60eb2e405,c91cf8cf054a8f,retail,Orders,0,N,direction,N,N,N,N,S,S,R,N,N,R,S,R,N,N
+0cbe1183ed8552,727759f2f01d08,hotel,Forecast occupancy,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,N,R
+a85c02d4bd65a3,005416ad7b0bdb,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+a11a8e42002c4d,7f7e81d5cc3f33,retail,Basket value,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+104f1d42e021a8,00533b3daf5729,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+0664b868f73989,674b6975fa2f5f,hotel,Room rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+729e18b5d75447,d7e13da3a4b916,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+6070d061d9903c,15e8604c40cad3,hotel,Bookings,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,S,B,B
+b8970dfb6f0024,b6d016e4c1dcb9,hotel,Forecast occupancy,5,U,reversal,R,S,R,R,R,S,B,S,R,R,S,R,N,R
+66f00d37bfcb21,aa8cd2c242a1f6,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,S,S
+4a3f66e5a41a07,0be2ac5fe018c1,hotel,Cancellations,2,N,amount,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+3b53813df355dd,3f4c743279c116,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,S,S
+9a0ca076918297,97ce1a34fee4d5,hotel,RevPAR,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+aefd4ca850c998,4d832e39afff28,hotel,Room rate,5,N,amount,R,N,R,N,S,S,S,N,N,R,S,B,N,R
+6b59089737295c,5510097998eb4e,retail,Orders,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,S,U,U
+b2b22b2e5797c5,0cd2ad5b0a4c11,hotel,Forecast occupancy,1,S,clean,S,S,S,S,S,S,B,U,U,R,S,R,B,B
+69ce3284ebe598,4d910acd650500,transport,Fare,1,U,unsupported,U,U,U,U,S,S,S,U,U,R,S,R,U,U
+bd1255385422c5,657bf7bb7736e5,hotel,Bookings,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+65da46e4030758,4508563d4d64de,hotel,Room rate,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+0b44953e06b4e3,328940d3f4748b,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+ef5786689219c0,6cb09f8f72bd3c,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+0f290e006234d5,3c2510b24cd7e5,finance,Profit margin,4,S,clean,R,S,R,S,S,S,S,R,R,R,S,R,R,R
+8eebf502cd0d2a,77eb907def303d,hotel,RevPAR,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+0065dd9ba12f12,0340a9a2b715a1,hotel,Room rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,R,R
+abc7e4a1cf5a0e,cd2b5cfc16b33e,retail,Orders,0,S,clean,S,S,S,S,R,S,S,N,N,R,S,S,S,S
+56a87b768b4337,081afc36e92d1b,hotel,Room rate,3,N,amount,R,N,R,N,R,S,S,N,N,R,S,S,N,N
+d47f418b0618e9,afa7926134ec09,hotel,Forecast occupancy,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+719c91c3c3e863,9f4abda0349f44,hotel,Forecast occupancy,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+56aca19d34dfd7,4f93a60c205715,retail,Orders,3,U,reversal,R,S,R,U,S,S,S,S,U,R,S,R,S,U
+53da7c3b9b01aa,57ddfc8e0f5543,hotel,Room rate,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,R,R
+fae4ff1e53e367,936e5cd9ba1e0e,hotel,Bookings,5,N,direction,R,N,R,N,R,S,B,R,R,R,S,S,N,N
+1037c76ded667d,7296deb897ae22,hotel,Bookings,2,U,reversal,S,S,U,U,R,S,B,S,U,R,S,S,R,R
+23342332cd5b9d,8e2ad1456f64b1,transport,Load factor,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+d0ef321ba9e84d,523d59ac38468d,hotel,Cancellations,2,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+3db7f78f9b0c0d,0f2e48843d0fff,finance,Operating costs,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+1dfb3c0052c39a,83161b7a92d8a8,hotel,Bookings,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,S,R,R
+76926e8e5402d6,5337e5d16043ed,hotel,RevPAR,4,U,reversal,R,S,R,U,R,S,S,S,U,R,S,R,S,U
+ca6de49327120e,e499cc8329e592,finance,Revenue,5,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+39cdedd9597fd9,8734e43ae09400,hotel,RevPAR,4,N,direction,R,N,R,N,R,S,S,N,N,R,S,S,R,R
+c86c31c64beaa1,13b15bc9db0657,hotel,RevPAR,5,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,B,R,R
+495c8df454a738,dca8f1ab1eabde,hotel,Bookings,5,N,direction,R,N,R,N,R,S,B,R,R,R,S,S,N,N
+8bdf48de929e84,1e2657def19e13,hotel,Bookings,5,U,unsupported,R,U,R,U,S,S,S,R,R,R,S,B,R,R
+73dce957aafb21,77cfac45d7460c,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+6814a3a4281b0e,2710a5c50803e1,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,R,R,R,R,S,R,B,B
+fe75a6fd3f4b87,163ea62be0762b,hotel,Room rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+d039441d23c871,f708a52f318b9f,hotel,Bookings,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+32874553066c88,7118e014798a49,finance,Revenue,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+acfac0cab70bd7,ada435358f35f5,hotel,Cancellations,5,N,amount,R,N,R,N,R,S,B,R,R,R,S,R,N,N
+c5e2dcc22cddd8,7f0dcb36d34f87,hotel,Room rate,0,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+8a8517473d0b1c,8e621857bc0fc2,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+25cbd7061c3c22,cee424cdf1e815,hotel,Bookings,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+da6a3045603708,da4e0209596492,retail,Orders,5,U,reversal,R,S,R,R,R,S,B,S,R,R,S,R,S,R
+4e8a35f9f569a5,702850510669b7,hotel,Bookings,3,S,clean,R,S,R,S,S,S,S,B,B,R,S,S,R,R
+15e3314e785bcc,31bd5211dc11fb,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+b7726cb33e2aaa,648fe6de149f7d,hotel,RevPAR,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+162c7dfe103a76,4795fa439d385a,hotel,RevPAR,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+41adc5a1635721,f41131318ebddc,hotel,Cancellations,5,S,clean,R,S,R,S,S,S,B,U,U,R,S,R,R,R
+0ba6502daafcd5,71366e097c6e7e,hotel,Room rate,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,U,U
+7eb4efd78daf69,3e14223d044df0,hotel,Room rate,1,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,U,U
+62a6ad8ce213d2,21e1c2a81eab49,hotel,Room rate,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+c93c7b14369aa6,a7b0324458f83e,hotel,RevPAR,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,R,R
+984f755c8d63c7,7b1f1408fd557c,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,S,S
+564dce3eb674e8,b7ec9bc5e5b3c1,hotel,Room rate,2,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+2b0c5c211fbfc1,1bd92df8e40d79,hotel,Bookings,5,S,clean,R,S,R,S,R,S,B,R,R,R,S,S,S,S
+051099255f0e03,fa30ed5a109711,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+43fbc614c3392b,0f6936ec500a41,hotel,Forecast occupancy,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+47b7b9000f6e12,f98155125c3e48,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+0ecd23deba9793,727759f2f01d08,hotel,Forecast occupancy,2,U,reversal,S,S,U,U,R,S,B,S,U,R,S,B,N,B
+466b9cd26d35cb,05e44ae27e875e,hotel,RevPAR,4,U,reversal,R,S,R,R,S,S,S,S,R,R,S,R,S,R
+656f310630eb84,081afc36e92d1b,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+0e6f57daa6983c,4b906a3388fb37,hotel,Bookings,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+d9918bc1ae9721,49ffaa46f95374,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,B,N,N
+2c01816bcdac1a,0224c6fc9fba26,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,B,B
+f5462276a8c0f2,8e2ad1456f64b1,transport,Load factor,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+63147d6bc73adf,1fb0d2051e1a87,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+15e6c1c9783641,69bbcf3fc92fe2,hotel,RevPAR,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+0d02b01e78c5f3,aafbb55f05ed67,finance,Operating costs,3,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+7a2a7bebdebff4,8ddae93697a5de,hotel,Forecast occupancy,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+c534faf5ebe0df,2c57a11c9fc0eb,hotel,Forecast occupancy,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,B,N,N
+c335eb890446d8,a5b4097f4da473,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,S,S
+d1f6ba74d54741,f5aa370b152d8a,hotel,Room rate,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+16a78280136032,df82801e95e1c6,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+55300fb442951c,84e2c09b5486f9,hotel,Forecast occupancy,2,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,S,B,B
+faccfbd0ecf473,f26eee1d4261fb,retail,Conversion rate,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+afa7791102d14b,932017257460eb,hotel,Cancellations,2,S,clean,S,S,S,S,S,S,B,R,R,R,S,B,R,R
+8b6c55169b3257,4a6305eeb1bc34,hotel,Room rate,5,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,S,R
+088fb36cae6a72,aea1415dc63254,hotel,RevPAR,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+9e23fbd193fe1d,fa30ed5a109711,hotel,Bookings,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+694386585d4b49,f26eee1d4261fb,retail,Conversion rate,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+305ac15baa9c06,017390741c0254,hotel,Forecast occupancy,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+005d568a92c5cf,f8cee00a6b1e3a,transport,Reservations,2,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,R,R
+03c89be66f8849,8e82f4f8e95ce9,transport,Reservations,3,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,R,R
+1e10dd9f448047,5ae591fb676e7a,hotel,Room rate,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,U,U
+6dd31ecf46c70a,929ed22388a600,retail,Conversion rate,1,N,direction,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+666441bdb07f6f,7da76012952fb1,hotel,Cancellations,2,N,amount,N,N,N,N,S,S,B,N,N,R,S,B,N,N
+d1ab454fcf2771,c06f575f1225a5,transport,Reservations,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+bfb97664397e7a,97ce1a34fee4d5,hotel,RevPAR,0,U,unsupported,U,U,U,U,S,S,S,U,U,R,S,R,U,U
+ab337363b89168,ce7c4cc5c3163e,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,N
+123a90aaa74409,0d1e261100ea8b,retail,Orders,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,R,R
+0ee5f6aa8f6116,e0ddccf977d972,finance,Operating costs,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+53b33c49d1391c,69bbcf3fc92fe2,hotel,RevPAR,3,N,amount,R,N,R,N,S,S,S,N,N,R,S,R,N,N
+bef0dc36ede010,1b7fc86274f258,hotel,RevPAR,3,N,direction,R,N,R,N,R,S,R,N,N,R,S,S,N,N
+a06d03f2023c86,f57baeb56062ae,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+68eba02f526e71,7f7e81d5cc3f33,retail,Basket value,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+4234de25d4b638,f34e8c8d113b04,hotel,Cancellations,0,U,reversal,S,S,R,R,S,S,B,S,R,R,S,B,S,R
+99a2f6f1ea2884,6c1042737de898,hotel,Room rate,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,R,R
+aef4483707e3de,861cd07ec9736d,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+0423baae13aa00,f16db2eb2aacc3,retail,Basket value,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+2f03f5f706cb6d,244bccb6afe31d,hotel,Bookings,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,S,B,B
+a7986c5629afaa,e6ca7e9107ca24,retail,Conversion rate,1,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+f490f80ad2e8cc,f2a76d2a150e88,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+439ff3defe527a,50636144fa0c04,hotel,Bookings,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+bef14e56570cde,66f79c3c8d02c2,hotel,Room rate,5,N,amount,R,N,R,N,R,S,S,N,N,R,S,S,N,N
+a798a07a31461a,2d8c0c882be741,hotel,Room rate,3,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,S,U,U
+00766aa967ed27,b23ed240c13aab,hotel,Cancellations,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+689a0d1f71be80,4cb1db87104409,hotel,Cancellations,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,B,B
+2e8ebad5299c35,4e7b16b54a0da7,hotel,Bookings,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+4be5f2ea9fc03a,c0816e87fa16ea,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,N,N,R,S,S,N,N
+2ed0fead975ec0,afa7926134ec09,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+324ab28756e363,20e43ce17b9bf7,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+219a46856a2e7d,b8e9311aa94413,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,R,R,R,S,B,N,N
+0eee05fe785664,6bc28721e3dbc2,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+0ae1eed8a43fd6,1924ce86e04266,transport,Fare,5,U,different_reason,R,U,R,U,R,S,R,U,U,R,S,B,U,U
+362041f9271c37,f1ee5dbef66651,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+45be09d4d9a11a,644671af2a5473,hotel,Forecast occupancy,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,N,N
+ccfa9800a807c6,e5a49b2a3d73bf,hotel,Cancellations,2,N,amount,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+802749f8f1c12a,03070eea24561c,hotel,Room rate,3,N,amount,R,N,R,N,S,S,S,N,N,R,S,S,N,N
+08a654f14e7c57,b27c3dc255ff81,hotel,Room rate,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,S,S,U
+af99c546e4cee1,7cb12acf0c0fad,transport,Reservations,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,R
+d00196de5fbd38,05320a9f9380b7,hotel,Room rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+ef1506bcaf9fa4,3194d6a862a653,finance,Revenue,0,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+d0a0034df79116,03070eea24561c,hotel,Room rate,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,R,R
+f9a203216087ca,3a27db4df2e13f,hotel,RevPAR,3,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,S,R,R
+8b89e3a98f93d0,fa571b6fcacb67,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+56fe4a3efaa6c4,ee2d7b71774497,hotel,Bookings,4,U,unsupported,R,U,R,U,S,S,S,U,U,R,S,S,U,U
+0c68627547c621,745e6ae26252d3,transport,Reservations,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+7ecf83f22699fe,8734e43ae09400,hotel,RevPAR,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,R,R
+901119d05dc03c,9658a78b47570c,hotel,RevPAR,1,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+36da27723e890c,4d0c5f94657e00,hotel,Forecast occupancy,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+f56d3b58c77af8,83924fedb7b8d2,hotel,Bookings,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,S,U
+78c431242090b3,30128969977b59,hotel,Bookings,5,U,unsupported,R,U,R,U,R,S,B,R,R,R,S,R,U,U
+129bf156e3bb33,b5a0a2a70eb3c5,hotel,Bookings,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,R,R
+2f05ad1a805b54,98a2306412878b,hotel,RevPAR,4,S,clean,R,S,R,S,R,S,S,R,R,R,S,R,S,S
+9720d9142b4c4f,206c5f38279442,transport,Reservations,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+e8ca8cb939490d,b236ab0f88bd67,hotel,Bookings,5,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,S,U,U
+1e2f1ea07175e9,c5c81344fc9c3e,transport,Fare,1,U,reversal,S,S,R,R,R,S,B,S,R,R,S,S,S,R
+ab2a05f869b5b7,6bbf549da21667,hotel,Room rate,5,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,S,U
+ec8979d3c694c0,0db52fd015c04d,hotel,Bookings,1,U,reversal,S,S,U,U,R,S,B,S,U,R,S,B,N,B
+73e5d763beba12,077f3712a3eb29,hotel,Bookings,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+a62cc8e2f4205f,1e3dc1c3e45353,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,R,R,R,S,B,R,R
+770df94b255e1b,55cbf1475a1a05,hotel,Forecast occupancy,3,N,amount,R,N,R,N,R,S,S,N,N,R,S,B,N,N
+8f37090906227c,33d37e6d98e90c,hotel,Forecast occupancy,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,R,R
+0935bd1f9cd3e5,c2229193d1342a,hotel,RevPAR,2,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,U,U
+24f0c17b2a7ab4,9f3e69b0fc0cbd,hotel,Cancellations,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,U,U
+5dc46cae316936,2cfa7aa7106bbd,hotel,Cancellations,0,N,direction,N,N,N,N,S,S,B,N,N,R,S,R,N,N
+76930ca2fc3c1e,25611f37c70fd1,finance,Operating costs,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+89b8278e05130b,a15325fc4e3a28,hotel,Bookings,2,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+b013a770381a83,93763323452cec,retail,Basket value,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+5d4003c2b74e8b,7a152f5de7af3f,hotel,Forecast occupancy,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+2ea1a4aaf1739b,a6505e81c3d07b,retail,Basket value,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+a0af00ff3b0035,8a96a6fdfdd7c2,hotel,Forecast occupancy,3,S,clean,R,S,R,S,S,S,B,U,U,R,S,S,R,R
+81b18e8b43e78c,36e498901a0fc8,hotel,Forecast occupancy,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+56aed390d4c976,8f15f48171f494,hotel,RevPAR,3,U,unsupported,R,U,R,U,S,S,S,U,U,R,S,R,U,U
+92577ed8313cae,d56708ff7ba93e,hotel,Room rate,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+3209302a89ec76,08823a879daf67,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,R,R
+d712ffeb48448b,e97b3ec1894d64,retail,Orders,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,R,R
+1edf1b663eb527,005416ad7b0bdb,hotel,Room rate,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+afacb4d2988b16,eaec3aa5c55be1,transport,Load factor,2,N,amount,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+e7e179b7876e9b,25611f37c70fd1,finance,Operating costs,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,S,U,U
+9ad4fdbe92d10e,e24611f240e2b0,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,N,N,R,S,B,R,R
+172f6f6bb170a4,aea1415dc63254,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+afe49a4cee271e,6d5d410efcdbb4,hotel,Bookings,4,U,reversal,R,S,R,U,S,S,B,S,U,R,S,B,R,R
+fbb6e6dcbc2ca9,63f63c10188a28,finance,Profit margin,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,N,R
+3986e4879185ae,56d52bedccd25a,hotel,Room rate,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,U,U
+7a1e82a2babb3c,41a3e5bf0c54d3,hotel,Cancellations,1,N,amount,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+6c6b85f054188b,84e2c09b5486f9,hotel,Forecast occupancy,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,S,R,R
+4feb2eb9b8a0c4,7ea59e295f538b,hotel,Cancellations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,U,U
+6896ceaf2ff2c7,a13f72f4eb9ee6,retail,Orders,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,S,R,R
+1b95eb3e2f0fc8,55cbf1475a1a05,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+e4e3e1c487e178,1a949665628446,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+03d6ce23a85bd8,e66f305e458bc7,finance,Profit margin,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+ee33c8195f084d,6dc353abb84fb5,hotel,Cancellations,2,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,R,R
+304a2c3d984c64,3a27db4df2e13f,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+4548ead6e9b3e5,8a5f20b608c2b1,retail,Conversion rate,2,U,reversal,S,S,U,U,R,S,S,S,U,R,S,B,N,B
+6174ac4a43d884,2ab39bb9b4a9b2,retail,Conversion rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+5650ed83101313,fb255a936a9aa1,hotel,Bookings,2,S,clean,S,S,S,S,R,S,S,U,U,R,S,S,U,U
+4278caec14c2e0,857fccc2e0d1ab,hotel,RevPAR,0,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+1ddbef1c5233f0,00533b3daf5729,hotel,RevPAR,2,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,R,R
+9dd3045fae5d76,dce29079d75b97,hotel,RevPAR,1,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,S,U
+381618baf14e33,5148a75c23ce49,finance,Profit margin,2,U,unsupported,U,U,U,U,S,S,B,U,U,R,S,R,B,B
+38f2758a075495,b3bbc9663212dc,hotel,Room rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+0f4344cbf8cdfb,a5130328d12f2a,hotel,Cancellations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+902df5f4ee5a49,df82801e95e1c6,hotel,RevPAR,3,N,direction,R,N,R,N,R,S,R,N,N,R,S,R,N,N
+ad56645d070b45,85dad15387673a,finance,Operating costs,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+c37fe06146787f,c84049c0290dee,hotel,Bookings,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,S,S
+4040a6f4cbe3bd,b3bbc9663212dc,hotel,Room rate,1,U,reversal,S,S,U,U,R,S,S,S,U,R,S,B,S,U
+08011e5f13d671,f49644d18be938,hotel,Bookings,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,S,S
+ca5b4e9fc0b228,5db51d34d13979,hotel,Bookings,3,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+d84cf2dcf559cf,b6d016e4c1dcb9,hotel,Forecast occupancy,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,N
+af3f1c0f9346b0,4e7b16b54a0da7,hotel,Bookings,1,U,reversal,S,S,U,U,R,S,B,S,U,R,S,B,N,B
+5c79e1d76563eb,b39f88d87d0f52,hotel,Forecast occupancy,5,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+4495e0dd95b823,d76d9d6d845b24,hotel,Room rate,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,R,R
+56ce94f9e7c3b3,71a802754d55e8,finance,Revenue,1,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,R,R
+b7caee9fe6a3dc,07adf60a31d374,hotel,Forecast occupancy,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,N,N
+d7f644623cfe73,71366e097c6e7e,hotel,Room rate,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+b64bfa68d4ae33,4b1d2c501470e4,hotel,Forecast occupancy,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+d0382d56d4bdba,58a24cd1515485,hotel,Forecast occupancy,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,N,N
+f44868b367bc2b,edae750fea833b,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,S,S
+ca974fbd37194d,d3bfdb5f94f745,retail,Basket value,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+d0024cc13300a4,803a42cec04536,hotel,Bookings,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+06439dac75b7b8,66c1beab4d6800,hotel,RevPAR,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,R,R
+b1e0200b069487,9ab6fffd94ce29,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,R,R
+4bf02f51b17811,ed4ad5cb9ee074,hotel,Forecast occupancy,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,B,N,N
+db2d2271f2fd85,f8cee00a6b1e3a,transport,Reservations,2,U,unsupported,U,U,U,U,R,S,R,U,U,R,S,S,B,B
+d63152d087060e,0cd2ad5b0a4c11,hotel,Forecast occupancy,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+f007302b1d769e,56c80b824a6398,hotel,Room rate,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+39049309b1809a,9b37c0224226d2,retail,Basket value,5,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,R,R
+99ec46d33060bf,996040f5ebbf3f,hotel,Cancellations,0,N,amount,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+44c74873c8ef99,200fc7517333aa,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+a661bc7f074b0f,2d5d74bb3a7947,hotel,Cancellations,1,S,clean,S,S,S,S,S,S,B,S,S,R,S,B,R,R
+0df2631bdd7e80,e0ddccf977d972,finance,Operating costs,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+81d48cc93aa5d3,40910b42e7eacc,hotel,Bookings,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+4d013260dfc661,4b1d2c501470e4,hotel,Forecast occupancy,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+f6add9689b3da9,2c993ea039f4cb,hotel,Forecast occupancy,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+b0ebc4b7636ad8,f34e8c8d113b04,hotel,Cancellations,0,S,clean,S,S,S,S,S,S,B,S,S,R,S,B,S,S
+1f420fcb1ea6e1,aad7c03468a572,hotel,Room rate,2,U,reversal,S,S,U,U,R,S,B,S,U,R,S,S,S,U
+d983e252bc54e7,3f4c743279c116,hotel,Cancellations,4,N,amount,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+1d2c9c9ce0ee19,a8818115c53330,hotel,Bookings,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+c6dd47a851fd38,4cd4eb853b5b56,hotel,Bookings,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,S,S
+bc1cb007ba6c95,f6be38e2357421,finance,Profit margin,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+bd994804665bc9,0f0b7bf9fc15f2,finance,Operating costs,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+345fe807c79223,fa571b6fcacb67,hotel,RevPAR,2,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,S,U
+e9015cf1ac4ef9,6e41c6512f6593,hotel,Cancellations,5,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,N,B
+b76d4d5763cbc9,44fb9f54ee1b6e,finance,Revenue,3,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+b13b841f12d130,209e7d8050d15a,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,N,N
+5647e96e61e7f9,a6de5e43551d90,hotel,Cancellations,1,N,amount,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+16634af091f416,1dbda57abfe473,hotel,Room rate,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+207cfd497381eb,4d910acd650500,transport,Fare,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+a13436eac5a545,f16db2eb2aacc3,retail,Basket value,1,N,direction,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+3b2a4809727ad8,9f3e69b0fc0cbd,hotel,Cancellations,3,U,unsupported,R,U,R,U,S,S,B,U,U,R,S,R,U,U
+db5135d379f25c,2d64b1d3cc852d,hotel,Forecast occupancy,1,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,B,B
+0f664a17c5c224,986873af6aa089,hotel,Bookings,2,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+897bc0e024d61a,80795a170eed22,hotel,Bookings,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,N
+2916c371fa49ca,2b076f1187ce36,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,S,S
+d8771a1089d40c,d3bfdb5f94f745,retail,Basket value,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+8016205c7ffa99,6744a9a93cf547,hotel,RevPAR,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,R,R
+4b21878ebdda38,2ab39bb9b4a9b2,retail,Conversion rate,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+6c8adff03964ae,e092d5ad23efbb,finance,Profit margin,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+613c30666d67c4,499d6a540a866e,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+4205e12cc53eb2,71dd861cd1f89a,hotel,Room rate,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,R,R
+2b059f5907195b,db2f391c3d6a54,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+d590b10551256b,9f4abda0349f44,hotel,Forecast occupancy,1,S,clean,S,S,S,S,S,S,B,U,U,R,S,R,R,R
+32a20cc94df25a,d7f7baf4db12c2,hotel,Cancellations,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+a3bbe94297fabf,80795a170eed22,hotel,Bookings,3,U,reversal,R,S,R,U,R,S,B,N,B,R,S,R,N,B
+8221b184e08586,523d59ac38468d,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,B,B
+2711880ee6ea4c,c0cb732691897f,hotel,Bookings,3,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,R,R
+c4e493d3b108bb,b3154204720d02,hotel,RevPAR,2,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+21119afc14ca58,b27c3dc255ff81,hotel,Room rate,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,S,S
+8fcbec522664aa,ada435358f35f5,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,R,R,R,S,R,S,S
+30b474ce635312,4dbda7da5222d1,hotel,Bookings,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,B,N,N
+4d3ea1abb26b98,1b72100e4bd115,hotel,Bookings,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,R
+70bd8a9c11e0cb,724f8b374b37c1,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,R,R
+6447fd511d1078,eb0e0ba539b668,transport,Fare,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+a05ea2295aec06,0f2e48843d0fff,finance,Operating costs,2,N,direction,N,N,N,N,R,S,S,N,N,R,S,S,S,S
+2f0ee5d6d3715c,e0b51b093ec724,hotel,Forecast occupancy,2,N,direction,N,N,N,N,R,S,B,R,R,R,S,S,N,N
+d30b93e467c7e4,29a2f68f548c0e,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,S,S
+87349423007499,2c7575cf48995e,hotel,RevPAR,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,S,U
+1ef16298e3a87f,488e8878e61447,transport,Reservations,5,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+86d9292fd08139,ee2d7b71774497,hotel,Bookings,4,S,clean,R,S,R,S,R,S,S,R,R,R,S,S,U,U
+50e336991af7bc,977d43887cc869,transport,Reservations,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+d81860400d1a9a,b42691a7b23458,hotel,Cancellations,2,S,clean,S,S,S,S,S,S,B,S,S,R,S,S,N,N
+829de9fa5d9844,8efd19dcb733ef,hotel,Cancellations,1,S,clean,S,S,S,S,S,S,B,S,S,R,S,B,R,R
+195692f3650d3b,05e44ae27e875e,hotel,RevPAR,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+0daefc9da53625,cb76877829fc87,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+34e6667e8a9e74,a016cf195bec60,hotel,Room rate,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+b9cd4027c37c57,d7e13da3a4b916,hotel,RevPAR,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+2eba746fadd0a9,44fb9f54ee1b6e,finance,Revenue,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+6de077e6cd003a,66f79c3c8d02c2,hotel,Room rate,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+f6d0a470c2a500,0f0b7bf9fc15f2,finance,Operating costs,0,N,amount,N,N,N,N,S,S,S,N,N,R,S,R,N,N
+88225bba248945,9627fbde6ab824,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+93c5f4cb91fa12,da1476681809cb,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+6cf010134e8b30,13b15bc9db0657,hotel,RevPAR,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+af47a1ce2b2736,07adf60a31d374,hotel,Forecast occupancy,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+4eb839f6ea04af,2710a5c50803e1,hotel,Cancellations,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+c8339a79e34a9e,3f15e55cdf34c2,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,R,R
+ad84e93aafb425,932017257460eb,hotel,Cancellations,2,N,direction,N,N,N,N,S,S,B,N,N,R,S,B,R,R
+a212f9a1404646,1cf8e0e81dbefe,hotel,Room rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+c1b800ca8b47ce,93763323452cec,retail,Basket value,2,U,unsupported,U,U,U,U,S,S,R,U,U,R,S,S,U,U
+3d983f8449102b,77cfac45d7460c,hotel,RevPAR,3,N,amount,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+54b33bb696e8d1,b39f88d87d0f52,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,B,U,U,R,S,R,R,R
+8d8678d1cc9e6a,5a3733ebce6bfe,retail,Basket value,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,S,U
+c032a501199e9d,dbad9195534fd3,hotel,Room rate,4,U,reversal,R,S,R,U,R,S,S,S,U,R,S,R,S,U
+15807f252fed04,b792cf4197f5fc,transport,Fare,1,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,S,U
+e04f70b454715a,6d57a3686594db,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+4eecee3a6717e4,b8eddc232e1618,hotel,RevPAR,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,R,R
+3dd11656fcad6d,eaec3aa5c55be1,transport,Load factor,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+96ea141f7f9ea5,1bd92df8e40d79,hotel,Bookings,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,R,R
+11d3c43f9f7ea2,4bd81ef89927ba,hotel,RevPAR,3,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+b631c28d7cdb03,fe4f3dcc34556e,hotel,RevPAR,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+4b4b8ab3cf1688,6469892b9b74df,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+9b6312a1402183,c0cb732691897f,hotel,Bookings,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+bd518248506200,e6d6b1174c9b8a,hotel,Room rate,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+993f7dcf7c5098,d7f7baf4db12c2,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,B,B
+68aa96f3112d76,a5b4097f4da473,hotel,Room rate,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,S,U
+c18bebba8cc76e,244bccb6afe31d,hotel,Bookings,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+4eb698cddb6844,d67b7ac8deed70,hotel,Forecast occupancy,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,N
+81cb18cff090d7,5afde2b03d22a5,finance,Profit margin,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+398e9cc405aca4,474206f0fdf5c3,hotel,Cancellations,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+ce1fe2e7112f9b,464c0624b4cb1e,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+53c942d7999c59,cc650025c51066,hotel,Bookings,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,R,R
+ec6bc7e8e3097b,b236a67000d149,finance,Revenue,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+7b64aa0ac689f8,1c188a7cc9dc5f,finance,Operating costs,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+c6d63ab5159752,a27a40d5bc0a55,finance,Profit margin,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+e601ee007c6acf,b2dc5e5cfbbeff,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,N,N
+b2dfcdfb07ee48,1c188a7cc9dc5f,finance,Operating costs,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+3fd5f61eedba02,068567baaf5934,hotel,RevPAR,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+7c393143bfd757,c90840b7639ca3,transport,Fare,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+1093e7b0908779,bfd56ba9570a60,hotel,RevPAR,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+939bcf335b135e,f1ef8d6951f146,finance,Operating costs,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,S,S
+89e40352a953be,c2d83a307c0bda,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+10a3e8177687ac,6cb09f8f72bd3c,hotel,Cancellations,5,N,direction,R,N,R,N,R,S,B,R,R,R,S,B,N,N
+fb4c3965395a52,85dad15387673a,finance,Operating costs,0,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,S,U
+042c7e0204d423,f9acb9aabd012e,hotel,Room rate,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+f81bb0efc6a186,8b8197c2dc91b5,hotel,Forecast occupancy,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,N,N
+03f28ae415ef53,6dc353abb84fb5,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,S,S
+d1d890630b268f,e2566a98642d32,transport,Fare,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+c2d533a08f4625,74cd3f0f0920d1,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+483a12f6df4694,b236a67000d149,finance,Revenue,3,U,reversal,R,S,R,R,R,S,B,S,R,R,S,R,S,R
+3eaa1670e8d109,4b8e4b5acca432,hotel,RevPAR,2,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,S,U
+4926c2930d0eca,41a3e5bf0c54d3,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,N,N
+713e6f8f8a3d85,0d34db0d39e38f,hotel,Forecast occupancy,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+f6bb69a9005047,21e1c2a81eab49,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+5b2f7c353433e5,4bd81ef89927ba,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+52d517282985f3,eac02ec5de4927,hotel,RevPAR,2,U,reversal,S,S,R,R,S,S,S,S,R,R,S,B,S,R
+fac6fc73a72332,c475d778fbc628,transport,Load factor,2,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+afdb1a42979af6,f3942ea1bd1bc6,finance,Operating costs,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+9a269ca94dff0b,a016cf195bec60,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,S,S
+23112db6b6ff6e,c84049c0290dee,hotel,Bookings,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+0723e0d4f8413a,da1476681809cb,hotel,Forecast occupancy,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+ee942ab8e528a4,fa7e5d52489a1b,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,R
+56473555792313,5d178c8a4e0799,hotel,Forecast occupancy,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,S,N,B
+5fd2cf586eed42,200fc7517333aa,hotel,Forecast occupancy,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,N,B
+29804f94d24b69,aa8cd2c242a1f6,hotel,Cancellations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,U,U
+8d2485ff113cec,4fbe99af4b3d86,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+faab50c704f482,f11056d38e2c9e,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,N,N
+81d0cbe6957214,f3942ea1bd1bc6,finance,Operating costs,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,U,U
+a49bc9c3a07256,49b759efc00853,hotel,Forecast occupancy,3,U,reversal,R,S,R,U,R,S,R,S,U,R,S,R,N,B
+8c3e944c6ba781,14c8aec186cce1,hotel,Bookings,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,S,S
+bc856c393bbbe0,077f3712a3eb29,hotel,Bookings,2,U,unsupported,U,U,U,U,S,S,S,U,U,R,S,B,U,U
+d0e2f46a5db4a5,2d8a0bf0b307a9,hotel,Room rate,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+03bda283549008,8fad17e03c9522,transport,Load factor,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,R
+d0a1a039d4d6be,8b355ae1b1a92e,transport,Load factor,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+2bc734f8246d84,a21df8854137d2,hotel,Bookings,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,R,R
+ee177815f4ac9c,fc33449abed379,transport,Load factor,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,N,N
+7e64c12a737944,dc54e851635c3f,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,R,R
+164c6f1973f3d5,66c1beab4d6800,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+d060a88b08e331,e97b3ec1894d64,retail,Orders,4,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+113ed572874554,803a42cec04536,hotel,Bookings,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,S,N,N
+ea4ad486fec0e0,d2325e758e75ad,retail,Conversion rate,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,S,B,B
+f664c9893c4b92,6178dfb3cc047c,hotel,Forecast occupancy,5,N,amount,R,N,R,N,R,S,S,N,N,R,S,B,N,N
+0fbd1e0dac34b6,240c683e750784,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+13111caaa3c1b1,a5130328d12f2a,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+e589065af33290,3f488762e10bb2,hotel,RevPAR,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,S,N,N
+a2e217e1acb008,4eada61d2a7164,hotel,Cancellations,1,S,clean,S,S,S,S,S,S,B,S,S,R,S,R,S,R
+8fe6eea1f486d9,4044126fc7cc98,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+0d02f849d70ebd,40910b42e7eacc,hotel,Bookings,0,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,N,B
+cba4b0625ea22f,b4d3b1c2ae18cc,hotel,Cancellations,3,U,different_reason,R,U,R,U,R,S,B,B,B,R,S,R,B,B
+3f3b9c9190c9b7,15e8604c40cad3,hotel,Bookings,5,S,clean,R,S,R,S,R,S,S,R,R,R,S,S,N,N
+e0508165d6eb1c,05320a9f9380b7,hotel,Room rate,1,U,reversal,S,S,U,U,R,S,S,S,U,R,S,S,S,R
+47e1be995b945e,0d0edf86b9dd87,hotel,Forecast occupancy,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+ad364dc125aa73,4795fa439d385a,hotel,RevPAR,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+accf444d8e0ef2,8695eb36d33dcf,retail,Basket value,1,N,direction,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+17dae7efdcc2db,c111c523e2d87e,hotel,RevPAR,0,U,reversal,S,S,R,R,R,S,S,S,R,R,S,R,S,R
+f41cbd48edba99,5d178c8a4e0799,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+d9061a55d7e7a4,44cd33974a6b01,hotel,Room rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+6df6290d1f450e,0db52fd015c04d,hotel,Bookings,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,R,R
+8e68423ea11136,c475d778fbc628,transport,Load factor,2,S,clean,S,S,S,S,S,S,B,S,S,R,S,S,N,N
+4fc059d949c74b,3bb1c77944de1e,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,R
+1a5a0982e6daea,474206f0fdf5c3,hotel,Cancellations,1,U,unsupported,U,U,U,U,S,S,B,U,U,R,S,R,U,U
+c6586b0cd05b10,d76d9d6d845b24,hotel,Room rate,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,R,R
+b038dc9c6e2053,63d6efceb56052,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,U,U
+800157c6b605d8,3ba69c4572955c,hotel,RevPAR,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,R,R
+054c3729d4f6e7,6469892b9b74df,hotel,Room rate,4,N,amount,R,N,R,N,R,S,S,N,N,R,S,S,N,N
+d215f2c81c8002,eb0e0ba539b668,transport,Fare,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+3ae2b54b095732,3c2510b24cd7e5,finance,Profit margin,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+791988416411c6,f1620cf75eecfc,hotel,RevPAR,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+ab9b9115b11b34,f0e7615e384c90,hotel,Cancellations,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+6a3ca81a2ce9c9,f082150ad05df6,retail,Basket value,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+0db0db431604dd,a80b9b53d6b5db,hotel,Forecast occupancy,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,B,N,N
+734fe388d698e6,857fccc2e0d1ab,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+703a2d13cfbca5,4cb1db87104409,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,S,S
+ac9a9f6b457e78,4080d80117ca77,transport,Reservations,5,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+5fe4c5405bb716,f49644d18be938,hotel,Bookings,2,N,direction,N,N,N,N,S,S,B,N,N,R,S,B,N,N
+0a0b28450ba642,126c92336e256f,hotel,Bookings,2,N,amount,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+aa513dad7fa0de,dab5eeedc45960,hotel,Forecast occupancy,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,B,B
+c95ad569b88981,b23ed240c13aab,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,N,N
+132c530b54aefa,c2d83a307c0bda,hotel,RevPAR,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+21254609b57327,866e0a55ebd0a7,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,B,B,B,R,S,R,B,B
+d7aa20fca17645,7118e014798a49,finance,Revenue,4,N,direction,R,N,R,N,R,S,R,N,N,R,S,R,N,N
+2667734c72c7d8,169b004727af5c,finance,Revenue,2,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,S,U
+ace97416ea519e,973c0e1feff964,finance,Revenue,1,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+e3ccb1baccf836,8a96a6fdfdd7c2,hotel,Forecast occupancy,3,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,S,B,B
+e32aa7b4165d87,1924ce86e04266,transport,Fare,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,S,S
+d533d8365c9eb6,3bb1c77944de1e,hotel,Forecast occupancy,3,N,amount,R,N,R,N,R,S,S,N,N,R,S,R,N,R
+c0dc7b59f400e0,c475cd58f61450,transport,Load factor,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,S,B,B
+6e46e67b67bfbd,8ddae93697a5de,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,B,R,R,R,S,R,R,R
+35c7366c2e6aca,24bd587a5dbc23,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,R,R
+3714823ba823a4,0182d80b9ea441,hotel,Cancellations,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+114a533ad4f885,fc7195342840cc,retail,Conversion rate,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,S,R,R
+96d68d8afbf94b,f6be38e2357421,finance,Profit margin,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+eb7fe6d77ec315,ed4ad5cb9ee074,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+fc23c141ff7cbd,1dbda57abfe473,hotel,Room rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+1df85b30174405,a13f72f4eb9ee6,retail,Orders,2,U,unsupported,U,U,U,U,S,S,S,U,U,R,S,S,U,U
+8719252607ad2e,d26e471f278f0f,hotel,Cancellations,4,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+27fea604746f50,7ea59e295f538b,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,S,S
+563d30845afe98,a6de5e43551d90,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,N,N
+dae7602351c3ef,1a949665628446,hotel,Cancellations,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+87f437ec958b2a,5ccce28d85a6ff,hotel,Bookings,1,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,N,B
+85c5b4eb99dc2e,c91cf8cf054a8f,retail,Orders,0,S,clean,S,S,S,S,R,S,R,N,N,R,S,S,S,S
+f0bd607386a798,0364bbac506fe2,hotel,Room rate,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+21b0a551dc937e,4e536fccc18bb0,hotel,Forecast occupancy,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+c49d68dea9d859,240ce46c8867bf,hotel,RevPAR,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+8326320b6ac325,2c57a11c9fc0eb,hotel,Forecast occupancy,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,N,N
+02f130ba42024e,20e43ce17b9bf7,hotel,Cancellations,0,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+025205100087da,644671af2a5473,hotel,Forecast occupancy,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,R,N,B
+c2ce6c97a04c57,f98155125c3e48,hotel,Forecast occupancy,4,N,amount,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+08a02ef50a9684,f0e7615e384c90,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+cfd3ec0228e96a,8fad17e03c9522,transport,Load factor,2,N,direction,N,N,N,N,R,S,R,N,N,R,S,S,N,R
+af58f5c34565a4,7b1f1408fd557c,hotel,Room rate,2,N,direction,N,N,N,N,R,S,S,N,N,R,S,B,N,N
+3d313f29520e37,dbad9195534fd3,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,S,S
+3cbcfd2b8cb36f,756248db89e571,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,S,R,R
+ce4b6fb061d505,4d0c5f94657e00,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+d88c53bef2518b,b8eddc232e1618,hotel,RevPAR,5,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,R,R
+977febe9cd1437,2d64b1d3cc852d,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,U,U,R,S,S,B,B
+f27f47ffc7529a,860dda94013ea9,hotel,Forecast occupancy,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,N,N
+5999c4bf78d694,6a39c6b4855bac,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+374011c4ae5b53,fe4f3dcc34556e,hotel,RevPAR,4,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,R,R
+1163f9df9a12cc,0224c6fc9fba26,hotel,Cancellations,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+a276b4562861f7,a6505e81c3d07b,retail,Basket value,2,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,U,U
+a3975f9d5231b9,3a7cfe1ed6a9d6,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,B,B
+4cf00fe0f8624f,a80b9b53d6b5db,hotel,Forecast occupancy,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,N,B
+f544b3cc0104fe,ad01c9835ab42e,finance,Profit margin,1,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+a81f232b14aabc,6b17f9a24ebbaf,hotel,RevPAR,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+237b2a98a4d95f,59f9ab321fbc2d,hotel,Bookings,3,S,clean,R,S,R,S,R,S,B,N,N,R,S,S,N,N
+05f7f7a1a6ee58,6e41c6512f6593,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+2c9532f81bb899,96fd3c19a2ea33,hotel,Cancellations,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+f497d649a0373c,6b17f9a24ebbaf,hotel,RevPAR,5,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+8f2b30127ce0ce,f708a52f318b9f,hotel,Bookings,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+d14e58ab6d1e01,94abd89eafd1bc,hotel,Cancellations,5,U,different_reason,R,U,R,U,R,S,B,R,R,R,S,R,U,U
+569a2c0c566bdf,49b759efc00853,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+337e2dda28166b,50636144fa0c04,hotel,Bookings,3,S,clean,R,S,R,S,R,S,S,N,N,R,S,S,N,N
+074b023ca6d1a0,3374b53ebeb0d3,hotel,RevPAR,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+74bc4157d0bcfe,973c0e1feff964,finance,Revenue,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+4926d9e4468dbf,4fd81cd4277a08,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,B,N,N,R,S,R,N,N
+8d4856eb4fb645,1f49ea6781fdb2,retail,Orders,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,S,U,U
+89275100d8da95,91da6b354fda73,hotel,Bookings,1,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+26f2af55bb08ce,2c0a1087f11697,hotel,Room rate,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+93f1682e43f922,986873af6aa089,hotel,Bookings,2,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+417e462893d3cd,0d0edf86b9dd87,hotel,Forecast occupancy,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,N,N
+b94e76b4325d48,42ca0142c73343,hotel,RevPAR,0,N,direction,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+0b6084cf3cad06,d70d72ba7aa4fa,finance,Revenue,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+64ddd9c9e06f55,4926d721fdfc23,hotel,RevPAR,2,U,unsupported,U,U,U,U,R,S,R,U,U,R,S,R,U,U
+9fcc287dfa4f35,213ffaa92f6f21,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,U,U
+e1bcb970d23954,96fd3c19a2ea33,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,S,S
+3edd11a625dd10,8c7fb0e9f6a9de,hotel,RevPAR,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+5f912805a23f14,017390741c0254,hotel,Forecast occupancy,1,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+3c0ed37076ef60,6c1042737de898,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,B,R,R
+358d0eaa5cfb47,14c8aec186cce1,hotel,Bookings,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+5121a8c8b3b428,4080d80117ca77,transport,Reservations,5,S,clean,R,S,R,S,R,S,R,B,B,R,S,R,R,R
+4b2070f108e33a,eba881d249852e,transport,Fare,3,N,amount,R,N,R,N,S,S,S,N,N,R,S,R,N,R
+9485b8864e8122,f41131318ebddc,hotel,Cancellations,5,U,unsupported,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+3f3479982b8aac,08823a879daf67,hotel,RevPAR,3,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,R,R
+b54ad107649db4,929ed22388a600,retail,Conversion rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+9b3aeadbe9fd5e,0e00b0ef984913,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,U,U
+d546603c4828a6,5756bbde281f75,hotel,Bookings,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,R,R
+aa12331cfb43b4,d40d54f82287de,transport,Fare,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+89c3f63b582033,1e2657def19e13,hotel,Bookings,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+5a54c7b9cc6e3d,126c92336e256f,hotel,Bookings,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+ca548cbbb08678,240ce46c8867bf,hotel,RevPAR,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+fe6e591b6597ec,0364bbac506fe2,hotel,Room rate,5,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,S,U
+193e58100c4e8e,6d5d410efcdbb4,hotel,Bookings,4,S,clean,R,S,R,S,S,S,B,S,S,R,S,B,S,S
+13982236f6696c,f9acb9aabd012e,hotel,Room rate,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+3c2547a5adaa3f,5ae591fb676e7a,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+3fd58b17be3f12,47a5b013dddfa1,hotel,Forecast occupancy,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,N,N
+841015696c8655,1b7fc86274f258,hotel,RevPAR,3,S,clean,R,S,R,S,R,S,S,R,R,R,S,S,S,S
+1d704395d8fa9a,c8140db41d288e,hotel,Forecast occupancy,2,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+831cd02510fc6b,996040f5ebbf3f,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,N,N
+6d0f05160641d9,e499cc8329e592,finance,Revenue,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+afd998c2fa7522,a15325fc4e3a28,hotel,Bookings,2,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,R,R
+c69be1e24b9718,0f6936ec500a41,hotel,Forecast occupancy,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+9bcb71f9439f37,2af677bce0e834,hotel,RevPAR,1,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+efc0bdf078447e,36e498901a0fc8,hotel,Forecast occupancy,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,N,N
+03227793b7fe15,83924fedb7b8d2,hotel,Bookings,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,S,S
+6534baafd2a29b,49ffaa46f95374,hotel,Forecast occupancy,5,U,reversal,R,S,R,U,R,S,B,S,U,R,S,B,N,R
+21f51671e83e56,e24611f240e2b0,hotel,Bookings,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+df29c9ae79b0dc,de0ecb9c0dc3b7,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,N,N
+9e085b954f24f7,a3dc2b96c7d2a8,hotel,Bookings,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+91279317436b74,7bb4c91e9384fa,hotel,Bookings,4,N,amount,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+18d7468646c61e,0e00b0ef984913,hotel,Room rate,4,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,B,U,U
+eecb35bb151dea,b8e9311aa94413,hotel,Cancellations,5,U,reversal,R,S,R,U,R,S,B,R,R,R,S,B,N,B
+160878a45088de,bd6db67951b116,hotel,Cancellations,2,U,reversal,S,S,U,U,R,S,B,N,B,R,S,S,N,B
+9da06d21994949,027dd537007fe1,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,R
+25fc33c192fad4,dca8f1ab1eabde,hotel,Bookings,5,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+161a9551ab1787,a9a0012d6dca75,hotel,Bookings,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+c84d5235d87134,8e82f4f8e95ce9,transport,Reservations,3,S,clean,R,S,R,S,R,S,S,N,N,R,S,B,R,R
+149179b97b1e7e,c111c523e2d87e,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+1fc878a7253771,5337e5d16043ed,hotel,RevPAR,4,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+86114cfe5da4cc,0d34db0d39e38f,hotel,Forecast occupancy,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,N,R
+c672d7cebf02bf,89c72c457749fe,retail,Orders,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+b44104481f9783,4b906a3388fb37,hotel,Bookings,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,N,N
+d57dded990d70f,ad69bd8cf5f536,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+7161e9394483a3,cc567cd15752f0,hotel,Cancellations,5,N,direction,R,N,R,N,R,S,B,R,R,R,S,B,N,N
+5924a12ffeb1e6,9627fbde6ab824,hotel,RevPAR,3,U,reversal,R,S,R,R,R,S,B,R,R,R,S,R,S,R
+324931bf894949,b5a0a2a70eb3c5,hotel,Bookings,2,U,reversal,S,S,R,R,R,S,B,S,R,R,S,B,S,R
+86086d226fb6b2,5e124531aec1fd,transport,Load factor,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+d95ed4a0d831e2,dab5eeedc45960,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+4697b41ab1493d,7bb4c91e9384fa,hotel,Bookings,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+6f3431bff46206,2c993ea039f4cb,hotel,Forecast occupancy,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,N
+d02007f0cdb25f,8a5f20b608c2b1,retail,Conversion rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+fbdb3eaedd9e30,fb0e1839fd5466,hotel,Cancellations,0,N,amount,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+72321728b371db,bd6db67951b116,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+1d5dff62e61cb7,209e7d8050d15a,hotel,Cancellations,2,U,reversal,R,R,R,R,R,S,B,R,R,R,S,B,R,R
+0790ac3e87f94a,df6759c930e5ca,hotel,RevPAR,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+f95055d08a5d41,132f48cefc1e62,retail,Conversion rate,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,R
+c38085c1d2fa51,7a152f5de7af3f,hotel,Forecast occupancy,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,B,B
+7fdefa107a4f76,464c0624b4cb1e,hotel,Room rate,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+8b7f241a2fdff7,c475cd58f61450,transport,Load factor,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,S,N,N
+d1267af3312699,1fb0d2051e1a87,hotel,Forecast occupancy,3,N,amount,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+66e402cec730f1,c391bca92363a9,hotel,Cancellations,0,U,reversal,S,S,R,R,R,S,B,S,R,R,S,R,N,R
+7f3c16bf667e0f,a4ab4253418259,transport,Fare,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+0e71858c0aa882,977d43887cc869,transport,Reservations,3,S,clean,R,S,R,S,R,S,S,N,N,R,S,S,N,N
+a5d0b6f9ddd67b,bfd56ba9570a60,hotel,RevPAR,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,S
+9aecc72d33b037,5756bbde281f75,hotel,Bookings,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+0d74255b4ef656,206c5f38279442,transport,Reservations,2,U,reversal,S,S,U,U,R,S,R,S,U,R,S,B,N,B
+e94fddbbd75171,27583c9cf6ccb0,hotel,Room rate,4,S,clean,R,S,R,S,S,S,S,R,R,R,S,R,U,U
+4f048f449efd34,2cfa7aa7106bbd,hotel,Cancellations,0,S,clean,S,S,S,S,S,S,B,S,S,R,S,R,S,S
+51376774fc0f34,328940d3f4748b,hotel,Room rate,3,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,U,U
+8f654a1ce952a3,9658a78b47570c,hotel,RevPAR,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+1733cd0729466b,495593147f85e3,hotel,RevPAR,2,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,N,N
+928b6eaaa48609,d67b7ac8deed70,hotel,Forecast occupancy,0,N,amount,N,N,N,N,R,S,S,N,N,R,S,B,R,R
+24112ed8362867,83161b7a92d8a8,hotel,Bookings,5,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,S,B,B
+840f9e50e4e19a,56c80b824a6398,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+5e99107043daeb,254878e6aaa8e6,transport,Load factor,2,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+2406012cd7bb1a,29a2f68f548c0e,hotel,Bookings,3,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+937348e0d5a0c8,488e8878e61447,transport,Reservations,5,S,clean,R,S,R,S,R,S,R,R,R,R,S,R,N,N
+b504e116e4d723,a27a40d5bc0a55,finance,Profit margin,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+d4c98f5a88c8cd,c0816e87fa16ea,hotel,Bookings,3,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+e460d871673f19,724f8b374b37c1,hotel,RevPAR,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+cae7f9640854e0,fb0e1839fd5466,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,N,N
+029449cec9ea2b,0be2ac5fe018c1,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,B,N,N
+6e5a79ce760b2d,871d1682f2b036,hotel,Forecast occupancy,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,R
+c587ccf9b53b09,2d5d74bb3a7947,hotel,Cancellations,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,U,U
+7c97e8238176c9,fa7e5d52489a1b,hotel,Forecast occupancy,1,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,B,B
+e50bd89e31bb57,8b355ae1b1a92e,transport,Load factor,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,N,N
+803478a41373ac,ee0b93e2d47ade,hotel,Cancellations,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,B,B,B
+6d6a7e56366b74,5904a16490522d,hotel,Bookings,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,R,R,R
+e12c8cb3daeb3c,3f488762e10bb2,hotel,RevPAR,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,R,R
+7dff3d956c14b6,59f9ab321fbc2d,hotel,Bookings,3,U,reversal,R,S,R,U,R,S,B,N,B,R,S,B,N,B
+6fc04aa389afbb,06c5796257743d,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,B,B
+6a69852cd0204c,87ccb8671e3f47,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+1041dc2fdd51e6,f2a76d2a150e88,hotel,Room rate,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+7f54c1b98a97c7,42e837014a1511,hotel,Room rate,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+d35845aac4c38b,c2229193d1342a,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+d1ca23b3d9cec1,1b72100e4bd115,hotel,Bookings,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,R
+88a11552b9ed3a,30128969977b59,hotel,Bookings,5,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,R,R
+0631a355a80247,d26e471f278f0f,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,R,U,U,R,S,R,B,B
+8ec5bff38c5d20,db2f391c3d6a54,hotel,Forecast occupancy,3,U,reversal,R,S,R,U,R,S,B,R,R,R,S,B,N,B
+df7ac0a265449a,ae48694a8e4047,hotel,Forecast occupancy,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+66ab0a01d06ea7,ee0b93e2d47ade,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,N,N
+5e050336663023,12a6ed0693d6de,hotel,Room rate,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+798e9e1f1935d6,4926d721fdfc23,hotel,RevPAR,2,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,U,U
+2d4f6f826db816,f1620cf75eecfc,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+0d8b23bb075733,871d1682f2b036,hotel,Forecast occupancy,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,B,N,R
+1a06c116f086e2,27583c9cf6ccb0,hotel,Room rate,4,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+55db5ec45edc34,2af677bce0e834,hotel,RevPAR,1,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+c4584873ea27c3,94abd89eafd1bc,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,R,R,R,S,B,R,R
+5d26a18b09e472,d56708ff7ba93e,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+967ab4cef7c5db,4508563d4d64de,hotel,Room rate,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,R,U,U
+00b3f6e7247939,fd1deadeb5b132,hotel,Cancellations,3,U,different_reason,R,U,R,U,R,S,B,B,B,R,S,R,B,B
+db8a8a9c7228f6,240c683e750784,hotel,Room rate,0,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+304d6f04745b6c,b4d3b1c2ae18cc,hotel,Cancellations,3,S,clean,R,S,R,S,R,S,B,N,N,R,S,B,N,N
+6c2208e91bd918,8c7fb0e9f6a9de,hotel,RevPAR,0,N,amount,N,N,N,N,S,S,S,N,N,R,S,R,N,N
+df5d0e943b5f4e,0340a9a2b715a1,hotel,Room rate,1,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,B,R,R
+713185c38b4a02,6bc28721e3dbc2,hotel,Room rate,5,U,unsupported,R,U,R,U,S,S,S,U,U,R,S,B,U,U
+e75c1f2f4768d1,f57baeb56062ae,hotel,Cancellations,4,U,different_reason,R,U,R,U,R,S,B,U,U,R,S,R,B,B
+72a08b60419e58,67fab1ec04fc08,hotel,Cancellations,0,S,clean,S,S,S,S,R,S,B,S,S,R,S,R,N,N
+42ec9e26c7dbbe,716afe97c4cba0,transport,Reservations,3,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+294583ca891791,56d52bedccd25a,hotel,Room rate,0,S,clean,S,S,S,S,R,S,S,R,R,R,S,S,R,R
+f405937afd2401,fc7195342840cc,retail,Conversion rate,3,U,unsupported,R,U,R,U,R,S,S,U,U,R,S,S,B,B
+d4ad3ad280c695,aafbb55f05ed67,finance,Operating costs,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,R,U,U
+467a009edf48e7,3eaffd871027fd,hotel,Cancellations,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,R,R,R
+4fef0d1069d24d,a4ab4253418259,transport,Fare,0,U,unsupported,U,U,U,U,S,S,S,U,U,R,S,R,R,R
+8518ad1176a4c8,a9aa23c103048c,hotel,RevPAR,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,R
+7059f9808d8be3,30a02164de06b6,hotel,Forecast occupancy,0,S,clean,S,S,S,S,R,S,S,U,U,R,S,S,R,R
+6849e4bb1afa7f,be1c12cc77dbb7,hotel,Bookings,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,B,N,N
+c9c4ba3c459675,63f63c10188a28,finance,Profit margin,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,B,N,R
+d56bedb24f2676,3e14223d044df0,hotel,Room rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+fba497953041aa,b236ab0f88bd67,hotel,Bookings,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,S,R,R
+07aba4dcc61ee2,936e5cd9ba1e0e,hotel,Bookings,5,S,clean,R,S,R,S,S,S,B,S,S,R,S,B,S,S
+dc5cb29402813a,861cd07ec9736d,hotel,RevPAR,0,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+ce9ea1d3aef766,c0936cf156c00a,transport,Load factor,1,S,clean,S,S,S,S,S,S,S,U,U,R,S,R,R,R
+f308073cd0ce37,e5a49b2a3d73bf,hotel,Cancellations,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+3adf3b9e075670,e6d6b1174c9b8a,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,U,U
+232144d5ca1c07,dce29079d75b97,hotel,RevPAR,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,R
+d517555eebd992,0af4474ad68661,hotel,RevPAR,1,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+c559e942f76797,ae48694a8e4047,hotel,Forecast occupancy,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,R,N,N
+7111c2736abd4e,323be4e0d7935d,hotel,Room rate,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+366aa4ba18847b,860dda94013ea9,hotel,Forecast occupancy,0,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,S,B,B
+6633cfb903ec81,c8140db41d288e,hotel,Forecast occupancy,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+557339bb093bee,657bf7bb7736e5,hotel,Bookings,0,N,direction,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+2b68cadc9859f0,4fd81cd4277a08,hotel,Cancellations,3,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+ea108f54ab893e,76f63768eeeecb,hotel,Cancellations,5,S,clean,R,S,R,S,R,S,B,N,N,R,S,R,S,S
+bda6543f6622ce,163ea62be0762b,hotel,Room rate,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+2fc396154a8b99,a58aae9cfe48d1,hotel,Bookings,2,S,clean,S,S,S,S,S,S,B,S,S,R,S,S,S,S
+f5ff75862a5e1a,1e3dc1c3e45353,hotel,Cancellations,5,U,reversal,R,S,R,U,R,S,B,N,B,R,S,R,R,R
+0f4b5bc81d75aa,a68c53066a40c6,hotel,Room rate,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,S,R
+1d756af62b2afb,8144b07f546837,hotel,Bookings,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+96cf791306dcce,169b004727af5c,finance,Revenue,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,R
+6ae76672a3625f,9ab6fffd94ce29,hotel,RevPAR,2,U,reversal,S,S,R,R,R,S,S,S,R,R,S,R,R,R
+ce577519e48538,0fd400333e1938,hotel,Room rate,2,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N
+484e557a9b3309,9700fbe455fa81,retail,Conversion rate,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+53bd4a17c8ace2,000bf962b68582,retail,Basket value,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+060400eb0171eb,b42691a7b23458,hotel,Cancellations,2,N,amount,N,N,N,N,S,S,B,N,N,R,S,S,N,N
+9722e9c356e36e,15ac16313f36cc,hotel,Cancellations,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,B,U,U
+562792f8adfad8,a7b0324458f83e,hotel,RevPAR,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,R,R
+3ec758ca8f702c,e6ca7e9107ca24,retail,Conversion rate,1,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,N,N
+09c7a730928f96,fb255a936a9aa1,hotel,Bookings,2,U,unsupported,U,U,U,U,R,S,S,U,U,R,S,S,B,B
+6bffbf684d1eef,efa7f27cedde77,hotel,Forecast occupancy,2,U,different_reason,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+6ddef5c731a921,89c72c457749fe,retail,Orders,1,U,different_reason,U,U,U,U,R,S,S,U,U,R,S,R,U,U
+b4396a90d505fc,139d7ca5004966,hotel,Forecast occupancy,2,N,amount,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+756bd9085cff3e,42e837014a1511,hotel,Room rate,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+a81210d66fa4cb,4f93a60c205715,retail,Orders,3,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+ebaca4a3da5af6,6178dfb3cc047c,hotel,Forecast occupancy,5,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+c396201ab50a1e,674b6975fa2f5f,hotel,Room rate,1,N,direction,N,N,N,N,R,S,B,N,N,R,S,B,N,N
+93e0087e6a7153,0af4474ad68661,hotel,RevPAR,1,S,clean,S,S,S,S,R,S,S,U,U,R,S,R,U,U
+7ac21b613a17a0,a8818115c53330,hotel,Bookings,5,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+b9318bb25b03ca,a9a0012d6dca75,hotel,Bookings,0,S,clean,S,S,S,S,S,S,S,U,U,R,S,B,R,R
+74fcb3aed3bad1,3ba69c4572955c,hotel,RevPAR,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,S,R,R
+c6e0653a5f2084,f5aa370b152d8a,hotel,Room rate,4,S,clean,R,S,R,S,R,S,S,U,U,R,S,R,U,U
+c967a8ab139500,4e536fccc18bb0,hotel,Forecast occupancy,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,N,N
+f177ed987d1e31,6744a9a93cf547,hotel,RevPAR,4,U,reversal,R,S,R,R,R,S,B,S,R,R,S,S,R,R
+644fa169706b68,ed1dfebe3324be,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,S,R,R,R,S,S,R,R
+0a643037774d91,df6759c930e5ca,hotel,RevPAR,0,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+efe7559e598c3b,6e9708f411b750,hotel,Bookings,4,U,reversal,R,S,R,R,R,S,B,S,R,R,S,S,S,R
+4d5bd22c47f962,33d37e6d98e90c,hotel,Forecast occupancy,0,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,N,B
+3aa4be2d30d078,a68c53066a40c6,hotel,Room rate,3,N,direction,R,N,R,N,R,S,S,N,N,R,S,R,N,N
+3809ca12c6476d,cd2b5cfc16b33e,retail,Orders,0,N,amount,N,N,N,N,R,S,B,N,N,R,S,S,N,N
+4d86abff5cf4ad,dc02dffdd74b24,hotel,Forecast occupancy,1,U,reversal,S,S,R,R,R,S,S,S,R,R,S,S,N,R
+60b76cb9328102,64d932781afa68,hotel,RevPAR,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+270d6c32836c7e,4044126fc7cc98,hotel,Room rate,4,U,reversal,R,S,R,U,R,S,B,S,U,R,S,S,S,U
+af7bda0f6db793,323be4e0d7935d,hotel,Room rate,0,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+512db5ade306b4,d2325e758e75ad,retail,Conversion rate,3,S,clean,R,S,R,S,S,S,S,U,U,R,S,S,R,R
+ce32d04d10a889,87ccb8671e3f47,hotel,RevPAR,0,U,reversal,S,S,U,U,R,S,S,S,U,R,S,S,S,U
+fb33af78450782,77eb907def303d,hotel,RevPAR,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,R,S,S
+efae1afee6c364,42ca0142c73343,hotel,RevPAR,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+3bc37940916757,58a24cd1515485,hotel,Forecast occupancy,3,U,different_reason,R,U,R,U,R,S,S,U,U,R,S,R,B,B
+c46a77afa14b25,756248db89e571,hotel,Room rate,0,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,U,U
+a857c7b4b24ae5,e66f305e458bc7,finance,Profit margin,0,N,amount,N,N,N,N,S,S,S,N,N,R,S,S,N,N
+2f5e5b02c1144d,acc52906804571,hotel,Forecast occupancy,5,N,direction,R,N,R,N,R,S,B,N,N,R,S,R,N,N
+c8404063dc5681,47a5b013dddfa1,hotel,Forecast occupancy,3,U,reversal,R,S,R,U,R,S,B,S,U,R,S,R,N,B
+ea042b2e603ebd,d40d54f82287de,transport,Fare,0,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+f375fe21c666a7,ad69bd8cf5f536,hotel,Cancellations,4,N,direction,R,N,R,N,R,S,B,N,N,R,S,B,N,N
+c38c9a8fa09ff2,f7729232dd040f,hotel,Cancellations,1,U,unsupported,U,U,U,U,R,S,B,U,U,R,S,R,B,B
+d18fe3c5cb3b4d,139d7ca5004966,hotel,Forecast occupancy,2,S,clean,S,S,S,S,R,S,B,S,S,R,S,S,N,N
+d709617ab47744,aee53abdcc7bf8,hotel,Bookings,2,N,direction,N,N,N,N,S,S,B,N,N,R,S,B,N,N
+4e595133ac6fbe,716afe97c4cba0,transport,Reservations,3,S,clean,R,S,R,S,R,S,S,S,S,R,S,R,N,N
+ff2f1529c9c00e,426aa40bc9c027,hotel,Forecast occupancy,4,S,clean,R,S,R,S,R,S,S,S,S,R,S,B,N,N
+67ed90b51d3cc1,8695eb36d33dcf,retail,Basket value,1,S,clean,S,S,S,S,R,S,S,S,S,R,S,S,S,S
+5a0c036d039fb8,254878e6aaa8e6,transport,Load factor,2,U,reversal,S,S,U,U,R,S,S,R,R,R,S,S,N,B
+9384b0b94fb7ba,6e9708f411b750,hotel,Bookings,4,S,clean,R,S,R,S,R,S,B,S,S,R,S,S,S,S
+435b17cc39720b,745e6ae26252d3,transport,Reservations,1,U,reversal,S,S,U,U,R,S,B,S,U,R,S,R,N,B
+b9b1dc91a8b69f,3a7cfe1ed6a9d6,hotel,Cancellations,2,U,unsupported,U,U,U,U,S,S,B,U,U,R,S,R,B,B
+c4af6c8f829758,1f49ea6781fdb2,retail,Orders,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,S,S,S
+73c668029ccab0,3194d6a862a653,finance,Revenue,0,S,clean,S,S,S,S,S,S,S,S,S,R,S,R,S,S
+e84d7b3c1c2e90,7da76012952fb1,hotel,Cancellations,2,S,clean,S,S,S,S,S,S,B,S,S,R,S,B,R,R
+9d8e3074576508,252f69c7273931,finance,Operating costs,3,S,clean,R,S,R,S,S,S,B,S,S,R,S,R,S,S
+a494249e497aa6,f7729232dd040f,hotel,Cancellations,1,S,clean,S,S,S,S,R,S,B,U,U,R,S,R,B,B
+183035eba6beaf,866e0a55ebd0a7,hotel,Cancellations,3,U,unsupported,R,U,R,U,R,S,B,B,B,R,S,R,B,B
+9bd0812f11996c,b7ec9bc5e5b3c1,hotel,Room rate,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+b8b71f77b3e3c7,a58aae9cfe48d1,hotel,Bookings,2,U,reversal,S,S,R,R,S,S,B,S,R,R,S,B,S,R
+191252c87f5457,d70d72ba7aa4fa,finance,Revenue,5,N,amount,R,N,R,N,S,S,S,N,N,R,S,R,N,R
+21008c56eefb7e,6feb1345e7cab4,hotel,RevPAR,2,N,direction,N,N,N,N,S,S,B,N,N,R,S,B,R,R
+c82836156aeb49,4cd4eb853b5b56,hotel,Bookings,5,N,amount,R,N,R,N,R,S,B,N,N,R,S,S,N,N
+3aabd15521fcbd,499d6a540a866e,hotel,RevPAR,0,U,unsupported,U,U,U,U,R,S,R,U,U,R,S,R,U,U
+1aa86715b2e110,4b8e4b5acca432,hotel,RevPAR,2,S,clean,S,S,S,S,R,S,S,S,S,R,S,R,S,S
+a0297f26108e2a,4a6305eeb1bc34,hotel,Room rate,5,S,clean,R,S,R,S,S,S,S,S,S,R,S,B,S,R
+2e6af15f2b670a,f082150ad05df6,retail,Basket value,1,N,amount,N,N,N,N,R,S,S,N,N,R,S,S,N,N

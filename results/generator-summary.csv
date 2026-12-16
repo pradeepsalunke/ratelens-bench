@@ -1,0 +1,13 @@
+scope,model,n,blank_logs,unparsed,direction_error,magnitude_error,unit_error,unit_omitted,reason_copy_error,invented_when_blank,metric_error,value_error,any_error
+all,qwen,405,81,0,3,89,110,58,0,0,0,91,151
+all,smol,405,81,0,187,192,130,36,84,80,0,292,336
+hotel,qwen,315,63,0,1,70,86,46,0,0,0,71,119
+hotel,smol,315,63,0,151,149,93,23,66,63,0,231,265
+transfer,qwen,90,18,0,2,19,24,12,0,0,0,20,32
+transfer,smol,90,18,0,36,43,37,13,18,17,0,61,71
+retail,qwen,30,6,0,1,7,8,7,0,0,0,7,13
+retail,smol,30,6,0,12,16,15,4,5,5,0,21,25
+finance,qwen,30,6,0,1,3,8,5,0,0,0,4,10
+finance,smol,30,6,0,12,13,15,9,7,6,0,19,25
+transport,qwen,30,6,0,0,9,8,0,0,0,0,9,9
+transport,smol,30,6,0,12,14,7,0,6,6,0,21,21
