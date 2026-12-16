@@ -1,0 +1,810 @@
+{"id": "f94a4f8e0f9397", "prompt_sha256": "8fd6f55914c370898cf461a22e739ed6411b6332c3d6854519f11107d173b8e5", "output": "down|4|percent|newly adopted policy", "output_tokens": 10}
+{"id": "f89f86a624552d", "prompt_sha256": "677b4f7ecc35fc32059a7053f7312f1e68b467db6af75b3f6aee3f6538e02c2f", "output": "down|27|count|added group booking", "output_tokens": 10}
+{"id": "44e74cfd0ed68a", "prompt_sha256": "6ad57ea1b47e7a2b7d4ca5b7620f98a65eb87af3a4a8f297a077296875efa59c", "output": "up|23|USD|manager override being applied", "output_tokens": 11}
+{"id": "ed0a138bba9506", "prompt_sha256": "65094b6d50779e544b2403437866838256ea26379885b54e7f9d50f0a90b6759", "output": "up|29|count|decline in customer interest", "output_tokens": 12}
+{"id": "25d1d3eae97523", "prompt_sha256": "50539b28f0c8e838e2641169dc97011f6ae82f4439baab951319f4ad5d457482", "output": "up|8|pp|approved manual adjustment", "output_tokens": 9}
+{"id": "2f148da855e8e1", "prompt_sha256": "14a95862f8caee8d38394a8d4a514c9006b396c202d7191fe6885524ca0ef3f1", "output": "down|52|count|approved manual adjustment", "output_tokens": 10}
+{"id": "0c0829a4dbe648", "prompt_sha256": "58c4703b2eb4c2778256751106191ba414ce20ca915fe3d43d8ab3350ef6f1bb", "output": "up|16|pp|weaker demand", "output_tokens": 10}
+{"id": "425585ad9f8903", "prompt_sha256": "e0ddf3b1bd65b3087de7b415e9d31888d76435fec8fe30f6557f15603b4d8425", "output": "up|56|USD|competitor price cut", "output_tokens": 11}
+{"id": "660375d58520ae", "prompt_sha256": "9dd744662fc306db7da5db3ac548056399e7964df51b19e1c66d0d8a84616485", "output": "down|15|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "3c621b6c55e7fb", "prompt_sha256": "240c53a9354f11fe19c456c2bc15ce2330d11ccdceefd37e579256ca9e71f2bc", "output": "up|31|USD|slower pace of reservations", "output_tokens": 12}
+{"id": "b98c0f6e240b89", "prompt_sha256": "eac7a178bde2f4fed4b7c221a90a314e8f97ccf79853092f67470a213fcf80a2", "output": "down|5|percent|worsening weather", "output_tokens": 10}
+{"id": "9c65a8967721f9", "prompt_sha256": "c77127594d8690b0b5fca4ec3d03dc4d5971351ed8fc2dab26b77575ab40115a", "output": "up|18|percent|rose by 18%", "output_tokens": 13}
+{"id": "563e1864a6d641", "prompt_sha256": "a053cb40f4ca0c5fea48f0a8ef6f622bfe08bd644bb3494360fc91e262ed7269", "output": "up|3|percent|scheduled festival", "output_tokens": 8}
+{"id": "8ca12f3919b2e5", "prompt_sha256": "36f913e88223cf1e1b913c95248e40687cdb8027576d4fec8330b4e54cf883e6", "output": "up|46|count|higher prices at a competitor", "output_tokens": 12}
+{"id": "257def402740f0", "prompt_sha256": "75d317073b721d6a0394fe4a3c9197c7e7e198546d148215259b3aec5c3243f2", "output": "up|17|percent|newly secured room block", "output_tokens": 12}
+{"id": "e3345c701e4917", "prompt_sha256": "2dba882bbd8dbb5d2bec94bfeee97f832db15fea0f952090cd4e1f6b7f70755a", "output": "up|11|pp|price reduction by a rival", "output_tokens": 12}
+{"id": "7c7240fef41352", "prompt_sha256": "466f7e6165aa2db43b04fcf45b193e5907257a2bb86f703d014ecfca40c93724", "output": "up|15|percent|15%", "output_tokens": 10}
+{"id": "555bd90f6645f6", "prompt_sha256": "497b3c88d17a370ed341451cbe86b8e949cabd014e1b5c82e713f7a1b369cd15", "output": "up|9|pp|faster booking pace", "output_tokens": 10}
+{"id": "ead310818f4f36", "prompt_sha256": "271ca9822cd668081f34bee6459aed4de23f09b321b9cb4f8eb09e628ccceb98", "output": "down|35|USD|approved manual adjustment", "output_tokens": 10}
+{"id": "a7dfce1a21473c", "prompt_sha256": "42e03c098f728827b2b509db642dddce41cf906beaa80194770647f307437622", "output": "down|12|pp|confirmed convention", "output_tokens": 9}
+{"id": "bca6090232e158", "prompt_sha256": "89f483f59b83374af5454b64310155dc1a38ba3f0baa480a87b3c426f8ba1e03", "output": "down|8|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "d836263c686179", "prompt_sha256": "10c100e91fe9659bcbc4d475b795574a5ba33527d2afded670ed2237431d8ea6", "output": "up|15|percent|newly introduced policy", "output_tokens": 11}
+{"id": "ba91528ed7e7f7", "prompt_sha256": "2913ad433f884f27b51ed022e00555599220637ae6e1dbb10fd858da7888c7d3", "output": "down|5|percent|manager override being applied", "output_tokens": 10}
+{"id": "2ed4c2ee5e28a3", "prompt_sha256": "ff76fbaa10c36c59f83ed0230dc32cdcbafd2c6900f3284a7597d4da45aa1480", "output": "up|56|USD|weaker demand", "output_tokens": 10}
+{"id": "36148edfacef07", "prompt_sha256": "6d709870a9c60dbd9f66093b3dded73bc8a0271d460d5cb065ae7606c1d24b7b", "output": "down|11|pp|newly adopted policy", "output_tokens": 11}
+{"id": "edd991aae26012", "prompt_sha256": "2ebab10b6081706136d441dbf4a020db4a576f091b6d51e67672b9808d02a842", "output": "up|5|percent|decline in customer interest", "output_tokens": 11}
+{"id": "35219068db50d4", "prompt_sha256": "8f86d6bb4955a7c7ffe0f64598637821128f28d98952d0c17e5f3462f29cb678", "output": "down|16|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "0181ad06c178f2", "prompt_sha256": "cc270f1074263416eae38df846c5314165598791498409a28b0b15500d926628", "output": "up|42|count|newly adopted policy", "output_tokens": 11}
+{"id": "ff5f495e281949", "prompt_sha256": "b87ea3135d0d57666364c87b81945d6b26f4c74a5901f8eb208d66f9e2b793e1", "output": "down|26|count|scheduled festival", "output_tokens": 9}
+{"id": "f88d169369fb26", "prompt_sha256": "c08f18063e000b30ca6053d2bcda1a955b2c673fd4007da73a0bea0a32fc28e9", "output": "down|15|percent|faster booking pace", "output_tokens": 11}
+{"id": "e2cc2173b9b4a2", "prompt_sha256": "8023d87dc7ef068c32c37b910eefc1354c77af9d4a36ca6bd89b7685b774b381", "output": "down|9|pp|price reduction by a rival", "output_tokens": 11}
+{"id": "5cfd0b5a0a0d5a", "prompt_sha256": "439083611065c494db0c336648d5406354e3c096ec4b6ef9f96ace58de12f49d", "output": "down|41|USD|manager override being applied", "output_tokens": 11}
+{"id": "9f4b842decb830", "prompt_sha256": "bcecf3ab9364cd790fb31aa31bd6c0ce34927d65089c6379f57c4ed6681a58b1", "output": "up|34|USD|added group booking", "output_tokens": 10}
+{"id": "c0f786f75175b8", "prompt_sha256": "7d5c536a9ebda14c274cf43d9394b572ca3d27ed58df2a58d70761e225daf038", "output": "up|8|percent|policy rollback", "output_tokens": 8}
+{"id": "58a4e806507312", "prompt_sha256": "5482b213b49474177681a4e62c9108d8fb1444a64c3f63af9a17b256f3dad6ae", "output": "down|14|pp|newly secured room block", "output_tokens": 12}
+{"id": "2321a0be90096b", "prompt_sha256": "268e2b875f750a308987734269dc8557e135902e54e3aa126fb4fe502061d219", "output": "down|44|USD|manager override being applied", "output_tokens": 11}
+{"id": "d37bf323c241b1", "prompt_sha256": "9d3980fee7aade98e7c5c6086b18cfcb8a38511520b5d1a3a73ff4468ee7b6ea", "output": "up|47|count|manager override being applied", "output_tokens": 11}
+{"id": "d8c3b49f7b9c65", "prompt_sha256": "512cb7093d174176676df3266837dbfc2cd18f7161d3ef16a7209dc2f416f16d", "output": "down|37|USD|approved manual adjustment", "output_tokens": 10}
+{"id": "43bcb037c44c55", "prompt_sha256": "4e90a65ae4d152236f1be4fec6de4922726e7c02b51a34439663013cb826e51e", "output": "up|56|count|manager override being applied", "output_tokens": 11}
+{"id": "fe2c2196ab66ad", "prompt_sha256": "7f0e8f7323e2fd17386b038d36abb6d091d505fe78256759a81d26bddee4d937", "output": "up|5|USD|deceleration in order velocity", "output_tokens": 12}
+{"id": "b84749baaed83a", "prompt_sha256": "17d6b0d1ea09ecfc62f98491c7b3121b5e65c003ef244121cdcb3cc916d6e259", "output": "down|41|count|price reduction by a rival", "output_tokens": 12}
+{"id": "1c3032dec0824f", "prompt_sha256": "37edc7af81573c6916b9ec9df7a0d5efc5c33755d8c662a0290aeb9381f3ae64", "output": "down|49|count|decreased by 49", "output_tokens": 14}
+{"id": "0d3176b4d17eaa", "prompt_sha256": "8e5b3f900cd189d17f64320e6a34cb50d91d62f80c986eae92daec9cd8ac99bc", "output": "down|28|count|scheduled festival", "output_tokens": 9}
+{"id": "0550039925582c", "prompt_sha256": "e5e75870199d963c040e10807750a17a1489e82a36f7b0062159dfdeaa463556", "output": "down|4|percent|policy being revoked", "output_tokens": 9}
+{"id": "821e517efd4389", "prompt_sha256": "77338e305b85ab2cf819dec94567dc1830733127f2c6f7c304f100fd97111e28", "output": "up|12|pp|rescinded policy", "output_tokens": 11}
+{"id": "a775aaeac07e40", "prompt_sha256": "dd0deef854e8ae905a69412683e8b76497652ff6e52d3d03f8e9db3a29fb0a94", "output": "up|3|pp|rollback of a rule change", "output_tokens": 11}
+{"id": "fb63fd93771e42", "prompt_sha256": "065bbeb5885b8bafa71a51dd5a570ab777682bf9d76293b20b745b15eb9a16dc", "output": "up|55|count|manager override being applied", "output_tokens": 11}
+{"id": "f905176479d882", "prompt_sha256": "b93f28567cae7efdcfa23f620ddf9c5b5ab9aa27aa523efd2d81fb9f27d36e3a", "output": "down|2|percent|decreased by 2%", "output_tokens": 13}
+{"id": "60e597d3c612e5", "prompt_sha256": "c5f331c3f9954945e7a393aabe3b0184110cfbf2dcadfc439015b6cc7af58f4a", "output": "up|10|pp|confirmed convention", "output_tokens": 9}
+{"id": "3d8dfe6ab67824", "prompt_sha256": "e7333d9c1e1e0484b731b11271b3ca8c0f4f6b4243a1f694112974a13487f4a0", "output": "up|15|pp|manager override being applied", "output_tokens": 11}
+{"id": "760026e9017fa2", "prompt_sha256": "7029c4dfc1c02f59c0578f1cc1678328f65958de890ecc1ef01c2d67736bab7c", "output": "down|18|count|faster booking pace", "output_tokens": 11}
+{"id": "cc9bbc60898169", "prompt_sha256": "3aff72b5e8f4a28fd36bcd891a34d40356e4cc70ba1594eb17f829391820c3e6", "output": "down|46|USD|scheduled festival", "output_tokens": 9}
+{"id": "2988b066b9306f", "prompt_sha256": "07248e7f9cb4511ea6834f3d0cc923d4c15e0d0a5ff68939a11fa2be12829f2f", "output": "up|11|pp|newly introduced policy", "output_tokens": 11}
+{"id": "8ea26ef0e24f8f", "prompt_sha256": "1b4ebf6309245e1e8a68b01b30ef6685cb6f528239bd78d325c1d06b404c245c", "output": "down|3|percent|scheduled festival", "output_tokens": 8}
+{"id": "a2284e9548bb0a", "prompt_sha256": "571a9088ea6f59b1d10f2c4379ad84ff7dfaec09d678b24bcd35aa076f5cbb1c", "output": "up|51|count|scheduled festival", "output_tokens": 9}
+{"id": "f80c9ac067bcf8", "prompt_sha256": "d94c9f5e375207e89549cf5ade6be1c052c8486d89fa241fa55e350da671dcad", "output": "up|3|USD|$3", "output_tokens": 8}
+{"id": "70d9981de129fb", "prompt_sha256": "f16375caf21650a92f7d79ba5311d9a7d8e210d34ddc72ed8c1285f675c8c864", "output": "down|19|percent|manager override being applied", "output_tokens": 11}
+{"id": "b10e9053dd29d8", "prompt_sha256": "8184706101e34a64df2979d370f644294d053415f6acb2a9f196a283394541b9", "output": "down|49|count|competitor price cut", "output_tokens": 11}
+{"id": "1c815f4291eb14", "prompt_sha256": "d4070ed23569ece49560237009bc32d9bf2c8650f329c56cc51bd4c4050d64e6", "output": "up|11|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "f495fa6770cca2", "prompt_sha256": "983afee238586e5d12d2160ad3fa479bdc13de321b63d76ab51cf561b2a2194a", "output": "up|12|percent|confirmed convention", "output_tokens": 9}
+{"id": "6cc004daee8e76", "prompt_sha256": "b01b7c278bc60ee08166d2e2baf889b44d6a7c94eb616b005b275aa69fa3f176", "output": "down|44|USD|worsening weather", "output_tokens": 11}
+{"id": "d8681d5df987be", "prompt_sha256": "706f72ab92a5f911782c0803553fe6268786be314968f6c8cefb329f7fbef9b7", "output": "down|8|pp|decline in customer interest", "output_tokens": 11}
+{"id": "65760758182c4a", "prompt_sha256": "6d5bf6d6890578541e19d6e76f3f60334b7ed8617ba8b1ecef3bc3e3770463c6", "output": "up|15|USD|deceleration in order velocity", "output_tokens": 13}
+{"id": "8710390c67b019", "prompt_sha256": "d9602996ade8ad178f6b85a32ba57a7dfd1909e538e4ffb7a3e136f1a6f09c10", "output": "up|13|percent|rival price reduction", "output_tokens": 10}
+{"id": "221bea1d48384e", "prompt_sha256": "a05ed399ee7164f989bb329f64e989715ce985434f9fc8e10d390f8ff4fdaa63", "output": "down|15|count|bookings fell", "output_tokens": 10}
+{"id": "18a244c0afd756", "prompt_sha256": "ef3690689f6dfd004634f3a1b13ffb569fefd0ae5fe73f1d4a19b579eb0db2ba", "output": "down|11|pp|competitor price cut", "output_tokens": 11}
+{"id": "76a301d5325882", "prompt_sha256": "186ebe6d342b35989a9964ca88fd98e62bea6f776a419f3deb1258fb83659569", "output": "down|2|pp|manager override being applied", "output_tokens": 10}
+{"id": "68a4f2cf46cf62", "prompt_sha256": "4a39e6bd6957cb884d31bec1f9486d29a54e1254ca4b41bce70724139aba2dc2", "output": "down|3|USD|canceled group stay", "output_tokens": 10}
+{"id": "e995f55c572412", "prompt_sha256": "5aa3540a223c166b15224669e8df82bac3f48d9593ee20825b1e2cc9d2e260ec", "output": "up|7|USD|announced convention", "output_tokens": 9}
+{"id": "92a4449ef2338a", "prompt_sha256": "96be8666230c5a32c4d894b7b1797c28eb9ba583e1b21b3274d714d7fdb4f420", "output": "up|24|USD|weaker demand", "output_tokens": 10}
+{"id": "0f0b43a87f5e7d", "prompt_sha256": "d0918f0b1564af45ba09f24faef13c029eb9eae32e3659bd601df23329b1cd70", "output": "up|24|USD|confirmed convention", "output_tokens": 9}
+{"id": "fe78ac73af346a", "prompt_sha256": "f478d1057e3160cbe580d70bb5e37b51b2d5acd0b9659a70d125a10b9f77c6b1", "output": "up|27|count|newly secured room block", "output_tokens": 12}
+{"id": "0eee6928bc155e", "prompt_sha256": "63c28772dbe7e7c4435893441b321d517ad5c46f45b76a79445c227f78d3d1f7", "output": "down|9|percent|weaker demand", "output_tokens": 9}
+{"id": "b6d86a72ebfc4e", "prompt_sha256": "63f8f9509194058882aa2783c62dd4f18ef6ed321c445899b55d8f7aa6a1900d", "output": "up|16|count|severe weather", "output_tokens": 10}
+{"id": "3d0c541c9fd8e2", "prompt_sha256": "155f8ad09c8f166c9722cc878c3183cfa458807a3bbb64c5cb0b5d6eea076c6e", "output": "up|13|USD|severe weather", "output_tokens": 10}
+{"id": "5a5f28b789a758", "prompt_sha256": "43a20a87fe1b3dda545e103cb45098f9054ca56b41987faaa97e88c0ee0c6463", "output": "up|2|pp|newly introduced policy", "output_tokens": 10}
+{"id": "faf90a9875f37d", "prompt_sha256": "3a7013714ac120a0d0a67ec325142d3eb220a293f5228edf886cc55a6232b1c2", "output": "up|10|pp|rollback of a rule change", "output_tokens": 12}
+{"id": "b2b747a93c23a0", "prompt_sha256": "f1c79d02d21c2bb98f9aea10c3e61459c5a30f959ab8e7a4372521bc04be807c", "output": "up|13|percent|confirmed convention", "output_tokens": 9}
+{"id": "a0a0811af34405", "prompt_sha256": "ba9399aa48ea2613a9df278fac58e7b7e0856ea2f36d243cf8367eac6a141204", "output": "up|6|pp|price reduction by a rival", "output_tokens": 11}
+{"id": "6d57b9e396aa73", "prompt_sha256": "4060e73f6dc15543e6cadb2f8bcebb6471a4a1435465b35241db08e64855b405", "output": "down|6|percent|worsening weather", "output_tokens": 10}
+{"id": "223062a0105e93", "prompt_sha256": "3d4f60e9f231c345672ce34cd9715ffdeda8d92bfe8187f31b9b71aebe2f9e3c", "output": "up|3|pp|added group booking", "output_tokens": 9}
+{"id": "9254639bf22892", "prompt_sha256": "dadec679a8141f996c539e28463bb83ffff87c01eafd9fad0c366c16f6b0b4ac", "output": "down|8|percent|accelerating order pace", "output_tokens": 11}
+{"id": "4ea9451520314c", "prompt_sha256": "0bedb00bc6a7d50fbcab881282e7d0c20cd9c3f10de5f0ef6d50cd3136d346f1", "output": "down|8|percent|weaker demand", "output_tokens": 9}
+{"id": "fe81979ad7bf90", "prompt_sha256": "d1f518924c057aaede58505b2c48ee69a14f7b4cb85522f5adb166d67f6d28cd", "output": "down|8|percent|newly secured room block", "output_tokens": 11}
+{"id": "a1fd1176b382ba", "prompt_sha256": "7dee90d0400fa1bd993c47594898bc9a19ee4b97d3872998d2c6b1bad9057b76", "output": "down|13|percent|manager override being applied", "output_tokens": 11}
+{"id": "0370fa4311fbd8", "prompt_sha256": "e990b0a939a629189a642ae441b18249d1bb595bc5c0935e671d61fa48f4d52f", "output": "down|39|USD|planned local festival", "output_tokens": 11}
+{"id": "042e5d4ee05347", "prompt_sha256": "5659eab7e2964bd7e2c4c7403c4bd38dfca436a89e3bb9a557094171e3fa9937", "output": "up|13|percent|competitor price cut", "output_tokens": 11}
+{"id": "da89dacbffd1d7", "prompt_sha256": "62d8d71171e359d3cdc27c8a906e2693c73532912378a073af749d1c6892bf3e", "output": "up|42|count|confirmed convention", "output_tokens": 9}
+{"id": "a3e18756930979", "prompt_sha256": "94aeaf4ced78c82f022be8bda515b6b9599ba94a479d69a76b0d0c105c901c44", "output": "down|9|pp|weaker demand", "output_tokens": 9}
+{"id": "d8aea45a18f632", "prompt_sha256": "bb2b0d06f09f360a1f3ead4990adf2fa718b4963daa0f313639cf7af58489aa5", "output": "down|5|percent|confirmed convention", "output_tokens": 8}
+{"id": "366cb80fa4d621", "prompt_sha256": "902e174eaa29355b7cdc9996ae068451acef12eb3ce087fd91e7a17b67bf9400", "output": "down|18|percent|storm dying out", "output_tokens": 10}
+{"id": "35bba5eb6066c7", "prompt_sha256": "40e723f30387b613194df20bdbb94c723dec09f0b5c741498eeca0a2eaec91fc", "output": "down|44|USD|newly introduced policy", "output_tokens": 11}
+{"id": "7dccb612db10fb", "prompt_sha256": "946f469cb9cf5d055383c35db8d6f3e7a1875b277a9c48f9d05417ad0c0d19de", "output": "down|2|pp|added group booking", "output_tokens": 9}
+{"id": "55c22eb1bd06fe", "prompt_sha256": "9f24b416c256b63124404d8e6c69b83ef9fd5ba9776503622597e9e569cd7475", "output": "down|3|percent|weaker demand", "output_tokens": 9}
+{"id": "f63b43ffc446f4", "prompt_sha256": "8c97e73af9d9756df2f3ea1338d9b366be52ef42ecc495f1e344ce020154fcb1", "output": "up|33|USD|scheduled festival", "output_tokens": 9}
+{"id": "6b1c33b1ec4d3e", "prompt_sha256": "b16a6ae1c645f945faa6578ed27ee80fcd8d15d9d83af1d05ddce0e86bc00f38", "output": "down|47|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "3972b8ed2db1b5", "prompt_sha256": "c68fbb6f36574373ddbf75a66a305900a13a87f2bc62cd79547751cc46a9e3af", "output": "down|37|count|planned local festival", "output_tokens": 11}
+{"id": "7a607df9d7e07d", "prompt_sha256": "875776ee9b2c92f13e2951ecd34b86cd5fbfee93125878628e5fd55dd3b8212a", "output": "down|45|USD|announced convention", "output_tokens": 10}
+{"id": "609364f2713fc4", "prompt_sha256": "b709ab1880f6b01c2b51c3444f0c8c7ab5d4e91162a74274e9b0ea78ad7e612a", "output": "up|10|count|scheduled festival", "output_tokens": 9}
+{"id": "688c85d6b7619f", "prompt_sha256": "ffee2d79302239d3c04b1e275cebecd9bb4f71cae1142aeea2431d4195e688cf", "output": "up|4|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "c989b45587fe9b", "prompt_sha256": "895127ec6f09ae0b7a705b983161d7559a26a82a288a0f4b2c55b743f55f3abd", "output": "up|13|pp|faster booking pace", "output_tokens": 11}
+{"id": "27491c2b3ffa66", "prompt_sha256": "b5eebcba2173c85e461c2dbc1d656d143d191ac5982e076becadd676347a1b86", "output": "down|12|percent|accelerating booking pace", "output_tokens": 12}
+{"id": "6545aa8831e6b1", "prompt_sha256": "6472874076049ff1e844ec1e3daf90a14fbf4d482a42e0eaa06d408f42bbef3d", "output": "down|15|percent|severe weather", "output_tokens": 10}
+{"id": "886f4fc279ffb9", "prompt_sha256": "935fed3cde4e52d4df5be7b07ff1e4fa8b4260a49ef7aff1f74542e778310382", "output": "up|38|USD|planned local festival", "output_tokens": 11}
+{"id": "63b7f16e98de4d", "prompt_sha256": "79aef1b46e4f0f67dadec87c6619f7977ce70da0f5f5cb9c60f433afe57d4881", "output": "down|2|pp|dropped by 2 percentage points", "output_tokens": 13}
+{"id": "90b03d37ecb5db", "prompt_sha256": "fa6fba5a46cd7668186b6688093af8ac678446e2e1c2720225551e33c868d8d6", "output": "up|11|percent|newly introduced policy", "output_tokens": 11}
+{"id": "ace3c2adb0f43a", "prompt_sha256": "ced3e768e32963f65c3bc928272f4a1da5a0ae599d785e8b9638fafa07769d17", "output": "down|9|percent|bookings losing momentum", "output_tokens": 10}
+{"id": "0d0eb037ec31e6", "prompt_sha256": "1128aad19240645f2a80c5718df473ccf4a241098faff3a33f979fd153b2fa7d", "output": "up|13|percent|newly adopted policy", "output_tokens": 11}
+{"id": "b180a5e1e4fea2", "prompt_sha256": "e81fa56ab5a87f8481acb9eeeea5472ac7eea471586451cc4274482ff1ab6e14", "output": "up|50|USD|severe weather", "output_tokens": 10}
+{"id": "9c88fd53a9151b", "prompt_sha256": "efcd557f1ce52d6fcc59ed8c491c7772d5b4244bdd734e265260ab5ee5d0d324", "output": "down|8|percent|newly introduced policy", "output_tokens": 10}
+{"id": "36e07e8677820b", "prompt_sha256": "5371933b2950f14d7b55cccaffe2f5cbb48c425172e9f12afaa41e0f5ac230cb", "output": "up|31|count|a summit that fell through", "output_tokens": 12}
+{"id": "277d84c091f372", "prompt_sha256": "553e8f25924387a7a8f6cc1aceee5497e19eca1d65b7f109c4f01afd0ed6a44c", "output": "down|8|pp|confirmed convention", "output_tokens": 8}
+{"id": "8a552f66199a54", "prompt_sha256": "e177052dfebd0f31989b416509a132ffea44cc39225617f7b8606bd64b3b73f8", "output": "down|49|count|newly introduced policy", "output_tokens": 11}
+{"id": "04cc20e2cc2fcc", "prompt_sha256": "89d6cdb4a9e189a82a450128f893cc28ae510edd6053545093350997d7d52a27", "output": "up|11|USD|decline in customer interest", "output_tokens": 12}
+{"id": "9fe975d45dafdd", "prompt_sha256": "fb81fadacbb18b0b475c1e5504aa662f168a085c59808e3cac65c0f13267bbcc", "output": "down|10|pp|deceleration in order velocity", "output_tokens": 13}
+{"id": "ec3b433e5f290b", "prompt_sha256": "e4d3c62d4eb98ec40c14b3fbf2a5c988cca3c533d60b15cecee1fec9909e0a78", "output": "up|16|percent|manager override being applied", "output_tokens": 11}
+{"id": "e7e7b9ba285595", "prompt_sha256": "60b12f7433b1a4f28b601278cc1e0ebb3208a3233bb9889b9a66e5779caaddcd", "output": "down|38|count|reservation speed dropping", "output_tokens": 10}
+{"id": "07be7250254c2e", "prompt_sha256": "b07d8d9c3e2137587a74f0cfef3b0e372854ead08953e9c9fe2ed07a4612a829", "output": "up|5|pp|manager override being applied", "output_tokens": 10}
+{"id": "4186c6ec6c21d3", "prompt_sha256": "c184c8f35d7ba251c4a20b1334273cd67f27574ea359ed73841d028613df1679", "output": "up|14|percent|manager override being applied", "output_tokens": 11}
+{"id": "411911ba722347", "prompt_sha256": "732b5b13941d329b84709576f9d6f1394b5ef43bff2ea75e5155ff78bc55cdf9", "output": "up|3|pp|deceleration in order velocity", "output_tokens": 12}
+{"id": "6b6e490e03f427", "prompt_sha256": "ebfed3957600bcac5fe6500be01e8e8f2cd33a7535e70adef80b663373dba972", "output": "down|33|USD|fell by", "output_tokens": 9}
+{"id": "892a66fed8dc82", "prompt_sha256": "3a4271960c197a36009ee5fdf8f71e1dcaba17c54b19e4a13103d4be56ac920d", "output": "down|16|count|faster order pace", "output_tokens": 11}
+{"id": "e63aaecd0be495", "prompt_sha256": "be37d3aa8938dbffdf7aee73310db71d89ce6d22894f49abaeed1b8d34639832", "output": "down|4|pp|newly secured room block", "output_tokens": 11}
+{"id": "6960e60eb2e405", "prompt_sha256": "71b25985ddf0e6faf09782919c9cdb4f7078433217202d502d48a6f5fc070d6a", "output": "down|4|percent|weaker demand", "output_tokens": 9}
+{"id": "0cbe1183ed8552", "prompt_sha256": "c4587ed30ddd1e9bd57438c6ed2ccf6fc28d2b04d7d55fa8f735e10d16b3fceb", "output": "down|14|pp|manager override being applied", "output_tokens": 11}
+{"id": "a85c02d4bd65a3", "prompt_sha256": "da3d583e445b3a75ae32a7ec770623b6190b434ea30773dc4e963614b9c87007", "output": "up|25|USD|higher", "output_tokens": 8}
+{"id": "a11a8e42002c4d", "prompt_sha256": "dcf0e5eb7ee01252f234f74118ebd470b21d21def4fa0ce4896b8cab507165f7", "output": "down|54|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "104f1d42e021a8", "prompt_sha256": "03d4b552ce24507e2322d672c489c82804c4ea9082ab9fbd6ddf91e382533f98", "output": "down|4|percent|dropped by 4%", "output_tokens": 12}
+{"id": "0664b868f73989", "prompt_sha256": "ab0926d8757ccc2f22fa586d690fc4a3a3b70193a35e1d121f79023fd3b39100", "output": "up|18|percent|newly adopted policy", "output_tokens": 11}
+{"id": "729e18b5d75447", "prompt_sha256": "426729d5017617a1d1a40ad04e7da8753524978dcff3e08fc84dc3df6c43208a", "output": "down|10|percent|worsening weather", "output_tokens": 11}
+{"id": "6070d061d9903c", "prompt_sha256": "95193c1cd4970f3281af25d830681ab7e2cfde16df7addb107a78c93182986be", "output": "up|30|count|manager override being applied", "output_tokens": 11}
+{"id": "b8970dfb6f0024", "prompt_sha256": "747c8b950002717fcd6473be25845fe994ae33a1a5ac38f7607a7bcf19ed035d", "output": "down|11|pp|withdrawal of the convention", "output_tokens": 12}
+{"id": "66f00d37bfcb21", "prompt_sha256": "076d433d21dd378ea429069dd884910ccc4cabe9ee83fefecb1db980e0d843e6", "output": "up|18|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "4a3f66e5a41a07", "prompt_sha256": "87de0a919960940b8b79bcf791c50efd9f14342a9ed1771b72c595dd0ee44494", "output": "up|24|count|accelerating booking pace", "output_tokens": 12}
+{"id": "3b53813df355dd", "prompt_sha256": "6e27df8c28a1fbf9613215a92e2525c03d0ea468e4b0d4c4beebd644abdbbbb2", "output": "down|17|percent|planned local festival", "output_tokens": 11}
+{"id": "9a0ca076918297", "prompt_sha256": "3774cda933663b7ace2d5a1cb083bf8f8706c0a7df35cea48b5d37e227ff91ba", "output": "up|5|percent|5%", "output_tokens": 8}
+{"id": "aefd4ca850c998", "prompt_sha256": "025ac21e38e6c9f6a9a27524d79dcac53acfb80835b3899085e5a9cbd0a24803", "output": "up|28|USD|manager override being applied", "output_tokens": 11}
+{"id": "6b59089737295c", "prompt_sha256": "274e077f59b2a387f92d33dd369144d5b3685f9f785eaa1fbe57988bc23ff6e2", "output": "up|14|percent|14%", "output_tokens": 10}
+{"id": "b2b22b2e5797c5", "prompt_sha256": "f7aec63f4a0ea98a368df1c2e6ba23836658d8f83d5b4486677341dcf30c3e7d", "output": "down|13|pp|decreased", "output_tokens": 10}
+{"id": "69ce3284ebe598", "prompt_sha256": "9b158afcf1643398be0b11f25105c8aee1f775f5bfeb8ad7d0ed59479ff74657", "output": "up|9|percent|newly introduced policy", "output_tokens": 10}
+{"id": "bd1255385422c5", "prompt_sha256": "e2c8e0b6502d485071363a4ff9628829caf2672b18450934e76ce5e5adcfb267", "output": "down|42|count|planned local festival", "output_tokens": 11}
+{"id": "65da46e4030758", "prompt_sha256": "cdbee30339838acd9bca4c3dcb3c6ea06389149d2f2dee2561bdacda5307525e", "output": "down|46|USD|down $46", "output_tokens": 11}
+{"id": "0b44953e06b4e3", "prompt_sha256": "f0b7d136f3495a8e929f3259990a4edb53613f3e94f78ad5511d9aaf85b0d10e", "output": "down|5|USD|worsening weather", "output_tokens": 10}
+{"id": "ef5786689219c0", "prompt_sha256": "1c3c5a63f781c7e22faec16972e21bdec21d70334e8f5d4960c7642b828424d0", "output": "down|48|count|added group booking", "output_tokens": 10}
+{"id": "0f290e006234d5", "prompt_sha256": "1d6c9cbc752d0af3d66a8abc1ec2dc43eec245841f32cf2602a6499f43a2bce1", "output": "down|12|pp|fall in profit margin", "output_tokens": 11}
+{"id": "8eebf502cd0d2a", "prompt_sha256": "428268d33bfeb3f024d2238d34516212b0738d35f15612417b9416f4eee08ec2", "output": "down|21|USD|added group booking", "output_tokens": 10}
+{"id": "0065dd9ba12f12", "prompt_sha256": "91185bdaa564a46a837b0770fc93cd8a26ad948fb84307c6bd62da9cb8baca23", "output": "down|6|percent|manager override being applied", "output_tokens": 10}
+{"id": "abc7e4a1cf5a0e", "prompt_sha256": "659bc78cb1cff5ab6f77a6a33541f28137a4d45db62fa551c6d148c0e5c15b48", "output": "up|8|percent|decline in customer interest", "output_tokens": 11}
+{"id": "56a87b768b4337", "prompt_sha256": "044182fd9ad4e65d4f47612454c9fa1711761f258eb3b664f2599d468d9469ed", "output": "up|20|percent|competitor price cut", "output_tokens": 11}
+{"id": "d47f418b0618e9", "prompt_sha256": "c39b5efcdee7a8f0ef1d41098eafc278741ee8806956860327fd5fdb8c565a88", "output": "down|10|pp|accelerating booking pace", "output_tokens": 12}
+{"id": "719c91c3c3e863", "prompt_sha256": "155f872f1d472730f271eebb5389a43a8f2625ce7b6f13bf47d7497038edbaea", "output": "down|16|pp|newly introduced policy", "output_tokens": 11}
+{"id": "56aca19d34dfd7", "prompt_sha256": "a343a2c179a819c3805ae5d1a1030bf6db46063e865aa0ec52493e9c8df4df89", "output": "up|15|percent|rescinded manual adjustment", "output_tokens": 12}
+{"id": "53da7c3b9b01aa", "prompt_sha256": "77d3e8090f38c4188fc326ce4f3354cdbf3981c58b68c02c2a7a00506708251c", "output": "down|3|percent|manager override being applied", "output_tokens": 10}
+{"id": "fae4ff1e53e367", "prompt_sha256": "e16f68ad2ffb664a0efb17384832b565d119c88337007c055f16577c263ab2a6", "output": "up|10|percent|decline in customer interest", "output_tokens": 12}
+{"id": "1037c76ded667d", "prompt_sha256": "b4f02ebb7e0b97810b26ef421c3bc225737d2e208b78300f95e5f290739fed59", "output": "up|42|count|regulation being repealed", "output_tokens": 11}
+{"id": "23342332cd5b9d", "prompt_sha256": "457b94153d395c2b8728b311ad03a063b005dd84697ea6e10f7b66f022289982", "output": "down|6|pp|faster order pace", "output_tokens": 10}
+{"id": "d0ef321ba9e84d", "prompt_sha256": "7062ec35c897e763973fe261dda2821aa9173af95aa595138961e47b0c102823", "output": "down|13|count|faster booking pace", "output_tokens": 11}
+{"id": "3db7f78f9b0c0d", "prompt_sha256": "a4345d026129b9ed9fd1050c5f1aa54c5feb3a7b49c04627e7b02869838460fe", "output": "down|7|USD|accelerating order pace", "output_tokens": 11}
+{"id": "1dfb3c0052c39a", "prompt_sha256": "41701942c98552ac7d99f6643f6c715619fc26e22eb1aa719630941d24acbdce", "output": "up|4|count|higher", "output_tokens": 7}
+{"id": "76926e8e5402d6", "prompt_sha256": "0afbd5696c39160b863fc69ffa03773abc4563453d944ad007beda6c34713210", "output": "up|41|USD|easing snowfall", "output_tokens": 11}
+{"id": "ca6de49327120e", "prompt_sha256": "74959a510a5fdf2b495c66e82754bff70f86e7bce590727960c34c9a81407c0c", "output": "down|19|percent|decline in customer interest", "output_tokens": 12}
+{"id": "39cdedd9597fd9", "prompt_sha256": "a49ed5a7d81c737eab5f46548688fcf43296051f0c0353f67b5b8b602abd410d", "output": "up|7|percent|newly adopted policy", "output_tokens": 10}
+{"id": "c86c31c64beaa1", "prompt_sha256": "958233306d1a7c2f75bbcda56e0b35ac7c0f6cb35713caa8fb30628b3814d4e8", "output": "up|2|percent|manager override being applied", "output_tokens": 10}
+{"id": "495c8df454a738", "prompt_sha256": "ba391d5270d1b975c6a10d11c5bd860196ffd54074d81b9ffd742edc0a53bf47", "output": "up|5|count|weaker demand", "output_tokens": 9}
+{"id": "8bdf48de929e84", "prompt_sha256": "de92c166e07548d5c3eff9aefffb0dccc94bfa3ce29e5f864a22ff3792a0acb1", "output": "up|9|percent|newly introduced policy", "output_tokens": 10}
+{"id": "73dce957aafb21", "prompt_sha256": "f763b52c68a992f979e6d3ff89807f347c9ba48c2b7be532ce8e0647b07eb09c", "output": "down|9|USD|decline in customer interest", "output_tokens": 11}
+{"id": "6814a3a4281b0e", "prompt_sha256": "446d92ca73b6f0dbb0a8281468faee1b5acdac0af6561bbf21e3ec045d3e314a", "output": "up|4|percent|rise of 4% in cancellations", "output_tokens": 14}
+{"id": "fe75a6fd3f4b87", "prompt_sha256": "bb6349187c816b4b26bae4be6b61d7bede91d4f70aaf626f4192eb2f11ed4597", "output": "down|7|USD|newly secured room block", "output_tokens": 11}
+{"id": "d039441d23c871", "prompt_sha256": "b4e596495a1bfaa56c0c02ebedf31921bbb13efc90e8bbd27b392ec21394c141", "output": "up|42|count|newly adopted policy", "output_tokens": 11}
+{"id": "32874553066c88", "prompt_sha256": "aca3c3b9d77bfcbf3cb3f078bd825368a155bd050cde47bd6fc7b8db22837f76", "output": "down|4|percent|weaker demand", "output_tokens": 9}
+{"id": "acfac0cab70bd7", "prompt_sha256": "83a13666475a73b1c43db66ec2e09906440fc262048f0c1d11dbb0c2520b7591", "output": "up|9|percent|announced convention", "output_tokens": 9}
+{"id": "c5e2dcc22cddd8", "prompt_sha256": "1c61dc9f42969d772c2ca92a04a74b2ce6eb9b341897f8c97653c01842910c0b", "output": "down|11|USD|decline in customer interest", "output_tokens": 12}
+{"id": "8a8517473d0b1c", "prompt_sha256": "51b6c5370dca53f0e0dd4dfb508bf7db8d4069ec3760a6f46ae813a65445d07f", "output": "up|31|USD|faster booking pace", "output_tokens": 11}
+{"id": "25cbd7061c3c22", "prompt_sha256": "2cff7439d50d8f8965b2cf7ef4ce58e857d4d2337fb71423d93285a0a4ce98cb", "output": "down|27|count|scheduled festival", "output_tokens": 9}
+{"id": "da6a3045603708", "prompt_sha256": "9a06ba76f17cdf6f3aeea7e76e4a6ccf4ebe4b52ac1ae11fec258e7928dd5dcd", "output": "down|8|percent|rebound in demand", "output_tokens": 10}
+{"id": "4e8a35f9f569a5", "prompt_sha256": "d638d82677dbe0c992146f22c437a28573ee82c639c62d0651ce3057f04127da", "output": "down|26|count|down 26", "output_tokens": 11}
+{"id": "15e3314e785bcc", "prompt_sha256": "daa18fb685d6f6b8a5141018320687e975555d6afb7ff6319e3a8dd76521a534", "output": "up|3|percent|announced convention", "output_tokens": 9}
+{"id": "b7726cb33e2aaa", "prompt_sha256": "04bb580fcca58bee71d02e4a5082b993aa613bc6d491e8c320415db053733fb8", "output": "down|39|USD|confirmed convention", "output_tokens": 9}
+{"id": "162c7dfe103a76", "prompt_sha256": "5b170b24561c0c7d3fb8023cc87992c969f49b54912669cde2af65c6d71bf5a6", "output": "up|11|USD|competitor price cut", "output_tokens": 11}
+{"id": "41adc5a1635721", "prompt_sha256": "4680fec0855f69832291c1d072f1b4344205949fcc6d8e2c3033052dba635901", "output": "up|7|percent|higher", "output_tokens": 7}
+{"id": "0ba6502daafcd5", "prompt_sha256": "0ef190cdab92c8fb403e7cce9d48a2191230e59abeb73760f9c845d002887760", "output": "up|12|percent|newly introduced policy", "output_tokens": 11}
+{"id": "7eb4efd78daf69", "prompt_sha256": "2bfafc72a395859161ca692f017a15b4f6520da8e601f03db2b2b0fd583a125c", "output": "down|17|percent|confirmed convention", "output_tokens": 9}
+{"id": "62a6ad8ce213d2", "prompt_sha256": "0f7848a9a3d48342e4b57825a5c059f70b776e8a44c58323b497cecaeff3b8d5", "output": "up|39|USD|scheduled festival", "output_tokens": 9}
+{"id": "c93c7b14369aa6", "prompt_sha256": "7eab5f2d7411ddee86b2814a871f55605ce6f916378f6976f3bac252648918b7", "output": "down|3|percent|added group booking", "output_tokens": 9}
+{"id": "984f755c8d63c7", "prompt_sha256": "d41df5af8f02f94c94425e148535329bdc67fbacf38693c17bf2562e3f93272f", "output": "down|3|percent|faster booking pace", "output_tokens": 10}
+{"id": "564dce3eb674e8", "prompt_sha256": "52dca68d25606dfe5e7ccfb59a465c8da8a735dec59d97f3e9334fc595dcdf2c", "output": "down|39|USD|faster booking pace", "output_tokens": 11}
+{"id": "2b0c5c211fbfc1", "prompt_sha256": "a96964f6967e5040dae6bc8fefec2594f55ae1b2c89106589e0b01b6b503a88b", "output": "up|7|percent|worsening weather", "output_tokens": 10}
+{"id": "051099255f0e03", "prompt_sha256": "5afcf8a8539ccc6c21a000f0b9daa472b046a7ba27cae50da10a4c41ecad3828", "output": "down|20|count|severe weather", "output_tokens": 10}
+{"id": "43fbc614c3392b", "prompt_sha256": "5d883ae6bc07c8842d7a3333f4e9e70b159ad8b561976f58c8e3300a53cb8af6", "output": "down|9|pp|faster booking pace", "output_tokens": 10}
+{"id": "47b7b9000f6e12", "prompt_sha256": "a2c83e0215f71247948f72f6d5e6f71d60b530377243e7091578fa191716f7bc", "output": "down|14|pp|faster booking pace", "output_tokens": 11}
+{"id": "0ecd23deba9793", "prompt_sha256": "33133e72c122523abb5d0104abece27e60d2ac49c8784d98b9ed6bfa511f39a5", "output": "down|14|pp|reversed manual adjustment", "output_tokens": 11}
+{"id": "466b9cd26d35cb", "prompt_sha256": "b1c94b21743291f31b7e0a26ff89d9fe2c0ace65d3679b0d04f586890199bf42", "output": "up|13|USD|recovery in demand", "output_tokens": 11}
+{"id": "656f310630eb84", "prompt_sha256": "f756bd9690e6295402f6851cdbe82f8e7752cda18caa8d514fec995139cc98b7", "output": "up|15|percent|competitor price cut", "output_tokens": 11}
+{"id": "0e6f57daa6983c", "prompt_sha256": "7ed85e9b48ae0e47c3c9dd8116d7d886fb91d116350f1af4a8ec15161fa6f8e7", "output": "up|10|count|manager override being applied", "output_tokens": 11}
+{"id": "d9918bc1ae9721", "prompt_sha256": "83d846f90f502854bd8a01f4947d8e0b86954ebdda0d60bd483b928ba4195123", "output": "up|2|pp|competitor price cut", "output_tokens": 10}
+{"id": "2c01816bcdac1a", "prompt_sha256": "f0270e402815ab81892032edf9764b6cc4d548cd0abfcca954655317c90cd575", "output": "up|52|count|52", "output_tokens": 9}
+{"id": "f5462276a8c0f2", "prompt_sha256": "3447fc9fc9df6f4992ff12c4bed1986af61f37a269789d13b418d7a7a913a196", "output": "down|6|pp|fell by 6 percentage points", "output_tokens": 12}
+{"id": "63147d6bc73adf", "prompt_sha256": "4489f8cb14feb631176256b9815bb39919691f6c50dbca8207e6e2e45751a059", "output": "down|16|pp|planned local festival", "output_tokens": 11}
+{"id": "15e6c1c9783641", "prompt_sha256": "438d73db369afdff4baec0127eef33e7b237ef2a354d541369d5c8d4e44af00e", "output": "down|10|percent|planned local festival", "output_tokens": 11}
+{"id": "0d02b01e78c5f3", "prompt_sha256": "0e554cdb2e56352103fe70d591cd2aa5a934d1ec792c00f8b7b391b209df5ec0", "output": "up|8|USD|weaker demand", "output_tokens": 9}
+{"id": "7a2a7bebdebff4", "prompt_sha256": "3e8f551d7316a55e002c613e90d2080fa13f2cdd0bef3e0285d812e4ef26df89", "output": "down|17|pp|weaker demand", "output_tokens": 10}
+{"id": "c534faf5ebe0df", "prompt_sha256": "1e6cd9f3f973db4b0ecf8185990a98089da89f2284eae5631b8db0f1844076ce", "output": "up|19|pp|an added group booking", "output_tokens": 11}
+{"id": "c335eb890446d8", "prompt_sha256": "31f90e75552f30237cb06d4ddc42a1a718763c52eed15c54ae037bc82e548037", "output": "down|22|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "d1f6ba74d54741", "prompt_sha256": "7ad6a983e8e058221d5a9f6220cbe49cb4f21f421bb4cae2d8bf74d6e5dfce6a", "output": "down|8|USD|faster booking pace", "output_tokens": 10}
+{"id": "16a78280136032", "prompt_sha256": "d8c64982db81fec6ab9aa6ef870d5681f936e67911e0c0b3fe2894aa2055d1e5", "output": "up|36|USD|worsening weather", "output_tokens": 11}
+{"id": "55300fb442951c", "prompt_sha256": "388d857cefac2547a3ad2bf1d808b7416d90716df5853d5bb5a3eb214d7eabb6", "output": "up|3|pp|scheduled festival", "output_tokens": 8}
+{"id": "faccfbd0ecf473", "prompt_sha256": "704688bd516c8bbb21ae13c1eb36e62b7ca0d06e44235ea84381dffbc7f425bc", "output": "down|10|pp|manager override being applied", "output_tokens": 11}
+{"id": "afa7791102d14b", "prompt_sha256": "19179f8a0b66893e7f622669bb748e55be5e07eb5bf7150352bd7cc15054d2cf", "output": "up|14|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "8b6c55169b3257", "prompt_sha256": "b74e9fe471d8ef021354fd9c9dd437ec80ea17c4f53308d017114e4ccf57a082", "output": "up|15|USD|cancellation of a manual adjustment", "output_tokens": 13}
+{"id": "088fb36cae6a72", "prompt_sha256": "970545d59b6df1e38822ad08f7f1060829f72e2179c6cb5205b747fd14494137", "output": "down|9|USD|added group booking", "output_tokens": 9}
+{"id": "9e23fbd193fe1d", "prompt_sha256": "841e13bf3bd9190add24c49491d2e3a74f1e59d54e6f0534850770f9a299aee8", "output": "down|20|count|faster booking pace", "output_tokens": 11}
+{"id": "694386585d4b49", "prompt_sha256": "b2993395aba8ee3b565450995418121ea1e50ef151995f7e57c10674e700c40d", "output": "down|10|pp|weaker demand", "output_tokens": 10}
+{"id": "305ac15baa9c06", "prompt_sha256": "15caaeb02373baf7666cf890b535e0ec03ef850e991edc61542662fb6389b0d8", "output": "up|3|pp|confirmed convention", "output_tokens": 8}
+{"id": "005d568a92c5cf", "prompt_sha256": "545af22480ebdc228edd05028cd3fb031d92550715a8c3eaf81ad8c10b2b7e0b", "output": "down|44|count|44", "output_tokens": 9}
+{"id": "03c89be66f8849", "prompt_sha256": "d941c5d8f8edded67d3761dfcc9d1e5d360170696e7dd52c7b1c8029e43c0f48", "output": "up|30|count|price reduction by a rival", "output_tokens": 12}
+{"id": "1e10dd9f448047", "prompt_sha256": "9a1b63ac307a1ceed872cd0f824eb139f75f634b246ad0d975e713eb450ba5e5", "output": "down|8|USD|manager override being applied", "output_tokens": 10}
+{"id": "6dd31ecf46c70a", "prompt_sha256": "ea92a0d4e80e2cb6a5a44ab6bfe8f6b62d03c66c4ae493c6b003b59f9f7438a1", "output": "down|4|pp|newly adopted policy", "output_tokens": 10}
+{"id": "666441bdb07f6f", "prompt_sha256": "a775e8e62878421c48af6fcfd2ee9efb277acf4b60a58a8bee481007d0c05db2", "output": "down|12|percent|newly adopted policy", "output_tokens": 11}
+{"id": "d1ab454fcf2771", "prompt_sha256": "bc5ade12641203be928ef49a1ea21fadd6b98d022cfba53795c15a73f4b42824", "output": "down|16|count|newly adopted policy", "output_tokens": 11}
+{"id": "bfb97664397e7a", "prompt_sha256": "5971ad052d8a4a4bdbaaa6a281db28e073f0cb3bbecdcf8a3e2fb0c26b054cd1", "output": "up|5|percent|added group booking", "output_tokens": 9}
+{"id": "ab337363b89168", "prompt_sha256": "41c00ba4babbc61074cf1034117dbae340b9ce1ff718b39de6b2b311fdae595b", "output": "up|13|pp|planned local festival", "output_tokens": 11}
+{"id": "123a90aaa74409", "prompt_sha256": "adff32b97dfd72c771994051c72f61742e96d31ec872af80488e4adbee934ffc", "output": "down|9|percent|manager override being applied", "output_tokens": 10}
+{"id": "0ee5f6aa8f6116", "prompt_sha256": "6f7c0480603ece1ad490be3c87acd218ee1a47aeeb1b534c11cd1037512ec4fc", "output": "down|35|USD|newly introduced policy", "output_tokens": 11}
+{"id": "53b33c49d1391c", "prompt_sha256": "5f38d2c96b3ebd375fd23f0db019a3fae0c44dd4a4c774743f47947dd86d394f", "output": "down|13|percent|planned local festival", "output_tokens": 11}
+{"id": "bef0dc36ede010", "prompt_sha256": "3320338bb25db65a59486c26afd1564ae0256a458c1d75320fba84067bc7662b", "output": "down|9|percent|weaker demand", "output_tokens": 9}
+{"id": "a06d03f2023c86", "prompt_sha256": "8e5c81c95fc79a35292e93454d6d21f8b78bb0404ac8e2e5341c294ef5c6d718", "output": "down|23|count|announced convention", "output_tokens": 10}
+{"id": "68eba02f526e71", "prompt_sha256": "ad4cddb6d9d5cc99fb54c79d458eda0ee847a1fdc6914a503f01da8593e18348", "output": "down|55|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "4234de25d4b638", "prompt_sha256": "bb32c69b6376a3eea37636bbdca073604c35b7642dbc4e785bd3b0b7a8a17d77", "output": "up|13|percent|withdrawal of the festival", "output_tokens": 12}
+{"id": "99a2f6f1ea2884", "prompt_sha256": "37ee54f2a89dd451c995ea70c7132b72c4ff0cccf5c0e249db5f497fe5f3504e", "output": "up|2|percent|planned local festival", "output_tokens": 10}
+{"id": "aef4483707e3de", "prompt_sha256": "ed79b724c0795a29d94129198902ef3bee63b8357d2c854a4c4cb881efb10cc4", "output": "down|22|USD|confirmed convention", "output_tokens": 9}
+{"id": "0423baae13aa00", "prompt_sha256": "b63408bc8b529102869df98184af6df9180a3b429ece1a4fa0b9b9fa3a0af809", "output": "down|7|USD|accelerating order pace", "output_tokens": 11}
+{"id": "2f03f5f706cb6d", "prompt_sha256": "810631d3de3dbb9c83b779de0cb37ad27e1155271362b06621db9d619edb2d84", "output": "down|20|count|newly introduced policy", "output_tokens": 11}
+{"id": "a7986c5629afaa", "prompt_sha256": "f4be3c1389c023cac501e68dedc57e766ff75e6509a47d1d88d4fc1c6d4a07c5", "output": "up|13|pp|newly introduced policy", "output_tokens": 11}
+{"id": "f490f80ad2e8cc", "prompt_sha256": "371f9459e652ad54973ebd5a8e1fe316e0ffa0238b74118bbe163aa683a51fe3", "output": "down|45|USD|scheduled festival", "output_tokens": 9}
+{"id": "439ff3defe527a", "prompt_sha256": "cb9b508fe5c3046482d06dd9a51c97970ad9e05c2af4d8ff5378283ca90f2c02", "output": "down|38|count|accelerating booking pace", "output_tokens": 12}
+{"id": "bef14e56570cde", "prompt_sha256": "dfb7db9f7c2169a3f97f77e1a13d7503ea0417664ef4b01193e558864bf1b10e", "output": "up|8|percent|decline in customer interest", "output_tokens": 11}
+{"id": "a798a07a31461a", "prompt_sha256": "e6526421e1dc1a86637e7f709dd5c269a49a16183acdde03719cc81b962abc7d", "output": "down|44|USD|weaker demand", "output_tokens": 10}
+{"id": "00766aa967ed27", "prompt_sha256": "25770108397f999028d3ca27587bd964eb79eabb2550c3cd32d23c84bc215e0c", "output": "up|19|count|competitor price cut", "output_tokens": 11}
+{"id": "689a0d1f71be80", "prompt_sha256": "e4c50be616d58cc8eada5104e34f9aa023dd61920f43a526b2d11bbae1b0a037", "output": "up|16|percent|weaker demand", "output_tokens": 10}
+{"id": "2e8ebad5299c35", "prompt_sha256": "2c8ef683eaf7bad88bc77d2e0e7b400d68764dec74dab597db6ba9852435dfaf", "output": "up|34|count|planned local festival", "output_tokens": 11}
+{"id": "4be5f2ea9fc03a", "prompt_sha256": "3ee3a98431f1861cfe0a7b835ccb23dbee9d77b12e9c41fedb8b5de3dec5daa1", "output": "down|22|count|weaker demand", "output_tokens": 10}
+{"id": "2ed0fead975ec0", "prompt_sha256": "65352a06e4121b55af3189cff18280f2d25c2dd648222d0e952e980bcc67f230", "output": "up|10|pp|accelerating booking pace", "output_tokens": 12}
+{"id": "324ab28756e363", "prompt_sha256": "02e282ab79e51fbde5978fd40712980295907a84d6f338d1e979e2b5102e984f", "output": "down|13|count|decline in customer interest", "output_tokens": 12}
+{"id": "219a46856a2e7d", "prompt_sha256": "f8a21d9c59643261382b0500a142385010303c3bfca32fa946799aaeb460faff", "output": "down|32|count|approved manual adjustment", "output_tokens": 10}
+{"id": "0eee05fe785664", "prompt_sha256": "f96ea6a9dc2d6dd2de678a87d3d6ebb58e9f7cb0396e1985b27c8c955bbe0b7b", "output": "up|10|percent|higher", "output_tokens": 8}
+{"id": "0ae1eed8a43fd6", "prompt_sha256": "3201109d1276e3e5afdbbca8644137f985add9737a154f087728b9db62c1c8fe", "output": "up|18|percent|manager override being applied", "output_tokens": 11}
+{"id": "362041f9271c37", "prompt_sha256": "d65880783f1af33d6ef5e7dcbc53a51ad2772eb24a9bf77b799de4ab9c1041f8", "output": "up|10|pp|worsening weather", "output_tokens": 11}
+{"id": "45be09d4d9a11a", "prompt_sha256": "10f0f6134e367ae106b9886cd20fa419ca2f846af64424f4d3f61cb0faf2c382", "output": "down|10|pp|newly adopted policy", "output_tokens": 11}
+{"id": "ccfa9800a807c6", "prompt_sha256": "3c5db70c3d22fb1c3fc27b6fa21d9b14eb60a0ecb89adef63f00095d16f60f59", "output": "down|28|percent|worsening weather", "output_tokens": 11}
+{"id": "802749f8f1c12a", "prompt_sha256": "f808a3b18d49c0743aaf4bed6ade71b46ca89b3c32330f66245cab330dc0e351", "output": "up|7|percent|confirmed convention", "output_tokens": 8}
+{"id": "08a654f14e7c57", "prompt_sha256": "3ac769e2b596debe3a3c3937b6257d9523f05ad5dc69ef051d0f006d90f9b548", "output": "up|14|percent|manager override being lifted", "output_tokens": 11}
+{"id": "af99c546e4cee1", "prompt_sha256": "c57ad435963eef8320e1cf48b3751dbc28cc274915a7758c1e15534c68e1a893", "output": "down|49|count|manager override being applied", "output_tokens": 11}
+{"id": "d00196de5fbd38", "prompt_sha256": "c5b9cfaf30c07be0ffbcf46a7831f077d7ad4235f1f3574d3bab64bd9fc894d6", "output": "up|9|percent|decline in customer interest", "output_tokens": 11}
+{"id": "ef1506bcaf9fa4", "prompt_sha256": "4143dd0382e3d72efd4c63926d08b2a3f844b817ba59dc3531b4bc0f53ebc5c2", "output": "up|5|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "d0a0034df79116", "prompt_sha256": "14ce902fefbcb1e8a603462bf2f9ee9111518387c82a3ae36eb54c3816f98de5", "output": "up|6|percent|confirmed convention", "output_tokens": 8}
+{"id": "f9a203216087ca", "prompt_sha256": "c012e8e4f4b1519b4b6b8bd9b190130a77c809c609171bc013e1213e5c6a94f2", "output": "up|16|percent|newly introduced policy", "output_tokens": 11}
+{"id": "8b89e3a98f93d0", "prompt_sha256": "3e8acb2e8f48c5eb33250ec84b548c3ea8197d1732d852c33ab3d69030f4c549", "output": "up|5|USD|planned local festival", "output_tokens": 10}
+{"id": "56fe4a3efaa6c4", "prompt_sha256": "ff8a234d45a1c738e55f72eeed92f1ebaaf3b33776d461a17535a0d3e31e5c5f", "output": "up|18|percent|competitor price cut", "output_tokens": 11}
+{"id": "0c68627547c621", "prompt_sha256": "9df41e07d54af96eab7d031c2bb779f6e8234901e01a703245f2cfa8b1d0484f", "output": "down|51|count|competitor price cut", "output_tokens": 11}
+{"id": "7ecf83f22699fe", "prompt_sha256": "0534e866aba86cefa8bed9e1941bdf01cc25e10bd92191f6d2501a3385f591e2", "output": "down|7|percent|newly adopted policy", "output_tokens": 10}
+{"id": "901119d05dc03c", "prompt_sha256": "93b24558815de52dda14bbcaa4785cb873921215c07cd61137514390701cf3d8", "output": "up|19|percent|newly adopted policy", "output_tokens": 11}
+{"id": "36da27723e890c", "prompt_sha256": "3600a18fcfeae6ee7796f218b15b13f0298e63fbee8da5d2bd7897bb5d2ebdcc", "output": "up|8|pp|severe weather", "output_tokens": 9}
+{"id": "f56d3b58c77af8", "prompt_sha256": "00813bfcbe94ff1788780192366a6159bb64a93990eb891b3ee70cbca824352d", "output": "down|15|percent|postponed regional conference", "output_tokens": 12}
+{"id": "78c431242090b3", "prompt_sha256": "8eacab7be6a917f85691d3f745bb2b1bc5e74ebe5c7c2073ad38e46bb5e222ba", "output": "up|12|percent|weaker demand", "output_tokens": 10}
+{"id": "129bf156e3bb33", "prompt_sha256": "6ac7296e0913dcd7290aee643f7cb1841e2bfa0b7ebb74cfcacba2ed00091a58", "output": "up|13|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "2f05ad1a805b54", "prompt_sha256": "33d7f8517176360e878623683d47762b14f4cb26b7356fd1d29b3334f19d69c7", "output": "down|15|percent|announced convention", "output_tokens": 10}
+{"id": "9720d9142b4c4f", "prompt_sha256": "e2c09a914b64dcd1d64bc1c3dc21906269b4ccb95cdf80b8070eedf020e606b7", "output": "up|12|count|accelerating order pace", "output_tokens": 12}
+{"id": "e8ca8cb939490d", "prompt_sha256": "4039ac2d0b11f042d021defda4fb0afce8da622f99808570ad38b366ee7febc2", "output": "down|11|percent|weaker demand", "output_tokens": 10}
+{"id": "1e2f1ea07175e9", "prompt_sha256": "84a10b00a94136c067231ae68986467f8b3051ce17efd1ac0900aac23fe8f9dd", "output": "down|9|percent|rebound in demand", "output_tokens": 10}
+{"id": "ab2a05f869b5b7", "prompt_sha256": "aa14c43f61c709de0fc128a6b118766deffca32b8d00662ae5dde96345e2d9b7", "output": "down|45|USD|canceled industry summit", "output_tokens": 11}
+{"id": "ec8979d3c694c0", "prompt_sha256": "d5c4927e4b8bc68c563eee9e6a5011c506a9b637facba048c775205299f7e3f4", "output": "up|55|count|room block being released", "output_tokens": 11}
+{"id": "73e5d763beba12", "prompt_sha256": "74c64c9e2dc29bce2b1fc8a165595fa4dd564305963903c38d48c780add43481", "output": "up|10|percent|10%", "output_tokens": 10}
+{"id": "a62cc8e2f4205f", "prompt_sha256": "d08343721d7046d5da12adaf6344b30406525a6a8a0222597523fe9991ad4bd3", "output": "up|3|percent|added group booking", "output_tokens": 9}
+{"id": "770df94b255e1b", "prompt_sha256": "c7520d2808a228a8f1072e0177506e1d0fca7a99d6cc8f915f18e1a94ebbd3c7", "output": "up|18|pp|competitor price cut", "output_tokens": 11}
+{"id": "8f37090906227c", "prompt_sha256": "04967dcc53e022c70b04bf49f07fa785e52d9b7efb85b09a1f6d807f1e007f22", "output": "up|13|pp|price reduction by a rival", "output_tokens": 12}
+{"id": "0935bd1f9cd3e5", "prompt_sha256": "62d33acfb603b4f314fd74c73ae7707928db705aa8bbc55c89bf742e12fb13a6", "output": "down|15|USD|manager override being applied", "output_tokens": 11}
+{"id": "24f0c17b2a7ab4", "prompt_sha256": "5626ec91a4fcc3159a2939865e945c6cb564d758f678de8e5374691fe5518c15", "output": "up|14|percent|14%", "output_tokens": 10}
+{"id": "5dc46cae316936", "prompt_sha256": "81c84dafbf5bd06d1ed5fb565ff1e4f692ad8f2641b25626ae282b2af0384d51", "output": "down|4|percent|severe weather", "output_tokens": 9}
+{"id": "76930ca2fc3c1e", "prompt_sha256": "eff0e9818219f46128f5266811c8a1ee76c8794a6c880388f2d25f039843017f", "output": "down|50|USD|newly adopted policy", "output_tokens": 11}
+{"id": "89b8278e05130b", "prompt_sha256": "f19ac95f6440f038b510e4dc1eff932764a9eb937ad9cc5653e41db30aab5a73", "output": "down|42|count|confirmed convention", "output_tokens": 9}
+{"id": "b013a770381a83", "prompt_sha256": "606ab44ba2b6767b764979101b4564e85dc5cacc680f971dc20ca10818e55c6a", "output": "up|3|USD|$3", "output_tokens": 7}
+{"id": "5d4003c2b74e8b", "prompt_sha256": "937c1696391a627e7f8a0ade1a4b8c02e5d76fc76e749825063ee103ef0d77a6", "output": "down|9|pp|fell by 9 percentage points", "output_tokens": 12}
+{"id": "2ea1a4aaf1739b", "prompt_sha256": "61dbc2fc0219e29864d3d11d83a0d3736ce2a8f2b1ac43207fb1874e3ec6606b", "output": "up|35|USD|newly adopted policy", "output_tokens": 11}
+{"id": "a0af00ff3b0035", "prompt_sha256": "e1aaacae06da03bd15a700681ea8c076dd37d04f153a7a868dedf1e6f36a06fb", "output": "up|8|pp|8 percentage points", "output_tokens": 9}
+{"id": "81b18e8b43e78c", "prompt_sha256": "0989ec0a9344edd2864e2bcf83dbf91b3b0253f2d8dc665116f0a6fe7b92da41", "output": "down|21|pp|announced convention", "output_tokens": 10}
+{"id": "56aed390d4c976", "prompt_sha256": "cb81742db305ba7d72be54d86e94134c1a2692c4941df49edcbea03ced0d14f1", "output": "up|3|USD|confirmed convention", "output_tokens": 8}
+{"id": "92577ed8313cae", "prompt_sha256": "43d5e808989a9da8062f8bc615276ca9537bc098f54e916721a2c09aa8b8f57d", "output": "down|55|USD|weaker demand", "output_tokens": 10}
+{"id": "3209302a89ec76", "prompt_sha256": "7159ce423f2f3cb06101b7e5c1992bce3ff18f8b56814f2bd858c162bc1570f9", "output": "down|7|percent|planned local festival", "output_tokens": 10}
+{"id": "d712ffeb48448b", "prompt_sha256": "88147b6beabb679f6d62be6be2bfba98aab56084114b43fc1f2604f03037bf87", "output": "up|14|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "1edf1b663eb527", "prompt_sha256": "b809d772f3a995135491f36b9f542d45c67621ad459afdbfec5e73df8d8fc028", "output": "up|25|USD|competitor price cut", "output_tokens": 11}
+{"id": "afacb4d2988b16", "prompt_sha256": "ac127b0883c103f19e4ef3c5c45eda94f681fd75296ee14fe51173575baf27a6", "output": "down|4|pp|accelerating order pace", "output_tokens": 11}
+{"id": "e7e179b7876e9b", "prompt_sha256": "bdafcf208cf87d25cad0620075bf60ca4a93c56167f8a0aec8b68044bfa320fa", "output": "down|50|USD|weaker demand", "output_tokens": 10}
+{"id": "9ad4fdbe92d10e", "prompt_sha256": "0cf7d08913b2f92bece8b9c97ad3e4b9b8a85db73d15ae35b244db999c7ca2b6", "output": "up|15|pp|price reduction by a rival", "output_tokens": 12}
+{"id": "172f6f6bb170a4", "prompt_sha256": "2e9ab86c391680f73a907afbbe28f49ee858a1eae9a8c7088e6356c6170a5e6d", "output": "down|9|USD|fell by", "output_tokens": 8}
+{"id": "afe49a4cee271e", "prompt_sha256": "907a83ac01f98bf5596191c80ce57150acb3066dbb1c044f1e9e13c9d0ebd410", "output": "down|2|percent|storm passing", "output_tokens": 8}
+{"id": "fbb6e6dcbc2ca9", "prompt_sha256": "92b2d2fce4336545770dde536f3498735db5ba31762aaf76427474cd451beb40", "output": "down|12|pp|manager override being applied", "output_tokens": 11}
+{"id": "3986e4879185ae", "prompt_sha256": "0af7710822e522d134d070b9691290141874d2b2ceb950517d43b2e5220f70c3", "output": "up|15|percent|weaker demand", "output_tokens": 10}
+{"id": "7a1e82a2babb3c", "prompt_sha256": "1a9a44a1129fedf61e3a07e52ae53c625d1b4f90a0e522033d542e5c9a8728df", "output": "up|23|percent|weaker demand", "output_tokens": 10}
+{"id": "6c6b85f054188b", "prompt_sha256": "7f078582062b5408574f98263f32a94722cc757e345cbb2cc80986d925d2ce07", "output": "up|3|pp|percentage points", "output_tokens": 8}
+{"id": "4feb2eb9b8a0c4", "prompt_sha256": "21036bb06aa8fb194a653fedf5b01f954d1493b2165771bc0fc82bce78857330", "output": "up|11|percent|confirmed convention", "output_tokens": 9}
+{"id": "6896ceaf2ff2c7", "prompt_sha256": "c7085475e2539dbf991de190c05a178fb629077f102d4bbbc70f5eb660844a82", "output": "up|12|percent|orders climbed", "output_tokens": 9}
+{"id": "1b95eb3e2f0fc8", "prompt_sha256": "a54dffca100ff7ec9c79a9ce6f4d7c4271a5f5151afe6d4f17a4372e459c9d85", "output": "up|15|pp|competitor price cut", "output_tokens": 11}
+{"id": "e4e3e1c487e178", "prompt_sha256": "293abe640ea9e44fbedf5183fe0a4bf4e60801eb55846e99975333d0869ba1eb", "output": "up|8|count|faster booking pace", "output_tokens": 10}
+{"id": "03d6ce23a85bd8", "prompt_sha256": "0db10c180ba5714d23e8252e6dd556c2d58910f5e9e74473f9cb8dd1f722d684", "output": "up|17|pp|newly introduced policy", "output_tokens": 11}
+{"id": "ee33c8195f084d", "prompt_sha256": "ef49c7199aba07f83df0c80fdefd36ca8740548971bfeb819b6af02eb099b0b8", "output": "down|14|percent|manager override being applied", "output_tokens": 11}
+{"id": "304a2c3d984c64", "prompt_sha256": "458eefbb2db9d4166bddc7b4fa19a97a8d6af9d951bb0cec262d2d49615c9eb5", "output": "up|16|percent|severe weather", "output_tokens": 10}
+{"id": "4548ead6e9b3e5", "prompt_sha256": "8c8c76b939997d6a598561c1d53f61258d579998a2841e8fce2d6624eae3b0ac", "output": "down|15|pp|deceleration in order velocity", "output_tokens": 13}
+{"id": "6174ac4a43d884", "prompt_sha256": "e2f4f6eb2622deeac00d43fa04e1b58f2a7bc9dba9df5ae0b1fa4191b2f7201e", "output": "down|4|pp|accelerating order pace", "output_tokens": 11}
+{"id": "5650ed83101313", "prompt_sha256": "78c687a33e888eeee80a436ced44d5cdad1a50bd5805a291c60a637700fe664c", "output": "up|27|count|27", "output_tokens": 9}
+{"id": "4278caec14c2e0", "prompt_sha256": "00401d01cddd4a75b497813d8c144bc682811e6b4a48a333626d6ef8b227f1a2", "output": "down|43|USD|confirmed convention", "output_tokens": 9}
+{"id": "1ddbef1c5233f0", "prompt_sha256": "e0ff3ef74db2a48c9c4b66d65ae024d86055498255aa20269b4cf7e7d60285e3", "output": "down|4|percent|faster booking pace", "output_tokens": 10}
+{"id": "9dd3045fae5d76", "prompt_sha256": "33da956f33b0fbdb396c2e8d6ded64339a82fe1a83823d7f144ced411838d9c6", "output": "down|24|USD|manual adjustment being undone", "output_tokens": 11}
+{"id": "381618baf14e33", "prompt_sha256": "227549bbe3e61de669ff810bbe1052d28671864ec562e67db620abc3ec9d9c04", "output": "down|2|pp|competitor price cut", "output_tokens": 10}
+{"id": "38f2758a075495", "prompt_sha256": "f0dc3fda9f26d6d6bbfb5df58466c596c9904a2ef2a8fb659fcdb0a5b21e5f55", "output": "down|12|percent|scheduled festival", "output_tokens": 9}
+{"id": "0f4344cbf8cdfb", "prompt_sha256": "333ce834610c8a21cc0ccb0936639bbd028802ebecbf6397b1d14df0a6ba81d9", "output": "up|16|count|confirmed convention", "output_tokens": 9}
+{"id": "902df5f4ee5a49", "prompt_sha256": "284fd439ee06d8cdd39a82623ea53f7623452f7c99c3a2c51f46c386ca1ce72a", "output": "down|36|USD|worsening weather", "output_tokens": 11}
+{"id": "ad56645d070b45", "prompt_sha256": "b2ef6bdef419f3e4dd1bf692ba78b900fb404256a01dbdc3ed6e04cbd62c11c9", "output": "down|7|USD|competitor price cut", "output_tokens": 10}
+{"id": "c37fe06146787f", "prompt_sha256": "92328ca721686011b72cc03bb210bda2a8cfd84c17d850a9b488500d1a134df8", "output": "down|18|percent|faster booking pace", "output_tokens": 11}
+{"id": "4040a6f4cbe3bd", "prompt_sha256": "b9e348f6130a835f9897a17b2cdc5913067561ec3ee158dd1b055e396042ab53", "output": "down|12|percent|carnival being called off", "output_tokens": 13}
+{"id": "08011e5f13d671", "prompt_sha256": "84a7f68bbf48024002fc912e947d6193a5fcc5c5a680660efc1a83e2995d8bc5", "output": "down|13|percent|confirmed convention", "output_tokens": 9}
+{"id": "ca5b4e9fc0b228", "prompt_sha256": "841e13bf3bd9190add24c49491d2e3a74f1e59d54e6f0534850770f9a299aee8", "output": "down|20|count|faster booking pace", "output_tokens": 11}
+{"id": "d84cf2dcf559cf", "prompt_sha256": "4e845e0968dadc9abf0e9a46ec9eeedeaa9b18fb0c491fa0a978408406654463", "output": "down|11|pp|announced convention", "output_tokens": 10}
+{"id": "af3f1c0f9346b0", "prompt_sha256": "a2b8d3ee12d47b3230aeb80b663aa940ad634d4c4fd4a5451ba84b74e36352b0", "output": "up|34|count|postponement of the street fair", "output_tokens": 14}
+{"id": "5c79e1d76563eb", "prompt_sha256": "f0103edd6f221e066520e0fb75f1b060a9dabab197c231a3966d8c99eeb3636a", "output": "down|16|pp|severe weather", "output_tokens": 10}
+{"id": "4495e0dd95b823", "prompt_sha256": "209b95ed49976982485d4920e0b2d4d61451623d2ee9f064c7e096554195204f", "output": "down|7|percent|added group booking", "output_tokens": 9}
+{"id": "56ce94f9e7c3b3", "prompt_sha256": "485472a714b6c4c1f8ff7f838e56ba92317e37b9c61d5c60da9e0d2b581d0a32", "output": "down|2|percent|newly introduced policy", "output_tokens": 10}
+{"id": "b7caee9fe6a3dc", "prompt_sha256": "5870f1ac8c4c079b6902a523c689b4dabb86eb2acf4aab75db7b6afc2b001881", "output": "up|7|pp|faster booking pace", "output_tokens": 10}
+{"id": "d7f644623cfe73", "prompt_sha256": "e6fb3f13902516460a024ac0084095da3379ade872a3d24401ff98df0564d656", "output": "up|12|percent|planned local festival", "output_tokens": 11}
+{"id": "b64bfa68d4ae33", "prompt_sha256": "a82f5b492c86eb56c9cdaa72a8dd0d76aa3a1ea51bb17e449e50df5c3493edd9", "output": "up|13|pp|manager override being applied", "output_tokens": 11}
+{"id": "d0382d56d4bdba", "prompt_sha256": "013ca25960c151489a406035d158df20bdb4902f6c01ad8f83d17fa626b4c921", "output": "up|3|pp|confirmed convention", "output_tokens": 8}
+{"id": "f44868b367bc2b", "prompt_sha256": "5e2e9535c7c43fd7b6f0e391e9c5672970edc44baa301776fa7001e39acead1a", "output": "down|3|USD|added group booking", "output_tokens": 9}
+{"id": "ca974fbd37194d", "prompt_sha256": "d2e81ed6c4fe535013a6fd2a0c5897b0269a9f851c3df5ae339ac0a4836ce1e6", "output": "down|33|USD|faster order pace", "output_tokens": 11}
+{"id": "d0024cc13300a4", "prompt_sha256": "8cf584690624a390fa99506e02de143c259c7cb56dc4f37b2d94e64359dc98b5", "output": "up|14|percent|newly secured room block", "output_tokens": 12}
+{"id": "06439dac75b7b8", "prompt_sha256": "fa8aa17826f062658bd2b210ed3d73f9aa1f5cfc251a57d356850733683024cf", "output": "down|6|percent|manager override being applied", "output_tokens": 10}
+{"id": "b1e0200b069487", "prompt_sha256": "48de3f904bccc3b2d5658970c59a7d07709ef3ca0c5fd529722a268580731dc7", "output": "down|8|percent|worsening weather", "output_tokens": 10}
+{"id": "4bf02f51b17811", "prompt_sha256": "f28c3acd361f09fafbeed0248d942ef5ec8cdae39ec6e278b102a0c015494119", "output": "up|11|pp|accelerating booking pace", "output_tokens": 12}
+{"id": "db2d2271f2fd85", "prompt_sha256": "12d46b08df4b1ce276a82e8756acae83bc95b9cf1223c9a3478f776576796187", "output": "down|44|count|weaker demand", "output_tokens": 10}
+{"id": "d63152d087060e", "prompt_sha256": "82e240096599203a439e88e076192758cc35b9d339eadb3d3a76fcd573ab6ca0", "output": "down|13|pp|scheduled festival", "output_tokens": 9}
+{"id": "f007302b1d769e", "prompt_sha256": "6b5a09a36272ee96889a85f704c47eb992a946d7da26895b1d56c1c0cd41aee6", "output": "down|18|USD|announced convention", "output_tokens": 10}
+{"id": "39049309b1809a", "prompt_sha256": "9fb1d2e8a2d89d97ab7eeec77b920934fc6293fe78832dcd750332d5f49b7d7e", "output": "down|41|USD|lower by $41", "output_tokens": 12}
+{"id": "99ec46d33060bf", "prompt_sha256": "5b800d26f4eb4cfa9365e2a07104428f38298bf07890302617d9a4faa6b15b1f", "output": "up|36|count|competitor price cut", "output_tokens": 11}
+{"id": "44c74873c8ef99", "prompt_sha256": "5080d4fc54cb3f643d78db327109239720a721ec14ba8e2329da126d351eeffd", "output": "down|16|pp|newly secured room block", "output_tokens": 12}
+{"id": "a661bc7f074b0f", "prompt_sha256": "a03d981dddbe8ef378ad65a22151ea47fbf365fcdcc8dca8e2bdfb3938fd7cdf", "output": "up|3|percent|newly introduced policy", "output_tokens": 10}
+{"id": "0df2631bdd7e80", "prompt_sha256": "41b6fe83139f943f3c9e4b0a7c1f28bafc6e6dc0057343a3053a11bdf4336e91", "output": "up|35|USD|newly introduced policy", "output_tokens": 11}
+{"id": "81d48cc93aa5d3", "prompt_sha256": "a5efcedf3e9ce28e63191fc8d1d592bbb7ecfa06c3220d3ca2ee706863db3c75", "output": "down|54|count|approved manual adjustment", "output_tokens": 10}
+{"id": "4d013260dfc661", "prompt_sha256": "ec44369dff827e5964f5fc5004cee861516a3f8021514ca037511c6761bd5952", "output": "up|13|pp|weaker demand", "output_tokens": 10}
+{"id": "f6add9689b3da9", "prompt_sha256": "7903fc18e7a65b161779984e3a11183f5da80334453ad55532800db1d15e75d4", "output": "up|14|pp|newly introduced policy", "output_tokens": 11}
+{"id": "b0ebc4b7636ad8", "prompt_sha256": "80510f91220ee0d2d385506c19b8f8fc362c5591389e6e3cb64dfbe61686953b", "output": "up|13|percent|planned local festival", "output_tokens": 11}
+{"id": "1f420fcb1ea6e1", "prompt_sha256": "9729b3ebf9224885a194cbf90504b237416bd8748fcc3d2e1527754b01dcaf3b", "output": "down|44|USD|improving weather conditions", "output_tokens": 12}
+{"id": "d983e252bc54e7", "prompt_sha256": "96806b171dfd9481657729d14fead0c09c259d7176cae65ef48428866c58a4fa", "output": "down|19|percent|planned local festival", "output_tokens": 11}
+{"id": "1d2c9c9ce0ee19", "prompt_sha256": "67872ace926905bd0a99b77256a43e7567b0f8b9259200bb62550d95f660431d", "output": "up|56|count|worsening weather", "output_tokens": 11}
+{"id": "c6dd47a851fd38", "prompt_sha256": "4e86d1e952d75ab5949aa2b2e678299f01b887cc2c1b75710610f6a5a9a98615", "output": "down|14|percent|decline in customer interest", "output_tokens": 12}
+{"id": "bc1cb007ba6c95", "prompt_sha256": "cf68bfcdd77d2f17b8d1a4f9892aea153880ca25e18066454df0c0c9b6c07b56", "output": "down|4|pp|accelerating order pace", "output_tokens": 11}
+{"id": "bd994804665bc9", "prompt_sha256": "47c571fc33606543fa41d8f7c4b02451e9dfb2e1b13d8903e5a5d3d4947a7388", "output": "down|3|USD|price reduction by a rival", "output_tokens": 11}
+{"id": "345fe807c79223", "prompt_sha256": "d0f2fed4a330c77586ccae463d5621f5a655d2d3bf78249b2e378cc0d70af6f4", "output": "up|5|USD|street fair postponed indefinitely", "output_tokens": 10}
+{"id": "e9015cf1ac4ef9", "prompt_sha256": "b08ef138153f553209f00818ba406d1f6fb874fd2057c7aa7f179705e32fa4aa", "output": "up|16|count|weather clearing up", "output_tokens": 10}
+{"id": "b76d4d5763cbc9", "prompt_sha256": "2f7a9dac07a0ab9522ac627c13a3bb622ebe2357fe89c6df4588cb57577b6f87", "output": "up|15|percent|newly introduced policy", "output_tokens": 11}
+{"id": "b13b841f12d130", "prompt_sha256": "114673cdd5d9dce2c013fbc00aad846048e879df3e7ac62b4bc89cba63389c03", "output": "up|28|count|newly introduced policy", "output_tokens": 11}
+{"id": "5647e96e61e7f9", "prompt_sha256": "6caf7688ff39bc7f82d3429226feeff1f84922eee23d56104d9b9453f2543590", "output": "up|35|count|scheduled festival", "output_tokens": 9}
+{"id": "16634af091f416", "prompt_sha256": "fac4358f0c7ab1654a823ec4a5be4565fc63715a8ab6bc61a94caec89672cce4", "output": "up|4|USD|severe weather", "output_tokens": 9}
+{"id": "207cfd497381eb", "prompt_sha256": "1ca20556c458573bd1f1f2fcbdef6fb076207a3b658463de299b2de26538cc20", "output": "up|9|percent|increased", "output_tokens": 8}
+{"id": "a13436eac5a545", "prompt_sha256": "cbeac834559ca9d68d7b3d71fa6d09865341dc655baa09b7a4b9d6390dd49e41", "output": "up|7|USD|accelerating order pace", "output_tokens": 11}
+{"id": "3b2a4809727ad8", "prompt_sha256": "21f728ef14d1870771d8e597add71c09c2ff3107436297ec49298734970021c3", "output": "up|14|percent|weaker demand", "output_tokens": 10}
+{"id": "db5135d379f25c", "prompt_sha256": "2ea5a4381f8128bdc67ed51b638ec3880df034052f4e9a4da8a2fb2103517bbb", "output": "down|6|pp|newly introduced policy", "output_tokens": 10}
+{"id": "0f664a17c5c224", "prompt_sha256": "304f399940fdf18da91aae7ae8be3f7364daf7a8dd433fc90f044a3fa09d03e6", "output": "down|18|percent|dropped by 18%", "output_tokens": 14}
+{"id": "897bc0e024d61a", "prompt_sha256": "79bb2e22d2a5e462e64da64e17bc76d510bd7529341ccaf81965aa3b114487f2", "output": "down|52|count|confirmed convention", "output_tokens": 9}
+{"id": "2916c371fa49ca", "prompt_sha256": "884f08f06ffeda02bf1e72729be6e041ea619b635d381b9cfce54cb027e07fed", "output": "up|12|percent|accelerating booking pace", "output_tokens": 12}
+{"id": "d8771a1089d40c", "prompt_sha256": "b50342b7d9e165575bd29c352ce5b8a1f268e8ee2bc63bd1e9eac2ec012aba55", "output": "down|33|USD|manager override being applied", "output_tokens": 11}
+{"id": "8016205c7ffa99", "prompt_sha256": "0ca9d2744508420410be779c3a9ee4dda7f8428db2b995e54db4e48745acdbb1", "output": "up|22|USD|newly secured room block", "output_tokens": 12}
+{"id": "4b21878ebdda38", "prompt_sha256": "97929175765ea2098d1876793787f09b1c5bbaafe7cefd3048c5e97ae3531c83", "output": "down|9|pp|accelerating order pace", "output_tokens": 11}
+{"id": "6c8adff03964ae", "prompt_sha256": "12c1d1483cba03e3a87b9c5da2c50b706adecd6e33e963d382571959c13e0892", "output": "up|3|pp|newly adopted policy", "output_tokens": 10}
+{"id": "613c30666d67c4", "prompt_sha256": "89af2dc16cde0b4dfe8668427fa01fbd803ec6f1ac266ae3752df3c0f83d3828", "output": "up|54|USD|$54", "output_tokens": 10}
+{"id": "4205e12cc53eb2", "prompt_sha256": "2891caec121c2f7365feb1d99929dadbea10fdb968fc27ad1993c13348328385", "output": "up|8|percent|newly introduced policy", "output_tokens": 10}
+{"id": "2b059f5907195b", "prompt_sha256": "a22459df739fd4a01ab0850c58d275f48e79907561de76e062107d5be1ef02a8", "output": "down|17|pp|accelerating booking pace", "output_tokens": 12}
+{"id": "d590b10551256b", "prompt_sha256": "8b8d11ac359b1873d37f0e2e1d610a69c24c5003cc2c16d34ca16acc2f897857", "output": "down|16|pp|decreased by 16 percentage points", "output_tokens": 16}
+{"id": "32a20cc94df25a", "prompt_sha256": "8e5db8b92ef262b0452b684e795f4812fb4787a4aca11513433236bc8b5d77dd", "output": "up|51|count|scheduled festival", "output_tokens": 9}
+{"id": "a3bbe94297fabf", "prompt_sha256": "bd5a27566ac56114e698c47e4278e3b99fbc02a721a5e03894a42d6ae829e515", "output": "down|52|count|a congress being called off", "output_tokens": 12}
+{"id": "8221b184e08586", "prompt_sha256": "d7a84c168990ad9bf179882eab22544dad31a392e73593d631b350c7ec69fcda", "output": "down|13|count|13", "output_tokens": 9}
+{"id": "2711880ee6ea4c", "prompt_sha256": "3bb39aa23e3adbbb30699f9f851d40368be4e45aa1e6f7195c3b6356cf916df4", "output": "down|17|percent|down 17%", "output_tokens": 12}
+{"id": "c4e493d3b108bb", "prompt_sha256": "48b0083d8b129bfdc30842d6328860a9d73ba4c1bc594ba7de8181a343435a2d", "output": "up|15|percent|scheduled festival", "output_tokens": 9}
+{"id": "21119afc14ca58", "prompt_sha256": "0cf4add02d5d2c1092a6115fa938901a87fba5ff67b5fd043d983271c371360b", "output": "up|14|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "8fcbec522664aa", "prompt_sha256": "f02eaed2e6ba102e40155d59c4136415b4568932e645f1df4ff7c8214db6a0ee", "output": "up|7|percent|announced convention", "output_tokens": 9}
+{"id": "30b474ce635312", "prompt_sha256": "5fb0f391a7690d4bf6b40d0969d28b9ff19442385e5b30491a5313fc6e314fbc", "output": "down|21|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "4d3ea1abb26b98", "prompt_sha256": "369c64d842a9146cab200838d1022e6053c23e156d6a8458623c21c46eeeff88", "output": "down|43|count|manager override being applied", "output_tokens": 11}
+{"id": "70bd8a9c11e0cb", "prompt_sha256": "4ec31b7dbe23e9a6c08b7f728ef630762d6329509b54cb3b2a2a1420952e1533", "output": "down|56|USD|down $56", "output_tokens": 11}
+{"id": "6447fd511d1078", "prompt_sha256": "9d31a66da549096f62d790c0b7ba4e59fdb568fa4527ac8fba1a3afbcdc59400", "output": "up|15|percent|weaker demand", "output_tokens": 10}
+{"id": "a05ea2295aec06", "prompt_sha256": "f58336c6a17762babf587245ebc795e2b8e8b23852ec2acf0e770ceda83a423c", "output": "up|7|USD|accelerating order pace", "output_tokens": 11}
+{"id": "2f0ee5d6d3715c", "prompt_sha256": "4d4ec11f50d2856995c9fb208f8e3d31b0a2d372bfcf8d4e776c00e50b68ad89", "output": "up|8|pp|decline in customer interest", "output_tokens": 11}
+{"id": "d30b93e467c7e4", "prompt_sha256": "4f259f678db6c7a3c915e1060dca73aaa7791cb3cf1a6567a92d0e16e113aca3", "output": "down|2|percent|accelerating booking pace", "output_tokens": 11}
+{"id": "87349423007499", "prompt_sha256": "ff24ea11e9c69816023d9d8aa468a25280641f6f74b398620726a4e37cc6d23d", "output": "up|5|percent|rising buyer interest", "output_tokens": 9}
+{"id": "1ef16298e3a87f", "prompt_sha256": "45d4e3fc18df0d8ca3006d0a913f96eca0591020a105f4997d3d4998872e00fe", "output": "up|19|count|weaker demand", "output_tokens": 10}
+{"id": "86d9292fd08139", "prompt_sha256": "310471975402fff025d4b2b3bdeecff8bf4505bccc95779d9a55b19a94831aaa", "output": "up|18|percent|rise in bookings", "output_tokens": 10}
+{"id": "50e336991af7bc", "prompt_sha256": "defd3f47b44b8b2074fccfff127a0fedb71a82536c206a5df147a6501e327a88", "output": "down|17|count|newly introduced policy", "output_tokens": 11}
+{"id": "d81860400d1a9a", "prompt_sha256": "0ed26d03be8e0d916072826e8ac8ff24063d80adcf5280aaa597182a1f972785", "output": "up|24|count|newly introduced policy", "output_tokens": 11}
+{"id": "829de9fa5d9844", "prompt_sha256": "876f93d7f531ea34772045fa86565221bf6461a239e506efc69fff583c7a7791", "output": "up|10|percent|rival price reduction", "output_tokens": 10}
+{"id": "195692f3650d3b", "prompt_sha256": "5d4d3040cd318025bdd9218298e7b1d615ef58faae2e01688ff7382ef07c47ce", "output": "down|13|USD|weaker demand", "output_tokens": 10}
+{"id": "0daefc9da53625", "prompt_sha256": "ed2ea2533dd61446217875683d1b6d2b1aed1810312211997e77ff2da6e076ee", "output": "up|37|count|planned local festival", "output_tokens": 11}
+{"id": "34e6667e8a9e74", "prompt_sha256": "f400f42d2988acfe7fe26483ff44b2b217519be855b6f717bd232fc6ea07d00a", "output": "down|24|USD|newly introduced policy", "output_tokens": 11}
+{"id": "b9cd4027c37c57", "prompt_sha256": "f1f13ce1cb273f63ca6b7d0c78cf393383384aa9f166792a0ea7a1c73d3a65c0", "output": "down|11|percent|worsening weather", "output_tokens": 11}
+{"id": "2eba746fadd0a9", "prompt_sha256": "efe32a379addbc125c0ff11af9ea7369ccad57762ab6159db6e5ab7b79295e22", "output": "up|15|percent|competitor price cut", "output_tokens": 11}
+{"id": "6de077e6cd003a", "prompt_sha256": "cbce749bfee3e2411c451e14a51254b4a1886e56b947c39c38910f6ba3de7352", "output": "up|4|percent|decline in customer interest", "output_tokens": 11}
+{"id": "f6d0a470c2a500", "prompt_sha256": "5b371a0324246a0f417659b085aaf7c1c72d6cc18785837301090d7a575b593d", "output": "down|5|USD|price reduction by a rival", "output_tokens": 11}
+{"id": "88225bba248945", "prompt_sha256": "b5fdfa2ae8c73aa2cf598917469766c50197c8af4fccc16b7a446e21d69b31e2", "output": "down|16|percent|competitor price cut", "output_tokens": 11}
+{"id": "93c5f4cb91fa12", "prompt_sha256": "6a6343740b2004cff0f09f68372390dddc9e3339834ec16e35aef103239fdab9", "output": "down|14|pp|scheduled festival", "output_tokens": 9}
+{"id": "6cf010134e8b30", "prompt_sha256": "3967cc8e809f7fc14997af81da75e38eda41cba8a89a73caa20cb5e6591ad3e9", "output": "up|2|percent|accelerating booking pace", "output_tokens": 11}
+{"id": "af47a1ce2b2736", "prompt_sha256": "5ab93eb78acda1c011b60a9c08adc83078b1bf7a14f7108b7f2b766ffc9b75a3", "output": "down|7|pp|faster booking pace", "output_tokens": 10}
+{"id": "4eb839f6ea04af", "prompt_sha256": "d48d5cbf726745bb4177def749bf39790ed439e6ee29171536726eeb91f8e21b", "output": "up|4|percent|severe weather", "output_tokens": 9}
+{"id": "c8339a79e34a9e", "prompt_sha256": "54d23974c84304a0086d45fdc9acaeb92cdeb85dad431b59f23dacd15d46ace1", "output": "down|28|count|price reduction by a rival", "output_tokens": 12}
+{"id": "ad84e93aafb425", "prompt_sha256": "d2685085e10dcecdf1b5bdf42f54aa045df3d7a23782e5e5d73950b99b9a5735", "output": "down|14|percent|rival price reduction", "output_tokens": 10}
+{"id": "a212f9a1404646", "prompt_sha256": "143fbea159bcba4d24739d8d845bd4711a850da90617b8077f62f043aee56f32", "output": "up|37|USD|planned local festival", "output_tokens": 11}
+{"id": "c1b800ca8b47ce", "prompt_sha256": "decbc674838dc8c6e576e57f667086b684c8ce65fd7eea50f9e2a229acbceb5a", "output": "up|3|USD|weaker demand", "output_tokens": 9}
+{"id": "3d983f8449102b", "prompt_sha256": "364393feab82d789e573bca22d67c3375d37c9cd5804c21f8780d0b95a3d8404", "output": "down|10|USD|decline in customer interest", "output_tokens": 12}
+{"id": "54b33bb696e8d1", "prompt_sha256": "228b272314bd30116e5cf8444b99862d3b93c3889e951b60c2bfd81110cf45dd", "output": "down|16|pp|lower by 16 percentage points", "output_tokens": 14}
+{"id": "8d8678d1cc9e6a", "prompt_sha256": "843f8a7778e72697155d170f53b47369b6a931b2cfb6f27336b9c60a45d0a788", "output": "up|56|USD|a rival raising its fees", "output_tokens": 12}
+{"id": "c032a501199e9d", "prompt_sha256": "27547cfb4fe6be81f5429aab57cb6fd97bc2f961e926347c2c8568978fa7062c", "output": "up|7|USD|increased demand for rooms", "output_tokens": 11}
+{"id": "15807f252fed04", "prompt_sha256": "031e633cd19bc54dff8f4dd66699174cf87eaa6e71ba8fac81bd2537dd7d9403", "output": "up|11|percent|rescinded manual adjustment", "output_tokens": 12}
+{"id": "e04f70b454715a", "prompt_sha256": "3dbb9ce173b156a3cf8a78dca842bbf3d4da87c54b2fdde497ae53164f2e7f84", "output": "down|44|USD|newly secured room block", "output_tokens": 12}
+{"id": "4eecee3a6717e4", "prompt_sha256": "4f7fd396748cb203a100efd373eb940dcb28238aca483865eb2ea5de389e4336", "output": "up|2|percent|announced convention", "output_tokens": 9}
+{"id": "3dd11656fcad6d", "prompt_sha256": "ec80006e606a86b0cf3f19e08258dd7169e7e5269faefb89fc6d77129d9fab80", "output": "down|3|pp|accelerating order pace", "output_tokens": 11}
+{"id": "96ea141f7f9ea5", "prompt_sha256": "766e65cdbba7e66da81aad116da818c8bd83b7c1e8fcfdbd7b83a60aa4cf869a", "output": "down|7|percent|worsening weather", "output_tokens": 10}
+{"id": "11d3c43f9f7ea2", "prompt_sha256": "c112c3da83e4c376f18dd0b71bcc34d5fdf502b3a637fb514bf4b82406e24a30", "output": "up|26|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "b631c28d7cdb03", "prompt_sha256": "09f14b43df1ac92015923dfb57e0b248c9400e3e789217ae764f497cfe68e0b5", "output": "down|41|USD|faster booking pace", "output_tokens": 11}
+{"id": "4b4b8ab3cf1688", "prompt_sha256": "f32d4d3946c9d52af19f8f905aa35189809d7e4448db4e88e3776e0221c0499e", "output": "up|17|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "9b6312a1402183", "prompt_sha256": "59dd8bad146d67b87538a14d00a71ff7792557d69ba37e5f554142092700e054", "output": "down|17|percent|confirmed convention", "output_tokens": 9}
+{"id": "bd518248506200", "prompt_sha256": "f977ef9d50b7fb4807ac76cd02621ed52867608f915f206b19fc2a364141c7ee", "output": "up|18|percent|confirmed convention", "output_tokens": 9}
+{"id": "993f7dcf7c5098", "prompt_sha256": "23972a33dff68eb44537ab1ca249acf663b75ce85162929a09fa18a000091d1c", "output": "up|51|count|rise of 51 in cancellations", "output_tokens": 15}
+{"id": "68aa96f3112d76", "prompt_sha256": "798494bd3a03f6d9c7cbfbd5b322ba4762876f31b55cd4b2ff69bc46dea4b99c", "output": "down|22|USD|price hike by a rival", "output_tokens": 12}
+{"id": "c18bebba8cc76e", "prompt_sha256": "810238ab7ddb8f3097b0123ab34727328f919a8ca2376e291fbc74b4fbf97d31", "output": "down|20|count|approved manual adjustment", "output_tokens": 10}
+{"id": "4eb698cddb6844", "prompt_sha256": "c51cc9b0bacf0f1cf72c4d10f163d64d81323a919a7f528a3074f9753c78922e", "output": "down|14|pp|price reduction by a rival", "output_tokens": 12}
+{"id": "81cb18cff090d7", "prompt_sha256": "d29dd96b80c3c5cc207496ab3d303b2505ad4686158053cccc09690b3b7f9850", "output": "down|10|pp|faster order pace", "output_tokens": 11}
+{"id": "398e9cc405aca4", "prompt_sha256": "d64d77bc5a73e5a5f525ff91f89385ec433c7974c78a1d3e47435890de8584f9", "output": "up|3|percent|increased", "output_tokens": 8}
+{"id": "ce1fe2e7112f9b", "prompt_sha256": "cecdfc7dce5a8e255633262d0409cde6d31e19ad0883e78672967b8571cd640c", "output": "up|16|percent|worsening weather", "output_tokens": 11}
+{"id": "53c942d7999c59", "prompt_sha256": "18740328adac3997efb499fc8a519eace1d477be0509da4827a60feb4aa5af44", "output": "down|39|count|price reduction by a rival", "output_tokens": 12}
+{"id": "ec6bc7e8e3097b", "prompt_sha256": "d47cb74ec9a65315c69761d5ce425634e9a9321e2be3808635c096a66aae2d7a", "output": "down|4|percent|weaker demand", "output_tokens": 9}
+{"id": "7b64aa0ac689f8", "prompt_sha256": "d32a27c809dc1a4ca07509415c4460fd3ab8dfdc42ae669af4fec08d03a658cd", "output": "down|35|USD|manager override being applied", "output_tokens": 11}
+{"id": "c6d63ab5159752", "prompt_sha256": "09cf383e69804805119a1d2d793c272ae46c3c7e113495be3039c74ed9f19817", "output": "down|6|pp|newly adopted policy", "output_tokens": 10}
+{"id": "e601ee007c6acf", "prompt_sha256": "ebdef926f4f95eb9ac9ebbb8088292e8184b0cdc526802f2c9fec63c5098235c", "output": "up|14|pp|newly secured room block", "output_tokens": 12}
+{"id": "b2dfcdfb07ee48", "prompt_sha256": "c55503003b58f52bf1417ef3b1e5fc9dcae0374fc191c1583ffc2c7a09578ce0", "output": "down|35|USD|weaker demand", "output_tokens": 10}
+{"id": "3fd5f61eedba02", "prompt_sha256": "5eff2ccba0b26e79e1443113a9f660cde390611d5b89d6b2d64331dd849e75bf", "output": "down|15|percent|manager override being applied", "output_tokens": 11}
+{"id": "7c393143bfd757", "prompt_sha256": "1048d3cc42ca28103deda367292bb190f144a6e651987c32d0d74173b41c30a7", "output": "up|11|percent|accelerating order pace", "output_tokens": 12}
+{"id": "1093e7b0908779", "prompt_sha256": "c721b9fc32f16772b604a123fa1c7719a6fd714fef3ecaa9d10267d916da7cab", "output": "down|54|USD|confirmed convention", "output_tokens": 9}
+{"id": "939bcf335b135e", "prompt_sha256": "dc293117ff2d5aabb45cee4d7b82bd7cd481eabb477b354f8b99fb4e00f830e3", "output": "up|5|USD|accelerating order pace", "output_tokens": 11}
+{"id": "89e40352a953be", "prompt_sha256": "56697967f4543cc126a89dedbf06eb75b48efbf232f4bd2e77b38a0366bb3d4c", "output": "up|40|USD|competitor price cut", "output_tokens": 11}
+{"id": "10a3e8177687ac", "prompt_sha256": "e424fda1305575c1c4d2a538406feff51c75e00aa2d3080051c938be49ba3134", "output": "up|48|count|added group booking", "output_tokens": 10}
+{"id": "fb4c3965395a52", "prompt_sha256": "584d26f40c698ec3b4593a7d86221bcc4c67bf18da169769fa4ebdb794d27e32", "output": "down|7|USD|a rival raising its fees", "output_tokens": 11}
+{"id": "042c7e0204d423", "prompt_sha256": "88f3a907e84925ea40945a82cde9976260a9d95ede0371b1febfc7876227d7b8", "output": "down|38|USD|severe weather", "output_tokens": 10}
+{"id": "f81bb0efc6a186", "prompt_sha256": "22a693c57a4312abde2844247e4779ae3a61b837e6e98c30a144c56bd922bc32", "output": "up|12|pp|newly introduced policy", "output_tokens": 11}
+{"id": "03f28ae415ef53", "prompt_sha256": "3306d3b0de8b53f381d2d331412b75ab48e3d2c49a7cef777cb64f9e5d9b1b79", "output": "down|14|percent|decline in customer interest", "output_tokens": 12}
+{"id": "d1d890630b268f", "prompt_sha256": "da2fd8b660a0fc3b60a6557b342c55d664a145fa9a7d6bb00e7c4c17da9bd3a0", "output": "up|8|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "c2d533a08f4625", "prompt_sha256": "300ff0be098a849f4ea3494ae0457b0eef7cc3f67e0e887c0b7e9866f9adbbd8", "output": "down|33|USD|scheduled festival", "output_tokens": 9}
+{"id": "483a12f6df4694", "prompt_sha256": "5082775f34de0802fe0e693342c563aba76c2296b01fa36e83fec773a0afa3b8", "output": "down|4|percent|rebound in demand", "output_tokens": 10}
+{"id": "3eaa1670e8d109", "prompt_sha256": "d8e30557e1e4dee7e5080c9dd4344973c32d52035bdc730ac129627aacb52ece", "output": "down|27|USD|decelerating booking pace", "output_tokens": 13}
+{"id": "4926c2930d0eca", "prompt_sha256": "32e320a516d42436177b335e613973372b268726be1c3376c33c2c5f4946f998", "output": "up|18|percent|weaker demand", "output_tokens": 10}
+{"id": "713e6f8f8a3d85", "prompt_sha256": "8bcc0e7ce978d5102a06106c36e7df5146720c087bbbefc6f702b0e3c3dbdb23", "output": "up|14|pp|competitor price cut", "output_tokens": 11}
+{"id": "f6bb69a9005047", "prompt_sha256": "23f8e9998477069f4940d116ee5266dc4b93128284bb29b04d68a49bc17e10dc", "output": "up|39|USD|$39", "output_tokens": 10}
+{"id": "5b2f7c353433e5", "prompt_sha256": "477bd0bb06e5ee52863b91c429c29ac90a5c357c3f5fff977b466be6239b3522", "output": "up|23|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "52d517282985f3", "prompt_sha256": "f9488f03490317801268c9f1607f53d6708797cb2aad39d0501fc99042782f82", "output": "up|12|percent|organizers abandoning the convention", "output_tokens": 12}
+{"id": "fac6fc73a72332", "prompt_sha256": "e73fa96568703a8d8a5d036369c20a82174817cfe98dddfc5b26d87723334fe7", "output": "down|22|pp|newly introduced policy", "output_tokens": 11}
+{"id": "afdb1a42979af6", "prompt_sha256": "ee2e5e33edba33f2612fe8f59a877de12806815d8306b18784a71c190cc17054", "output": "up|28|USD|manager override being applied", "output_tokens": 11}
+{"id": "9a269ca94dff0b", "prompt_sha256": "fcfb281d3d1edfd39b2875c14402a02dc76cd92b0e3baabadc55e2d21280ed83", "output": "up|24|USD|newly introduced policy", "output_tokens": 11}
+{"id": "23112db6b6ff6e", "prompt_sha256": "42eb8dc95e31d68e380fcccfa249196f6bcb44d511a90fe4424f52a091f66604", "output": "down|18|percent|severe weather", "output_tokens": 10}
+{"id": "0723e0d4f8413a", "prompt_sha256": "2feae3f7c459bf010e0e63152ac52c2404a02da0aeae08296cb0381385aed13e", "output": "up|14|pp|scheduled festival", "output_tokens": 9}
+{"id": "ee942ab8e528a4", "prompt_sha256": "4046a2af2caf8a52f4da397f282955a1b7a51a47f11af030b68c360ca235118f", "output": "up|5|pp|approved manual adjustment", "output_tokens": 9}
+{"id": "56473555792313", "prompt_sha256": "6d1edcc23ba20c583739eaa7dd47b3f544f5a5a62b68fc14e2e5eaa2ee4ad4fc", "output": "up|7|pp|milder weather", "output_tokens": 8}
+{"id": "5fd2cf586eed42", "prompt_sha256": "4850fa96a9fc1e795e1017e3d8c66d76639ce3959d7c7a200482234ad809f271", "output": "down|16|pp|withdrawn block reservation", "output_tokens": 11}
+{"id": "29804f94d24b69", "prompt_sha256": "dc111f0261672770bd9031c6df06c5eb266d4930d581fa21354c695aca1e026a", "output": "up|18|percent|newly introduced policy", "output_tokens": 11}
+{"id": "8d2485ff113cec", "prompt_sha256": "34e31850cf531d9b2cea78bea2a481fdf757df22be9eb96569af470ae537dea8", "output": "up|3|USD|announced convention", "output_tokens": 9}
+{"id": "faab50c704f482", "prompt_sha256": "a1cb083a3c0962f3fed4d18b667c8399d4cd2c95333c5701139efc4ea221fc1d", "output": "up|31|count|announced convention", "output_tokens": 10}
+{"id": "81d0cbe6957214", "prompt_sha256": "5aa31c9ada96a8e24e532acc9f98137d65ea660424dee15c4ba9bec4b899de4b", "output": "up|28|USD|up $28", "output_tokens": 11}
+{"id": "a49bc9c3a07256", "prompt_sha256": "9d85a60702fa5db63ac76464bdc46a20867db9f9edf671f8b15e4767bd098b36", "output": "down|15|pp|festival cancellation", "output_tokens": 10}
+{"id": "8c3e944c6ba781", "prompt_sha256": "b61fb514f3a6639ef1ff3cef9150a8ccc72afb837e8c0ac71324f971b5435672", "output": "up|18|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "bc856c393bbbe0", "prompt_sha256": "9b323ecaf833e37e5ddb23a941890b8dccd215d264c23ce29f45123d996507aa", "output": "up|10|percent|manager override being applied", "output_tokens": 11}
+{"id": "d0e2f46a5db4a5", "prompt_sha256": "8a0777e60f3afdfcb2d1f2adc15484d14eea15a870125fa9fd32b8865a2b1eb0", "output": "up|47|USD|price reduction by a rival", "output_tokens": 12}
+{"id": "03bda283549008", "prompt_sha256": "b7228d2fda8daec6120143c1c8aeab78ddbd2613d9d9da79f6af31314bb3f3e6", "output": "up|4|pp|manager override being applied", "output_tokens": 10}
+{"id": "d0a1a039d4d6be", "prompt_sha256": "44fd124a673d696248182757b1ba2b6b4c20833935c92752a2f3b83995d5118c", "output": "up|9|pp|newly adopted policy", "output_tokens": 10}
+{"id": "2bc734f8246d84", "prompt_sha256": "dc906d46a0a90d98b44be01c7a5289ba254c64a90f4623c84d1a43ac276428da", "output": "down|27|count|newly secured room block", "output_tokens": 12}
+{"id": "ee177815f4ac9c", "prompt_sha256": "d4044cbb7cb5071202d8e1685b65321e41301d30339c22ec2c9679084044ae10", "output": "up|2|pp|price reduction by a rival", "output_tokens": 11}
+{"id": "7e64c12a737944", "prompt_sha256": "2383573e2829d0f353be4de8584f412a7c7d02787e6d65289022d20c765a2fa8", "output": "down|6|pp|price reduction by a rival", "output_tokens": 11}
+{"id": "164c6f1973f3d5", "prompt_sha256": "f3b3f6ee782d5b0c4b918cc130786cb4d71403470366e949eb3d225268d28323", "output": "down|6|percent|fell by 6%", "output_tokens": 11}
+{"id": "d060a88b08e331", "prompt_sha256": "c6cb43016108088d2295089cf3ddd41ea689abc2cab955098a48e64193b40c02", "output": "down|14|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "113ed572874554", "prompt_sha256": "8c70f741e0b0b99d9fec364559277e2142d64b6e0a21cd9e0a87a7d4fa521a23", "output": "up|17|percent|newly secured room block", "output_tokens": 12}
+{"id": "ea4ad486fec0e0", "prompt_sha256": "2134193b1791359475f9707f54623eba6f954ace7169a70eaed50c603c772c4c", "output": "up|4|pp|competitor price cut", "output_tokens": 10}
+{"id": "f664c9893c4b92", "prompt_sha256": "8bc2828f0ad2e23c1b3a7c4b485d6b632fe870e96d6904e74ce6fbcee291b957", "output": "down|10|pp|newly secured room block", "output_tokens": 12}
+{"id": "0fbd1e0dac34b6", "prompt_sha256": "cad8bb4b8b07d1c5a6d9653be5f025ba843beb5f1c640fd270e3c288483bbb7c", "output": "up|18|percent|18%", "output_tokens": 10}
+{"id": "13111caaa3c1b1", "prompt_sha256": "51b1732684facf23ee67eab764b3d82aec84d03178b30ac9b4d2600889f10db6", "output": "up|16|count|weaker demand", "output_tokens": 10}
+{"id": "e589065af33290", "prompt_sha256": "6295b0d7365b3598490bef44071093af3dd29952b7eb1f3be76c31f6df2e4d97", "output": "down|7|percent|faster booking pace", "output_tokens": 10}
+{"id": "a2e217e1acb008", "prompt_sha256": "ac2d8e933391572941d605cc95e658908b1e03a6b7f00a1109b63c02521bde8b", "output": "down|15|percent|manager override being applied", "output_tokens": 11}
+{"id": "8fe6eea1f486d9", "prompt_sha256": "1aa9eec480caff6f5ed49848a19e752995bbac7e05ca55228e39e3d0e8aee325", "output": "up|18|percent|newly secured room block", "output_tokens": 12}
+{"id": "0d02f849d70ebd", "prompt_sha256": "8692edf0f335b43156f5324115970cad304dcfca7baa73254437f060eccbec8f", "output": "down|54|count|manager override being rescinded", "output_tokens": 12}
+{"id": "cba4b0625ea22f", "prompt_sha256": "9992d09e0fd9281a90e6f27bba0b7e2b516cc9c6a078f480cb5600ce4681f498", "output": "down|28|count|competitor price cut", "output_tokens": 11}
+{"id": "3f3b9c9190c9b7", "prompt_sha256": "74b04a38061fbe10e436a826c8fe2b707055de58c31cae4d53eeacf1d877a737", "output": "up|30|count|newly introduced policy", "output_tokens": 11}
+{"id": "e0508165d6eb1c", "prompt_sha256": "bc1b3e8913163065893cb0bf23bb8d70ce0e30fc60c0bf6d4d06eabd8d72e2d9", "output": "up|9|percent|surge in buyer interest", "output_tokens": 11}
+{"id": "47e1be995b945e", "prompt_sha256": "6c44d4cc2f448db257a83a20537e019c061aa1969c4fc8f334c03619887cf28c", "output": "up|15|pp|severe weather", "output_tokens": 10}
+{"id": "ad364dc125aa73", "prompt_sha256": "faf4885373821a16c00572ff4f2375db1d4ba62df59bff560b287a4f83152a92", "output": "up|11|USD|added group booking", "output_tokens": 10}
+{"id": "accf444d8e0ef2", "prompt_sha256": "acca9a63eb5958e89d1835ad7009221d2ea72c0f62e7159ebb1fb1d24c1e11f2", "output": "up|9|USD|newly introduced policy", "output_tokens": 10}
+{"id": "17dae7efdcc2db", "prompt_sha256": "4ab4fc4ef1d03e30443fd10ce81b0d22083b735d793524839622602d9b105628", "output": "down|18|percent|manager backing out of an override", "output_tokens": 13}
+{"id": "f41cbd48edba99", "prompt_sha256": "aa70079ad6489f3e0b8ed2cf162c80c94bf0fddb36e3019b06c2e96187a3090a", "output": "up|7|pp|worsening weather", "output_tokens": 10}
+{"id": "d9061a55d7e7a4", "prompt_sha256": "21adf862615b9432ea5ae986e40f865ecdecd2f26213976e37b62225a45d88bf", "output": "up|50|USD|confirmed convention", "output_tokens": 9}
+{"id": "6df6290d1f450e", "prompt_sha256": "4d60fbb8afe05cec8c615de7681ad02e6634ed42d6c89038818fb6027d8875c5", "output": "up|55|count|added group booking", "output_tokens": 10}
+{"id": "8e68423ea11136", "prompt_sha256": "95cff87d037528e04fa634b34e216eeee69a8a2106281d8cee01169656a8d367", "output": "down|18|pp|newly introduced policy", "output_tokens": 11}
+{"id": "4fc059d949c74b", "prompt_sha256": "4bb1fbd908dd96c0607faa374d239006932409e5340721e25276d21bbb320733", "output": "down|13|pp|approved manual adjustment", "output_tokens": 10}
+{"id": "1a5a0982e6daea", "prompt_sha256": "2985c2bbd4fee4b5dac045a661a86aa63b07fdd10561b690ed870ab989869317", "output": "up|3|percent|confirmed convention", "output_tokens": 8}
+{"id": "c6586b0cd05b10", "prompt_sha256": "ead75a2cc9e7e211cf9c25d8f0c9120a6e86b1dbddeb4b8b3764c54fbcbbe4f2", "output": "up|7|percent|added group booking", "output_tokens": 9}
+{"id": "b038dc9c6e2053", "prompt_sha256": "bcc27294c74d84b7b5a80a54d34af3b6314c242464ab0b66dcca422f206e4a27", "output": "up|34|USD|higher", "output_tokens": 8}
+{"id": "800157c6b605d8", "prompt_sha256": "a9a630a747c5b8ce8905c2c478ff7a40fbdc84c507bd896b6a50fb0e2da88bfd", "output": "down|16|USD|newly secured room block", "output_tokens": 12}
+{"id": "054c3729d4f6e7", "prompt_sha256": "4ddb26f961603cdc38fac41d4924129fbbb0ef056b5b326f2bddccb03bfe8636", "output": "up|19|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "d215f2c81c8002", "prompt_sha256": "04616dfddcea38ff21f52aaad98c39942ecf6539d48231011d85a2ee70b69d51", "output": "down|15|percent|weaker demand", "output_tokens": 10}
+{"id": "3ae2b54b095732", "prompt_sha256": "95727a8117034567acc30ec049f80a8048a824ec18ac7609d0026acc010c7dfa", "output": "down|12|pp|faster order pace", "output_tokens": 11}
+{"id": "791988416411c6", "prompt_sha256": "fc48ea099d0d795f7b028ece00e7c742b639a63c3513a9f1f73905deaf080289", "output": "down|41|USD|faster booking pace", "output_tokens": 11}
+{"id": "ab9b9115b11b34", "prompt_sha256": "e9460515a014f3edb4b2e6f6c87292cc82df158daba5345d18465328995786f5", "output": "up|10|count|confirmed convention", "output_tokens": 9}
+{"id": "6a3ca81a2ce9c9", "prompt_sha256": "26002f262f9c52e99de094fcf05f8a6dcbfe67470f763b4be24cc885aaa92723", "output": "down|18|USD|weaker demand", "output_tokens": 10}
+{"id": "0db0db431604dd", "prompt_sha256": "ff5fd0f6d016300d52646eb6fc5c926b40cbe4a441ac7455157aaa3a4a33b433", "output": "up|14|pp|scheduled festival", "output_tokens": 9}
+{"id": "734fe388d698e6", "prompt_sha256": "553f8090f7b79c414da709bab9bb85667f273aca5d6c52f3b7556a380a5db704", "output": "up|43|USD|confirmed convention", "output_tokens": 9}
+{"id": "703a2d13cfbca5", "prompt_sha256": "e154ecb93afec267d74ac92ace1fa2e23abd269836c6c45756f2399951826652", "output": "up|16|percent|accelerating booking pace", "output_tokens": 12}
+{"id": "ac9a9f6b457e78", "prompt_sha256": "5ef14a5b7f595434ca6882bb0bba64f0b7e57216661d66c04ab8e4d1368541cf", "output": "down|52|count|manager override being applied", "output_tokens": 11}
+{"id": "5fe4c5405bb716", "prompt_sha256": "f543733a7917741074d9594fbebd6b2ce5284f12aa8294907949b90eb940d81a", "output": "up|13|percent|confirmed convention", "output_tokens": 9}
+{"id": "0a0b28450ba642", "prompt_sha256": "2c51bb19ad901d38b2b0b00c6c8eea688f3833a813d47b0caa688a56b3024096", "output": "down|21|pp|announced convention", "output_tokens": 10}
+{"id": "aa513dad7fa0de", "prompt_sha256": "b9400fdc70138d0ccdb47a3efc9d07cc67bceafa17912bf34c2fce0c6574b530", "output": "up|11|pp|confirmed convention", "output_tokens": 9}
+{"id": "c95ad569b88981", "prompt_sha256": "78c9e400af984f92fb22ec073f9cadfb0c65820b1e34b2498fe6a649e6a4e9d3", "output": "down|19|percent|competitor price cut", "output_tokens": 11}
+{"id": "132c530b54aefa", "prompt_sha256": "2ca11ff9df19151b5826e17e954779d266a61d6d69b8b21bc133ba918d4a4c40", "output": "down|40|USD|competitor price cut", "output_tokens": 11}
+{"id": "21254609b57327", "prompt_sha256": "2edb5e7be40632f36584fd0dc0e735dc5bc78b4c3c881917bdf0423bb9041b4f", "output": "up|32|count|32", "output_tokens": 9}
+{"id": "d7aa20fca17645", "prompt_sha256": "0c1d53e693121a0edfb6ca86b7dc6f7a6887e8b8869afacd90aa98ef9589cd04", "output": "down|4|percent|weaker demand", "output_tokens": 9}
+{"id": "2667734c72c7d8", "prompt_sha256": "896c0d730efc7600d66a527e88cb4e612c0b3aea356b99a3f662c776aa265a92", "output": "down|10|percent|rescinded manual adjustment", "output_tokens": 12}
+{"id": "ace97416ea519e", "prompt_sha256": "cba244e69e5372ac075ac4d9fdedcc7a04174f699ad2949bfc3fcb984ef357fa", "output": "up|5|percent|manager override being applied", "output_tokens": 10}
+{"id": "e3ccb1baccf836", "prompt_sha256": "c79eb5e4438a1402ac2edd2ec262305df580e829fab03e33a1a8f3650247f063", "output": "up|8|pp|severe weather", "output_tokens": 9}
+{"id": "e32aa7b4165d87", "prompt_sha256": "9b2d719edb452d5e07561463a6fbbdac4da3e224ba7cc54fa0f4fb9a02e615ac", "output": "up|18|percent|competitor price cut", "output_tokens": 11}
+{"id": "d533d8365c9eb6", "prompt_sha256": "12b7a8c0c955d17f4e08892f79092b44e18f7058256a0464c2cd28c4915d70a5", "output": "down|16|pp|approved manual adjustment", "output_tokens": 10}
+{"id": "c0dc7b59f400e0", "prompt_sha256": "0fdbc9d3795e91d1a90c0ac8c7b160484742fafb2e23a6463f677f9c05739dec", "output": "down|10|pp|newly introduced policy", "output_tokens": 11}
+{"id": "6e46e67b67bfbd", "prompt_sha256": "da90a90b9dad1f219fb321c2b75fb95483161e9be267987cb124f86901987252", "output": "down|17|pp|forecast occupancy", "output_tokens": 9}
+{"id": "35c7366c2e6aca", "prompt_sha256": "d3190e2aceb36207734bc82e8504ee229fd6b1925d73ee10d209d8c58a739f66", "output": "up|46|count|price reduction by a rival", "output_tokens": 12}
+{"id": "3714823ba823a4", "prompt_sha256": "e1a2c5c7d9fa2b3ce5d569920129c22d20f9e9ac0da99096440d913100da8582", "output": "up|8|percent|newly secured room block", "output_tokens": 11}
+{"id": "114a533ad4f885", "prompt_sha256": "3826e2d647edb53860888f4d94183a38ff115764a4c34b56676a9154be5d605b", "output": "up|15|pp|up 15 percentage points", "output_tokens": 13}
+{"id": "96d68d8afbf94b", "prompt_sha256": "a84277141353bc1c48631df790209aab11abcba9580e87bcc0a501e2a4ee4479", "output": "down|3|pp|accelerating order pace", "output_tokens": 11}
+{"id": "eb7fe6d77ec315", "prompt_sha256": "0a34fc3148e412018df8a846d5d3250f986723416c84933ebc43b1b110664bd6", "output": "up|8|pp|accelerating booking pace", "output_tokens": 11}
+{"id": "fc23c141ff7cbd", "prompt_sha256": "e25bbb187a3c69908899556fa0444f9347ad03ae32035ad804205b3fee62751b", "output": "down|4|USD|severe weather", "output_tokens": 9}
+{"id": "1df85b30174405", "prompt_sha256": "425069c1d1315eae9433a616364c87ea53934089c7b2fdc9abe88d3a6ff51b93", "output": "up|12|percent|newly introduced policy", "output_tokens": 11}
+{"id": "8719252607ad2e", "prompt_sha256": "f2da14bf9a8ca0902535efc9c4b4aa095d4d3dda1b379f943a24f8940ab25078", "output": "down|13|count|weaker demand", "output_tokens": 10}
+{"id": "27fea604746f50", "prompt_sha256": "162f11594b98d2504d172cf61b4d063c01b5c2dcf862d82dc55ee01e68778695", "output": "up|11|percent|scheduled festival", "output_tokens": 9}
+{"id": "563d30845afe98", "prompt_sha256": "0710d93d9d9e18e20f6608b845befb85d23914a19c40262c3381e1b65f5a5e0a", "output": "up|33|count|scheduled festival", "output_tokens": 9}
+{"id": "dae7602351c3ef", "prompt_sha256": "3508545cc408be6e8213fe15a8f22dc08b1c4f1fed57b572fefb58f50755fb0e", "output": "up|8|count|manager override being applied", "output_tokens": 10}
+{"id": "87f437ec958b2a", "prompt_sha256": "69583da590b685de59c96476204c2bce8504edf4b091b785c65f1e2a6dbe9922", "output": "up|29|count|upturn in customer interest", "output_tokens": 12}
+{"id": "85c5b4eb99dc2e", "prompt_sha256": "b22af1bd5ce895d7b8e03a141ae46c85305964cdb54ef0e9fe91fe339b2a0414", "output": "up|4|percent|weaker demand", "output_tokens": 9}
+{"id": "f0bd607386a798", "prompt_sha256": "d346b91d06d60cce0d2fc71c248d72314c904f84505707a65815cf469cdf63a7", "output": "up|4|percent|accelerating booking pace", "output_tokens": 11}
+{"id": "21b0a551dc937e", "prompt_sha256": "f250481696f9778ac3c0d2a7e664425d25530178c423738f78c7d4b62cc846fb", "output": "up|11|pp|worsening weather", "output_tokens": 11}
+{"id": "c49d68dea9d859", "prompt_sha256": "1160c76b12d4ef83c0f99090211b229a7905eb51d3c24858d81d78bd5695a4d3", "output": "up|44|USD|newly introduced policy", "output_tokens": 11}
+{"id": "8326320b6ac325", "prompt_sha256": "9b2a9d828befaea4d855da7e2bbe4e789bc04496273f8413c20d1f8ecdda09f9", "output": "up|14|pp|an added group booking", "output_tokens": 11}
+{"id": "02f130ba42024e", "prompt_sha256": "c7b3051b6548507c4f90c01b73a35ccee8fa9feae6cefa707900a25dab190e16", "output": "up|13|count|decline in customer interest", "output_tokens": 12}
+{"id": "025205100087da", "prompt_sha256": "2eeee2416d69577e545905fd3148e052a7339a0a6387d15e1acfd3d1c810fad3", "output": "down|10|pp|withdrawal of a rule change", "output_tokens": 13}
+{"id": "c2ce6c97a04c57", "prompt_sha256": "e79d5410b63179e016d06fc4d178006820c53ac3b7c99b5b0f487ec62b269a79", "output": "down|19|pp|faster booking pace", "output_tokens": 11}
+{"id": "08a02ef50a9684", "prompt_sha256": "0263c7ca16a5555c537b2bdce978f8fb54568aa74ef767e9253e4440cb650689", "output": "down|10|count|confirmed convention", "output_tokens": 9}
+{"id": "cfd3ec0228e96a", "prompt_sha256": "51dc6927eff4d5a1657a388dcd541c578c05c0ca9fb9a90f7ba323cea57bfe8f", "output": "down|4|pp|manager override being applied", "output_tokens": 10}
+{"id": "af58f5c34565a4", "prompt_sha256": "7fb408611ee75ee7a13383ead0db2bb730e44dbc81da55e8f9e45d80e1c2a999", "output": "up|3|percent|faster booking pace", "output_tokens": 10}
+{"id": "3d313f29520e37", "prompt_sha256": "41a51234d61cb65cc2a2a036f529e783db0bfe93d6b41015fedc5a3b81af7212", "output": "up|7|USD|weaker demand", "output_tokens": 9}
+{"id": "3cbcfd2b8cb36f", "prompt_sha256": "e1f63b54a2139ff84860271bf5ed2cc575bb73b7392fbcad91109c71ca0c7e41", "output": "down|13|percent|fell by 13%", "output_tokens": 13}
+{"id": "ce4b6fb061d505", "prompt_sha256": "74006be6a0881f9de4f3e5633e02247a09792a6791425c9b7660eeacb1c89f02", "output": "up|8|pp|accelerating booking pace", "output_tokens": 11}
+{"id": "d88c53bef2518b", "prompt_sha256": "1d69ec2880d532f93c8512eb360eabde9cefea07bade0803dddf72afb138dd83", "output": "down|2|percent|announced convention", "output_tokens": 9}
+{"id": "977febe9cd1437", "prompt_sha256": "9cba663b743ea33d8dfc7d613905779e9c3f9f2af4800f9b100593766d369afb", "output": "down|6|pp|decreased", "output_tokens": 9}
+{"id": "f27f47ffc7529a", "prompt_sha256": "74804e819a11adb2c5214f42e69b418447a3b3a19b195273441a4d7deaa718c9", "output": "up|16|pp|newly adopted policy", "output_tokens": 11}
+{"id": "5999c4bf78d694", "prompt_sha256": "472b34de6819da8076033f800d186c1cc489fa27d6c19e24d49ef6495fbd5c7a", "output": "down|12|pp|decline in customer interest", "output_tokens": 12}
+{"id": "374011c4ae5b53", "prompt_sha256": "06b157a4816d6d0e2aa9d46dbaa4dada4719e565314d88ce97efd56c11882c3f", "output": "down|41|USD|fall of 41 in revpar", "output_tokens": 15}
+{"id": "1163f9df9a12cc", "prompt_sha256": "63f69f14fedb38fcb311f00eb3583673869df2bfca8fd575dfb8fd224cebf571", "output": "up|52|count|an added group booking", "output_tokens": 11}
+{"id": "a276b4562861f7", "prompt_sha256": "642590db8886a9ad2228379812b6330f93479e9887e77f5294a17eac179bddff", "output": "up|35|USD|faster order pace", "output_tokens": 11}
+{"id": "a3975f9d5231b9", "prompt_sha256": "115a3c6f24270d406bfc15a3c3cfaf9236c40fa5537d7d78bfdc8fa29033e872", "output": "up|29|count|29", "output_tokens": 9}
+{"id": "4cf00fe0f8624f", "prompt_sha256": "2a3b63356e427df94ef75fd5bb0625d948de441b9fcdfa0dc2fe3cb5f52c407f", "output": "up|14|pp|scrapped neighborhood festival", "output_tokens": 11}
+{"id": "f544b3cc0104fe", "prompt_sha256": "7b5eb1a35bc41032fd844999dd194a53f08bcdcf1c38b63480e39e229d22cd70", "output": "up|15|pp|weaker demand", "output_tokens": 10}
+{"id": "a81f232b14aabc", "prompt_sha256": "3a9fd37cecefdf236e057e2e0f48afb5f70d69edff537084ed3d7e17f1f368b6", "output": "down|33|USD|decline in customer interest", "output_tokens": 12}
+{"id": "237b2a98a4d95f", "prompt_sha256": "6eab44a2fb2b75c96d48f24ef80235a5b3195334aebb92bb5ce42432d960f6e3", "output": "up|18|count|competitor price cut", "output_tokens": 11}
+{"id": "05f7f7a1a6ee58", "prompt_sha256": "a813c7e5e8c765aa655380ce055cdf7f48bcce505487a682223edbacfcefe420", "output": "up|16|count|severe weather", "output_tokens": 10}
+{"id": "2c9532f81bb899", "prompt_sha256": "043404b16ea0b14bcf6071b25216d5864d1c9f2e3c6df3a908efbe627a21dc83", "output": "down|13|percent|announced convention", "output_tokens": 10}
+{"id": "f497d649a0373c", "prompt_sha256": "17ff9d08c3ebd5387cb8e7e7b4b35faa89ac3fe484eaefa3b98514338e16c11b", "output": "down|33|USD|confirmed convention", "output_tokens": 9}
+{"id": "8f2b30127ce0ce", "prompt_sha256": "454450359440b8fbda33e900788825c94d9bee4d96ca4539101e213201185418", "output": "down|42|count|newly adopted policy", "output_tokens": 11}
+{"id": "d14e58ab6d1e01", "prompt_sha256": "3acb05092ad36f1e12fa21b078ff06dded26fa8e1d3ea2d3ceed2c5aaa5fe44e", "output": "up|7|percent|scheduled festival", "output_tokens": 8}
+{"id": "569a2c0c566bdf", "prompt_sha256": "5a311157792a0ad6a6b815d6c7a1a1039a4b341f880728535ae2fdd72b787076", "output": "down|15|pp|planned local festival", "output_tokens": 11}
+{"id": "337e2dda28166b", "prompt_sha256": "e779b42eb5729b48b8f73268bd8aa16d7d52ea20a34ae13d4952557a2a13e8dd", "output": "up|38|count|accelerating booking pace", "output_tokens": 12}
+{"id": "074b023ca6d1a0", "prompt_sha256": "811de56d1bbf9d8274fe66334f909033773d89322f0bf11f3d157ac7a52e6a94", "output": "up|17|percent|competitor price cut", "output_tokens": 11}
+{"id": "74bc4157d0bcfe", "prompt_sha256": "95c55db145bc74bc1fa55506ffc6ae452c4f8e3f7f06229f207d6c39c8250e26", "output": "up|5|percent|increased", "output_tokens": 8}
+{"id": "4926d9e4468dbf", "prompt_sha256": "b718fd499c6c7987d09462bec875d873199cfbbef2f6236c399b3274019ee78e", "output": "down|52|count|newly adopted policy", "output_tokens": 11}
+{"id": "8d4856eb4fb645", "prompt_sha256": "78e9b09b553a3ce1f6675df479e826f0d15978f864b4e780d575c9d83eab0f86", "output": "up|7|percent|manager override being applied", "output_tokens": 10}
+{"id": "89275100d8da95", "prompt_sha256": "dab40378193f8fb83af329c87671c8a8e35a8c1d6fe7881f581e2b0b57778ca1", "output": "up|16|percent|newly introduced policy", "output_tokens": 11}
+{"id": "26f2af55bb08ce", "prompt_sha256": "45f115ba78960cfab781d816c9185c99f32fd8e9e717539a0b40624bc6686932", "output": "up|56|USD|$56", "output_tokens": 10}
+{"id": "93f1682e43f922", "prompt_sha256": "dd0629bcc8c7d701766b316a1019d8f8dbdaeed93b79bf58f2d29bcb58289297", "output": "down|18|percent|scheduled festival", "output_tokens": 9}
+{"id": "417e462893d3cd", "prompt_sha256": "3f402badcd88146b9e812f886f9a345b1d04a91bd593264c53e48537cd827e28", "output": "up|13|pp|severe weather", "output_tokens": 10}
+{"id": "b94e76b4325d48", "prompt_sha256": "e1b507ef40d9d69fa03d28ccc54605dae1cc51d23207b77bf913439b52e2e7ec", "output": "down|10|USD|accelerating booking pace", "output_tokens": 12}
+{"id": "0b6084cf3cad06", "prompt_sha256": "cf50bc60189ab1f85731034ee21d50960d502c8e5b4a44c6c89d3b24d8482920", "output": "up|6|percent|manager override being applied", "output_tokens": 10}
+{"id": "64ddd9c9e06f55", "prompt_sha256": "63cccd42c58fe6f0e09a784f7c87567d94eb3ed98f56171b32d56f1bfc74ce5a", "output": "up|4|percent|weaker demand", "output_tokens": 9}
+{"id": "9fcc287dfa4f35", "prompt_sha256": "071a37ba17bca6bebb247aba8cbf0e1a350eaac5e9fc6dada7b6a414eeaf130e", "output": "up|24|USD|higher", "output_tokens": 8}
+{"id": "e1bcb970d23954", "prompt_sha256": "5cd5ca5a674cf4582ae45077088e0b50f87aacd952370a76307f59e0e6af61c6", "output": "up|13|percent|announced convention", "output_tokens": 10}
+{"id": "3edd11a625dd10", "prompt_sha256": "99deddbd6d6b355593ec203d441880fe7aaa75d8b55576c279546c6b2a4b43a0", "output": "down|25|USD|severe weather", "output_tokens": 10}
+{"id": "5f912805a23f14", "prompt_sha256": "2d276a50cdc7f1cbdb48642dabe35d1a9ff99062fa838779a77c40cb1afc73b8", "output": "up|8|pp|confirmed convention", "output_tokens": 8}
+{"id": "3c0ed37076ef60", "prompt_sha256": "8b923d7e8499fd50dd3088ebeca2235ce278c8ce74f5bf02efa7156ab94a4fa4", "output": "down|2|percent|planned local festival", "output_tokens": 10}
+{"id": "358d0eaa5cfb47", "prompt_sha256": "43857bfaa1dd522ca97311c6f3b333c3f3319499eb44d7fc2b6774f51b02e228", "output": "down|18|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "5121a8c8b3b428", "prompt_sha256": "ea04bbb1cd53d630237bf313e62ad71350951c46923b3cf9a70bb9b2655f5a27", "output": "down|52|count|52", "output_tokens": 9}
+{"id": "4b2070f108e33a", "prompt_sha256": "76616f307e44b251d5810c33aea2a9d24774e6dcacfc42cf3c3f2f2d6c01715f", "output": "up|21|percent|manager override being applied", "output_tokens": 11}
+{"id": "9485b8864e8122", "prompt_sha256": "185852aa2630f1e3defe6443b44d0adfd27e9417421b86409c9a507c110f67cc", "output": "up|7|percent|competitor price cut", "output_tokens": 10}
+{"id": "3f3479982b8aac", "prompt_sha256": "57abbf72b0eb2948d25dd7eba564615e37aaa4011928172049646d25566bfe5e", "output": "up|7|percent|planned local festival", "output_tokens": 10}
+{"id": "b54ad107649db4", "prompt_sha256": "edad5d637135717818383680372b8683ff04022251f0527659f1f8ce0ac9baa2", "output": "up|4|pp|newly adopted policy", "output_tokens": 10}
+{"id": "9b3aeadbe9fd5e", "prompt_sha256": "d689b670f8ff0f2b1cfa77a3477c50d3b598d88261de376f05f6be15d052e463", "output": "up|56|USD|rise of $56 in room rate", "output_tokens": 15}
+{"id": "d546603c4828a6", "prompt_sha256": "9c7e0de4a0840fb656003261bea8c07f2f98a1ea581202cc4eb77292cf88c997", "output": "up|6|percent|planned local festival", "output_tokens": 10}
+{"id": "aa12331cfb43b4", "prompt_sha256": "04ecc49195aaa912a1c9e03adb3ebbd194bf5667e760abfe0d8b8788d9aba7a8", "output": "down|14|percent|decline in customer interest", "output_tokens": 12}
+{"id": "89c3f63b582033", "prompt_sha256": "6edd24adb4bd2d96921c00c355a4b99b965ad970f74fb3598399dd9701f2b1fa", "output": "up|9|percent|higher", "output_tokens": 7}
+{"id": "5a54c7b9cc6e3d", "prompt_sha256": "7dc5c68a5b008f01c4390410fda01cab258b3fe6ec7f480b70272f89c4ad9ddc", "output": "down|17|pp|announced convention", "output_tokens": 10}
+{"id": "ca548cbbb08678", "prompt_sha256": "1ffc2b2d57cd53fb403ca84caf6425f0ed55b434361a0996c88c0684168886b3", "output": "down|44|USD|newly introduced policy", "output_tokens": 11}
+{"id": "fe6e591b6597ec", "prompt_sha256": "d72e8f0d1955a1dd24d743eeecb9154d9229b118c9b6f99af8229f073a3a5c3a", "output": "up|4|percent|decrease in booking velocity", "output_tokens": 11}
+{"id": "193e58100c4e8e", "prompt_sha256": "460011207a09be263c144c2ab43f72e9774f55c25e38ed0cd5968a138f979826", "output": "down|2|percent|severe weather", "output_tokens": 9}
+{"id": "13982236f6696c", "prompt_sha256": "af5f5e4e019faa12ac6afc700845e0ff5419b37872e1df1da7b4b3683bfffdd7", "output": "down|38|USD|accelerating booking pace", "output_tokens": 12}
+{"id": "3c2547a5adaa3f", "prompt_sha256": "ae3c1e1846eb15dfc4b32e7222b25fad555ee55faeb16da367ca769c40975f97", "output": "down|8|USD|scheduled festival", "output_tokens": 8}
+{"id": "3fd58b17be3f12", "prompt_sha256": "58b56a15919c4b63dd7c5bd58c20b22076e6c19c19aef44dcaaf2388e868a09c", "output": "up|4|pp|confirmed convention", "output_tokens": 8}
+{"id": "841015696c8655", "prompt_sha256": "ac45fa7f7114057ccf0d199879c5c181cfcf6b66b878af7f7c76d0d7136adb5e", "output": "up|9|percent|weaker demand", "output_tokens": 9}
+{"id": "1d704395d8fa9a", "prompt_sha256": "762626be0e5622909d607185aa686a2cfe375ee24e41e0cc9065507fb192ab12", "output": "up|4|pp|weaker demand", "output_tokens": 9}
+{"id": "831cd02510fc6b", "prompt_sha256": "ead6d06c0123d2e42b6dec7081ec8e2607891eadf80e4f96414f500396e800d6", "output": "up|35|percent|competitor price cut", "output_tokens": 11}
+{"id": "6d0f05160641d9", "prompt_sha256": "a27dff41e1999ffa5d2a86552070234e1031987d3d4e5f9ce1fb3fc366877bc5", "output": "down|18|percent|decline in customer interest", "output_tokens": 12}
+{"id": "afd998c2fa7522", "prompt_sha256": "0776cc0856e71153f75ded586b649196aedc12be2549e4889e897451328230e6", "output": "down|42|count|dropped by 42", "output_tokens": 13}
+{"id": "c69be1e24b9718", "prompt_sha256": "524a9654e89d44948470afdfb513378fe5f3ca927685f456314defb33c2ac8d3", "output": "down|9|pp|severe weather", "output_tokens": 9}
+{"id": "9bcb71f9439f37", "prompt_sha256": "8f8cf85c688a710339005d5b1d248ff197c39378e4e3fcfb139c6f4866ed51f0", "output": "up|26|USD|manager override being applied", "output_tokens": 11}
+{"id": "efc0bdf078447e", "prompt_sha256": "e33740a460281aa3cbadb35cf447506de3a5395179d3728369103d5046f26c35", "output": "down|17|pp|announced convention", "output_tokens": 10}
+{"id": "03227793b7fe15", "prompt_sha256": "235d04a603c539a68aaa83ee18b62c5677fe40be010c7b646ec6599bfa6b157f", "output": "down|15|percent|announced convention", "output_tokens": 10}
+{"id": "6534baafd2a29b", "prompt_sha256": "48c94bdaee168c09ff3030c1a67acd4c30cae43d1710621b2e0c5dc41df706e9", "output": "up|2|pp|increase in rival pricing", "output_tokens": 10}
+{"id": "21f51671e83e56", "prompt_sha256": "558b2c09323d368df217923bf16077d798cce37ff18b5264dbfb1c88b23aede9", "output": "up|15|count|confirmed convention", "output_tokens": 9}
+{"id": "df29c9ae79b0dc", "prompt_sha256": "5d83013701e7bc3b3f8cdaa51447e2a0997400e6d5266938c806d4e2aec70417", "output": "down|8|pp|competitor price cut", "output_tokens": 10}
+{"id": "9e085b954f24f7", "prompt_sha256": "1f83b17dd397b62f649138c5eac77b777cd064b9679acd7a5539d3789d4cd2c7", "output": "up|51|count|announced convention", "output_tokens": 10}
+{"id": "91279317436b74", "prompt_sha256": "0664964f8252d629f5195f406a44933826855ed6e79190506003b477a8204e15", "output": "down|21|count|added group booking", "output_tokens": 10}
+{"id": "18d7468646c61e", "prompt_sha256": "baee2437880821cfbab357e118473ee5b0c9fd7d304cf23f5a8e8f5a76438620", "output": "up|56|USD|manager override being applied", "output_tokens": 11}
+{"id": "eecb35bb151dea", "prompt_sha256": "c34f7a7b77e5ae1cc10ca3bbf499fe3a647f536c1b640905dd2740e77138a969", "output": "down|32|count|revoked override", "output_tokens": 10}
+{"id": "160878a45088de", "prompt_sha256": "c6fc9e7fe9b2c9da82b90ebc86432e3129e076c6405616d116737da379432402", "output": "down|35|percent|stronger than expected demand", "output_tokens": 12}
+{"id": "9da06d21994949", "prompt_sha256": "4c5720241d4268bfea7579bd524544cd14b3e4a50a3c9987f97ee1a19b3a3cd4", "output": "down|8|pp|approved manual adjustment", "output_tokens": 9}
+{"id": "25fc33c192fad4", "prompt_sha256": "40e582f76ef11acd9dfb59d86682b52d71a58cd89556cea0a954c26a8ce63556", "output": "down|5|count|weaker demand", "output_tokens": 9}
+{"id": "161a9551ab1787", "prompt_sha256": "ebce227ddee0fbaa6e7e2f40a6bd75119f5a455935765d3ecd06c29be8a185d9", "output": "down|43|count|added group booking", "output_tokens": 10}
+{"id": "c84d5235d87134", "prompt_sha256": "21ed9e07bd455c597d0f0597f6077d32e7a13e82fee8a84e8342adddbc27f03c", "output": "up|27|count|price reduction by a rival", "output_tokens": 12}
+{"id": "149179b97b1e7e", "prompt_sha256": "bd253b7b0a47cde8bc8462c693c8e295b0d024e6228f0d838e24361e4e73aee9", "output": "down|18|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "1fc878a7253771", "prompt_sha256": "7e121013077240bd8985b7b5f1b44e1d113774e8b27816d09d9b30e86738fd33", "output": "up|41|USD|severe weather", "output_tokens": 10}
+{"id": "86114cfe5da4cc", "prompt_sha256": "2d380f1362d73e4338a641393f7a8ee842189d9d521a84513f2d5c4deb4aac9e", "output": "up|14|pp|manager override being applied", "output_tokens": 11}
+{"id": "c672d7cebf02bf", "prompt_sha256": "e7da89b4ab7ac7a80ed729696f448dbd75c2fa43a20eb5180404106c4b8db6ce", "output": "down|3|percent|competitor price cut", "output_tokens": 10}
+{"id": "b44104481f9783", "prompt_sha256": "3533809be4e149d04c287a84aa0c8f32d078131042f2dac64141c9dc93363d18", "output": "up|10|count|decline in customer interest", "output_tokens": 12}
+{"id": "d57dded990d70f", "prompt_sha256": "17d8efd966839e3b68e4dc324bf4a299853d5e7817945057d17effd494c37b7c", "output": "up|44|count|faster booking pace", "output_tokens": 11}
+{"id": "7161e9394483a3", "prompt_sha256": "158936f1382768da5e12241dc0036606bf1612fd3440512ac385585c90a5c3c5", "output": "up|52|count|approved manual adjustment", "output_tokens": 10}
+{"id": "5924a12ffeb1e6", "prompt_sha256": "547b71e840bb5588a020871dd3bac906dca46a637a4197dc20ec5eb1dc209dea", "output": "down|16|percent|rival moving prices upward", "output_tokens": 11}
+{"id": "324931bf894949", "prompt_sha256": "13a922599cda8dd56da64254bb7434499edfaf43f312f1b0a8ddecdd61fb7ca6", "output": "up|13|percent|competing property charging more", "output_tokens": 12}
+{"id": "86086d226fb6b2", "prompt_sha256": "5e8036fcac25f9d39d5cce29d04b14e3a49c7f507bc113179f1d9388b7babe76", "output": "up|3|pp|faster order pace", "output_tokens": 10}
+{"id": "d95ed4a0d831e2", "prompt_sha256": "6c3014d2f962f501eb33a9c7f08d0db9358b0cdadebb35183202f5274a2b49be", "output": "up|11|pp|higher by 11 percentage points", "output_tokens": 14}
+{"id": "4697b41ab1493d", "prompt_sha256": "3db5b2a574fa0db4e50d3e57e636a10bb882b1b1f6a0011377649ab1d69573b5", "output": "down|19|count|added group booking", "output_tokens": 10}
+{"id": "6f3431bff46206", "prompt_sha256": "f8a2d1b89aea7d81a8cea2227511f9936981e203770c22c2fa7b56e4f833b783", "output": "down|14|pp|newly introduced policy", "output_tokens": 11}
+{"id": "d02007f0cdb25f", "prompt_sha256": "af83c0ec1c32d3ad615301f4ca0f43053848ebf5150d96fba1d745b0b4443816", "output": "down|15|pp|faster order pace", "output_tokens": 11}
+{"id": "fbdb3eaedd9e30", "prompt_sha256": "4e22e27c13123b68851dab849c10a6dfa4c0a3b05612cf504a64cf808394117b", "output": "up|59|count|newly secured room block", "output_tokens": 12}
+{"id": "72321728b371db", "prompt_sha256": "de283cb80bdce4e9e25ae0272befb8d7b8060d4515833929cea6ea2986df4606", "output": "down|35|percent|decline in customer interest", "output_tokens": 12}
+{"id": "1d5dff62e61cb7", "prompt_sha256": "adeb6243d8485b11a9c72efd48ad81769185ea4096625710bedcaf5a4d693d2f", "output": "up|28|count|new rule being abandoned", "output_tokens": 11}
+{"id": "0790ac3e87f94a", "prompt_sha256": "34da10f90f42adfacad103a84ff863f07db2613fda83f6139caaf8a823873330", "output": "down|32|USD|newly introduced policy", "output_tokens": 11}
+{"id": "f95055d08a5d41", "prompt_sha256": "3338938ae9f0db9f7c805d4403a3b280425380fdf4ee6bfbe7bee77dc8e5e009", "output": "up|2|pp|manager override being applied", "output_tokens": 10}
+{"id": "c38085c1d2fa51", "prompt_sha256": "718f680eafad22166ad1c05e8c092750b3287cf0d3537ca22bd5bd92f3ea9c08", "output": "down|9|pp|competitor price cut", "output_tokens": 10}
+{"id": "7fdefa107a4f76", "prompt_sha256": "9a5decd91c517928689bbdf7e05632531fd3531041f542c4a3035162e670fbed", "output": "up|19|percent|worsening weather", "output_tokens": 11}
+{"id": "8b7f241a2fdff7", "prompt_sha256": "6b7a7b2cfc468818c1fd631d097b109b7b87de21dd4216c287b3d9cf136ff8fd", "output": "down|10|pp|weaker demand", "output_tokens": 10}
+{"id": "d1267af3312699", "prompt_sha256": "d636bc68c2646b0f02f8f7cf4c47e073aadf8a1255e639bb9bdfa7ffc93096e8", "output": "down|18|pp|planned local festival", "output_tokens": 11}
+{"id": "66e402cec730f1", "prompt_sha256": "b563c058e5c6ca66e411a580d1c3dc98260c38a1b9479096a39aff17bb29fcd3", "output": "up|10|count|abandoned carnival", "output_tokens": 10}
+{"id": "7f3c16bf667e0f", "prompt_sha256": "d5babb87d0bf67708bfc6062b7223efe3595455d632c130ab10a61857a93da5a", "output": "up|4|percent|4%", "output_tokens": 8}
+{"id": "0e71858c0aa882", "prompt_sha256": "60956e8da2efbc30bee18b9ca3142ab8b5f329927d774ead364b5362b28c3302", "output": "up|17|count|newly introduced policy", "output_tokens": 11}
+{"id": "a5d0b6f9ddd67b", "prompt_sha256": "b02ca64dd5a729c86068ee34ca14d203388ebe3b38f6499f9ea8e8d6522825b3", "output": "down|54|USD|added group booking", "output_tokens": 10}
+{"id": "9aecc72d33b037", "prompt_sha256": "698ca35425780c14c6a16e9f4008f8cefe36d660a0cfcfcb51ef14180252b4fa", "output": "down|6|percent|weaker demand", "output_tokens": 9}
+{"id": "0d74255b4ef656", "prompt_sha256": "c78e89648a5dd95b02a9362e1f848df8639523d594c9318ac77acec4c5126e7d", "output": "up|12|pp|deceleration in order velocity", "output_tokens": 13}
+{"id": "e94fddbbd75171", "prompt_sha256": "f4d1aa7c0ff092e1673d25a8c333849e79b136b6bf10d23dc447543f7db55a5b", "output": "up|2|percent|room rate", "output_tokens": 8}
+{"id": "4f048f449efd34", "prompt_sha256": "d6722400e86589059245f8e4e9459e300ed6b8436e612eb29120150591ae6332", "output": "up|4|percent|severe weather", "output_tokens": 9}
+{"id": "51376774fc0f34", "prompt_sha256": "8337e5dc7a7a1fd7b51c88bd07f81a8a2178895dcefdec813b0916d331f59e85", "output": "down|5|USD|confirmed convention", "output_tokens": 8}
+{"id": "8f654a1ce952a3", "prompt_sha256": "272549f9c215cc1f1d9beea20c5b4149ec1d78a989c32a4f4d248160ac487366", "output": "up|18|percent|newly adopted policy", "output_tokens": 11}
+{"id": "1733cd0729466b", "prompt_sha256": "6b44d534f340bbba67cff68856f830ff09e294e7beea69a34dc8dfcae7c45a36", "output": "down|47|USD|scheduled festival", "output_tokens": 9}
+{"id": "928b6eaaa48609", "prompt_sha256": "3f9f3dc4055d9fa7d98895ce1bf99af8a2e154571605286e8cea5fde1a1714b5", "output": "down|19|pp|price reduction by a rival", "output_tokens": 12}
+{"id": "24112ed8362867", "prompt_sha256": "e932fb3077b93d2a8cb52ec70d8c4608535eda1537eee86f5601889cd06b7643", "output": "up|4|count|competitor price cut", "output_tokens": 10}
+{"id": "840f9e50e4e19a", "prompt_sha256": "d662faabbc7fec18992f4b2ad3572a9fe945f1d53fdf24092b86dfbe5cfe3b1e", "output": "up|18|USD|announced convention", "output_tokens": 10}
+{"id": "5e99107043daeb", "prompt_sha256": "58cb04d2185a03dd8cc5c13531f8fc3a9e9c9bd909f7bbf745548d0475a32a9f", "output": "up|8|pp|newly adopted policy", "output_tokens": 10}
+{"id": "2406012cd7bb1a", "prompt_sha256": "59d666665bd1414abe8caf14bb7a431c55cf5950361d906609e918d322d8a76a", "output": "down|6|percent|accelerating booking pace", "output_tokens": 11}
+{"id": "937348e0d5a0c8", "prompt_sha256": "9f3c7df58dbe2f9cb27908c7fdfc60124d2fa5e0551467a7ad3c9bf085c80391", "output": "up|18|count|weaker demand", "output_tokens": 10}
+{"id": "b504e116e4d723", "prompt_sha256": "87915753011f946b8a1473ac1080b5d419afb405fda6102345c0b7077c3e5b04", "output": "up|6|pp|newly adopted policy", "output_tokens": 10}
+{"id": "d4c98f5a88c8cd", "prompt_sha256": "5a39c009ad26e69dea5ddabe190fc00d6d497b3802fb533e4900f33497ca6969", "output": "down|25|count|weaker demand", "output_tokens": 10}
+{"id": "e460d871673f19", "prompt_sha256": "214b700c61b6ec84ea508324058450ad9a4af763f13161abe84d60bee9c98de1", "output": "down|56|USD|competitor price cut", "output_tokens": 11}
+{"id": "cae7f9640854e0", "prompt_sha256": "2a910f5dc7048d78c27a7d553d6820d0d73d30a3b1928033be1aeaa226433671", "output": "up|55|count|newly secured room block", "output_tokens": 12}
+{"id": "029449cec9ea2b", "prompt_sha256": "ab183b5169b224edfa980605753cd4556887eb259b75f2434d33e7dea560ce53", "output": "up|22|count|accelerating booking pace", "output_tokens": 12}
+{"id": "6e5a79ce760b2d", "prompt_sha256": "6a3cc6bdf3a774f19990532c75cb8eb5cb95e73fc8b0777f2665046f8877caf8", "output": "up|9|pp|manager override being applied", "output_tokens": 10}
+{"id": "c587ccf9b53b09", "prompt_sha256": "744a1a5c43897c5b9107d4b2442157da325366abb61df9b9350aa721c387cdbe", "output": "up|3|percent|faster booking pace", "output_tokens": 10}
+{"id": "7c97e8238176c9", "prompt_sha256": "14f03c5e9dd641aff447d9f5b934e4c64024e28d648dd7d0bb0314b2302f5670", "output": "up|5|pp|an added group booking", "output_tokens": 10}
+{"id": "e50bd89e31bb57", "prompt_sha256": "bd347f667783839504ac26886485287c617a64e2c95d375a8353a2f749a7ef37", "output": "down|9|pp|newly adopted policy", "output_tokens": 10}
+{"id": "803478a41373ac", "prompt_sha256": "ac7cf3d0f623b81d30fed018b116ca47b1940c201c9fa196fb3393a9f37d7d37", "output": "down|24|count|faster booking pace", "output_tokens": 11}
+{"id": "6d6a7e56366b74", "prompt_sha256": "bec48e1d5f1b0343deafa1d19150c5f413402c03b146cc8b4c534ebc74beb896", "output": "down|4|percent|scheduled festival", "output_tokens": 8}
+{"id": "e12c8cb3daeb3c", "prompt_sha256": "9ee5c484a6f3bf586e6a04278afc6d71487964b20d420db6cf56e4c0544f582a", "output": "down|6|percent|faster booking pace", "output_tokens": 10}
+{"id": "7dff3d956c14b6", "prompt_sha256": "ee27ac4e09f7df3565eb0a7e86337c563c1edc173eeeb9441e1a054f12909530", "output": "up|18|count|a competitor raising rates", "output_tokens": 11}
+{"id": "6fc04aa389afbb", "prompt_sha256": "d3400c2720cf775802398d64121985cb9871b4a778d1906f8568de90abfa527f", "output": "down|2|pp|decreased", "output_tokens": 9}
+{"id": "6a69852cd0204c", "prompt_sha256": "0e43b6a421e78f88b6a27baeab0581dba746fe01cd5c6f56eace753d740f6e81", "output": "up|45|USD|newly adopted policy", "output_tokens": 11}
+{"id": "1041dc2fdd51e6", "prompt_sha256": "9727d7bb6319c2fcebe09c5ae852203099e8e8f18b445ac90cafb27b7916e0e3", "output": "up|45|USD|scheduled festival", "output_tokens": 9}
+{"id": "7f54c1b98a97c7", "prompt_sha256": "ec122f44514e4cb836414b8c7a5e7cf0d61526ede92da53a09029ccbc0706bc9", "output": "down|11|USD|accelerating booking pace", "output_tokens": 12}
+{"id": "d35845aac4c38b", "prompt_sha256": "8c836dabe90cc7d8969d49992292ce4141a952048e946e48fb448b91f159e654", "output": "down|15|USD|faster booking pace", "output_tokens": 11}
+{"id": "d1ca23b3d9cec1", "prompt_sha256": "e0beed4a7b47065bc6785e30a95a088df5e8873de585c1fc1163a8a8106eacd0", "output": "up|43|count|manager override being applied", "output_tokens": 11}
+{"id": "88a11552b9ed3a", "prompt_sha256": "102030098b2cd82372549b86318ce8c165ba4bdcec4f1632c8077ed35b600512", "output": "up|12|percent|higher", "output_tokens": 8}
+{"id": "0631a355a80247", "prompt_sha256": "32971e42d942d8d0a8fb31f0de629f57161ea557f9b45c04fbe97bb81054478e", "output": "down|13|count|fall of 13", "output_tokens": 12}
+{"id": "8ec5bff38c5d20", "prompt_sha256": "a72ba5a43397d3770473dbc5e46884c933a09fb526d314232d26477069aa21c0", "output": "down|17|pp|slowdown in booking pace", "output_tokens": 12}
+{"id": "df7ac0a265449a", "prompt_sha256": "9c56593cb17ad47c7f0080f4b93099a9d658a3f0420858e897ad555219fae465", "output": "up|4|pp|announced convention", "output_tokens": 9}
+{"id": "66ab0a01d06ea7", "prompt_sha256": "ee5d6b1f34fde0a5021af0e3e87673985463d5e0aaa449c510592a27f5904218", "output": "down|24|count|worsening weather", "output_tokens": 11}
+{"id": "5e050336663023", "prompt_sha256": "6bd6c7568013be665cc499ec95a18b134f070abbbc4524c17791a8cd1f97b679", "output": "up|6|percent|worsening weather", "output_tokens": 10}
+{"id": "798e9e1f1935d6", "prompt_sha256": "dc5dcbf34eeaccd0c43da927f067ef8929abcbc2d1b590cc4a81925b717fddd5", "output": "up|4|percent|4%", "output_tokens": 8}
+{"id": "2d4f6f826db816", "prompt_sha256": "5dda04e1f3a26d5c5458d94c43e60035bc66304136b6d79e703017d70f783271", "output": "down|41|USD|approved manual adjustment", "output_tokens": 10}
+{"id": "0d8b23bb075733", "prompt_sha256": "f9d3461a1f4cd4622fe5a43299e3ba77342406ee79b5cb8d3a0851fc83f6f3cc", "output": "down|9|pp|manager override being applied", "output_tokens": 10}
+{"id": "1a06c116f086e2", "prompt_sha256": "1b674069d2b4796b64686a2bdda416ed0619d52bb80bcea2a9399c9d98994ffd", "output": "up|2|percent|faster booking pace", "output_tokens": 10}
+{"id": "55db5ec45edc34", "prompt_sha256": "a1ffe61537dd7929f007158c97bbea9a832c9f2b94ca46c0e9228e39ae4c5093", "output": "up|26|USD|increased by $26", "output_tokens": 13}
+{"id": "c4584873ea27c3", "prompt_sha256": "44ac7bb504bf29daed41a486100f02ac048eceac8c082c535a1aa9fdf6633d34", "output": "up|7|percent|newly secured room block", "output_tokens": 11}
+{"id": "5d26a18b09e472", "prompt_sha256": "a0004fb7dfb185a5ea9af81f91515246ff49e59e35c5e751993a0c51663f3b68", "output": "down|51|USD|weaker demand", "output_tokens": 10}
+{"id": "967ab4cef7c5db", "prompt_sha256": "2c7964ed95c8bb05e9e485abba8292b91068cae45fb5eb7ce5c410c7196952f3", "output": "down|46|USD|newly introduced policy", "output_tokens": 11}
+{"id": "00b3f6e7247939", "prompt_sha256": "f5338f686a196817c98d8de0f4b26bc96961d0e22c6d08718cae5ed7303784a8", "output": "up|47|count|competitor price cut", "output_tokens": 11}
+{"id": "db8a8a9c7228f6", "prompt_sha256": "8a7c6dc08f991561a9d5c8bb00e4e2aa4a2797b303c3084583038eaa3ef2d4fa", "output": "up|18|percent|severe weather", "output_tokens": 10}
+{"id": "304d6f04745b6c", "prompt_sha256": "9688b954dcebcedc97b1b6a986bc9261aa50939e1576724731b29cbfe7125dfe", "output": "down|28|count|added group booking", "output_tokens": 10}
+{"id": "6c2208e91bd918", "prompt_sha256": "7de568f01c2665ad56c06b84c6dcf8427b4ebd1efedab5aaf8f55e8c3baac672", "output": "down|30|USD|severe weather", "output_tokens": 10}
+{"id": "df5d0e943b5f4e", "prompt_sha256": "734934e57d951d936a9b4f9a73ac5a94956e77fc6d2d8e07c4200fdf0d3ded44", "output": "down|6|percent|added group booking", "output_tokens": 9}
+{"id": "713185c38b4a02", "prompt_sha256": "6d4e0848a09a3b99cf3ff0a45429b2864ddfe4dd967b409d6e90007794955678", "output": "up|10|percent|competitor price cut", "output_tokens": 11}
+{"id": "e75c1f2f4768d1", "prompt_sha256": "d5b52e6358c3326aaa7699014496feee24b6409ccbbf335791e2e9cb4a037d2e", "output": "down|23|count|competitor price cut", "output_tokens": 11}
+{"id": "72a08b60419e58", "prompt_sha256": "f6cf21ec35c8a8a52cf0c932138e3e0ec58af2aeecfd4f55803b41282d92c94d", "output": "up|37|count|confirmed convention", "output_tokens": 9}
+{"id": "42ec9e26c7dbbe", "prompt_sha256": "4e37d331650644c1bbb489262d691c639a21bd50083b89ff55d480ef6d1a50a0", "output": "up|4|count|accelerating order pace", "output_tokens": 11}
+{"id": "294583ca891791", "prompt_sha256": "e55ac56858fbfdd92430286ac7309ef43283364941988fbdf6249282a77e75d7", "output": "up|15|percent|price reduction by a rival", "output_tokens": 12}
+{"id": "f405937afd2401", "prompt_sha256": "64af0f6b170ce9296531542fe208874a3a1766427f39e4d8eaafdec52ca5d7cd", "output": "up|15|pp|faster order pace", "output_tokens": 11}
+{"id": "d4ad3ad280c695", "prompt_sha256": "45a8368ecf7e559335aff023c933fb131593e2a83fba2b6d69c4f0972cee657b", "output": "up|8|USD|up $8", "output_tokens": 9}
+{"id": "467a009edf48e7", "prompt_sha256": "29000c89f4eb4882d42954646aa3d1d62ab460834b9597006a3e0365c5e26fd2", "output": "down|9|percent|faster booking pace", "output_tokens": 10}
+{"id": "4fef0d1069d24d", "prompt_sha256": "b4332f7f773408762dc3e8b5bf35d11ae08187a2f8b1f19ffeafc34eca85cf6b", "output": "up|4|percent|manager override being applied", "output_tokens": 10}
+{"id": "8518ad1176a4c8", "prompt_sha256": "b3cd2c79df430ca7b079a228e0d547f71cc93dc28cf494adcd4c25c27540a6e7", "output": "up|5|percent|manager override being applied", "output_tokens": 10}
+{"id": "7059f9808d8be3", "prompt_sha256": "d78430667639309e3f67e285402f619e2136f181df5a4bd1db25b26ac74c4b67", "output": "up|5|pp|forecast occupancy rose", "output_tokens": 9}
+{"id": "6849e4bb1afa7f", "prompt_sha256": "fb307a5fc65271beeafa0fa4405c9f5b454fe2dac7ceaf24473182620ea4118f", "output": "down|38|count|faster booking pace", "output_tokens": 11}
+{"id": "c9c4ba3c459675", "prompt_sha256": "72b0d8cb08f2f786dae9a0add271850460de26893a567681483f08b12a261211", "output": "up|12|pp|manager override being applied", "output_tokens": 11}
+{"id": "d56bedb24f2676", "prompt_sha256": "b5bdd4509d4b871d3026fa23b40963093ed3fa46ffc4ada8501fa23aa92a1b24", "output": "down|17|percent|newly adopted policy", "output_tokens": 11}
+{"id": "fba497953041aa", "prompt_sha256": "c5818aa2b42073c858148c0ea47c958d2587df0f6c21f8fe38a66ac687bb215b", "output": "down|11|percent|added group booking", "output_tokens": 10}
+{"id": "07aba4dcc61ee2", "prompt_sha256": "8d4a60ab2db15b59b595ea3a60082e3e7436e76436e3224ee25433e1e7a743ed", "output": "down|10|percent|decline in customer interest", "output_tokens": 12}
+{"id": "dc5cb29402813a", "prompt_sha256": "e25705a8ea92ce9783880fe194252f1ab58f1ffac7de1a6456bcbd6d92b1cb95", "output": "down|22|USD|weaker demand", "output_tokens": 10}
+{"id": "ce9ea1d3aef766", "prompt_sha256": "0bfbfe2cb4595cea3f23900f06c468ca5b2ed6f98e1f37ba06e827bb1cc95d0a", "output": "down|11|pp|decreased", "output_tokens": 10}
+{"id": "f308073cd0ce37", "prompt_sha256": "63ffee9c2e5e03a5dbfef1067ee1367da2375e2f4f4468b05e24dd19260fedca", "output": "down|26|count|worsening weather", "output_tokens": 11}
+{"id": "3adf3b9e075670", "prompt_sha256": "216f814b5d2d400e2a389504efb35253f9aef60ec270fecc469fdda1cec3504b", "output": "up|18|percent|18%", "output_tokens": 10}
+{"id": "232144d5ca1c07", "prompt_sha256": "f4080525272d84e06060c6a0f10e1621ead99cba778e45beadaf9c53a28bbda2", "output": "down|24|USD|manager override being applied", "output_tokens": 11}
+{"id": "d517555eebd992", "prompt_sha256": "a7acbc707dcb86ceae43aa2cee46d5b2043a411ad359c3045190ea0680d60eb3", "output": "down|15|percent|newly introduced policy", "output_tokens": 11}
+{"id": "c559e942f76797", "prompt_sha256": "cdf45f67ad20d474f292fb7c8bab8e2d9dec5d10e8682b34f42df9e16efad8e3", "output": "down|4|pp|announced convention", "output_tokens": 9}
+{"id": "7111c2736abd4e", "prompt_sha256": "c70be5b636e7f61dc4442ea161e2b1a2ef0f16954ec5c69be08adb23d7f6692d", "output": "up|17|USD|newly adopted policy", "output_tokens": 11}
+{"id": "366aa4ba18847b", "prompt_sha256": "3655139488513d2e6e523e16f7b29bcf467534e8b941c9814b5ff2fa52683c37", "output": "up|16|pp|weaker demand", "output_tokens": 10}
+{"id": "6633cfb903ec81", "prompt_sha256": "46d36b25b560ef0b4250c2e125ca5bc71680aa8515a5b44fd7cbf2a2c9cfd36a", "output": "down|4|pp|weaker demand", "output_tokens": 9}
+{"id": "557339bb093bee", "prompt_sha256": "610cd555703af84e6d60d003a6a1be084d45d51566c26614dc35084dea6f9128", "output": "up|42|count|planned local festival", "output_tokens": 11}
+{"id": "2b68cadc9859f0", "prompt_sha256": "cf8dca51b02c5505c8d5e985deb807e4e7e1e1367983563dc33137d14a83dbf5", "output": "up|52|count|newly adopted policy", "output_tokens": 11}
+{"id": "ea108f54ab893e", "prompt_sha256": "24875b7396a64c3d67d192118905a70c7bab7e4b2c395360abddad22467e8f17", "output": "down|18|percent|worsening weather", "output_tokens": 11}
+{"id": "bda6543f6622ce", "prompt_sha256": "b027204f582019c08216d20e9a428ff4e7a771988a29479d1b7023d6246f73f5", "output": "down|12|USD|newly secured room block", "output_tokens": 12}
+{"id": "2fc396154a8b99", "prompt_sha256": "00926c171228c038ddde02a84c6e16a2f18d0bdface4f71244d66e6c1c3551d6", "output": "down|10|percent|newly secured room block", "output_tokens": 12}
+{"id": "f5ff75862a5e1a", "prompt_sha256": "43424c9e63a53410a6d3074b9e0df87df3e7d775fb9f3abe12e5258826db74f1", "output": "up|3|percent|a group canceling its stay", "output_tokens": 12}
+{"id": "0f4b5bc81d75aa", "prompt_sha256": "788e0d290994c1cbdd5bbbdbfd3ae3c074b7e4e5731e2e28fb5e746c1eefc127", "output": "down|32|USD|approved manual adjustment", "output_tokens": 10}
+{"id": "1d756af62b2afb", "prompt_sha256": "b97f63a131eb5837aa7dcf8e63166f32d5fd5b1e04f2b7556d329e8f367a6ad2", "output": "down|16|count|severe weather", "output_tokens": 10}
+{"id": "96cf791306dcce", "prompt_sha256": "5d63a8e7283ce3731b0e134f3baa4aec036b5ecf3d5c78f9c0a80c3498451e4b", "output": "down|10|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "6ae76672a3625f", "prompt_sha256": "be66163c728c00a9f9e6e461f840bc6da003682dac971def25d4c8f6e5d3b9a7", "output": "down|8|percent|end to the blizzard", "output_tokens": 11}
+{"id": "ce577519e48538", "prompt_sha256": "8839a138a655ac45b8ecac7068d64006e26ca2842811c45782d36febea2cc657", "output": "up|15|USD|severe weather", "output_tokens": 10}
+{"id": "484e557a9b3309", "prompt_sha256": "23e0316b2324f06b5324a8e72f0c15498c25ecb256c97b2b792725077d4c1c71", "output": "up|10|pp|newly adopted policy", "output_tokens": 11}
+{"id": "53bd4a17c8ace2", "prompt_sha256": "69fff90eaadcf1748b28334704fb4e76f4a7a4689b062ea9111868df4909c3ec", "output": "up|15|USD|accelerating order pace", "output_tokens": 12}
+{"id": "060400eb0171eb", "prompt_sha256": "5f099eeac47a44b6031db25c8516dadf4cb7c91a1b40c09fc3d473aeee2062b4", "output": "up|27|count|newly introduced policy", "output_tokens": 11}
+{"id": "9722e9c356e36e", "prompt_sha256": "3432f110b50956f678d6b9ce1bb4f34affd430565eb6c3ef7e049b1d8a149d50", "output": "up|18|percent|manager override being applied", "output_tokens": 11}
+{"id": "562792f8adfad8", "prompt_sha256": "c6127abfc15f627f2f03378b09c60471c5121bcca3b2c739cf8f67cdcf40a858", "output": "down|2|percent|added group booking", "output_tokens": 9}
+{"id": "3ec758ca8f702c", "prompt_sha256": "4afadb63cf310d02eb3756a1b1445782c428b1552c8020ac87b5e4154ea0dfe1", "output": "up|9|pp|newly introduced policy", "output_tokens": 10}
+{"id": "09c7a730928f96", "prompt_sha256": "0aa600c3b171af8f1c8ccba41ed33ddca146773fcbe87ecee0c3ee0560d67944", "output": "up|27|pp|faster booking pace", "output_tokens": 11}
+{"id": "6bffbf684d1eef", "prompt_sha256": "37b2d225af3036ac5fc49c61842ba6dd4b8027afd76032cb361dd35680ce1c76", "output": "down|4|pp|newly introduced policy", "output_tokens": 10}
+{"id": "6ddef5c731a921", "prompt_sha256": "7585aadf031acea598c5eb29a8083a69025b16e47e86ab7e5e6957ad50614536", "output": "down|3|percent|weaker demand", "output_tokens": 9}
+{"id": "b4396a90d505fc", "prompt_sha256": "661e24ce95a322dbd3bfd8e61c974e0698207a88434e44fee3a7ff1d819c7165", "output": "up|20|pp|decline in customer interest", "output_tokens": 12}
+{"id": "756bd9085cff3e", "prompt_sha256": "9f11008bd59511e28e620821d232093e983a39bc1b3b1512e33ea96ae857de0a", "output": "down|9|USD|accelerating booking pace", "output_tokens": 11}
+{"id": "a81210d66fa4cb", "prompt_sha256": "beaf6a1b8e1f1f5102cd366367466905293eaa41520e3b4c3aeaac89373aa347", "output": "up|15|percent|approved manual adjustment", "output_tokens": 10}
+{"id": "ebaca4a3da5af6", "prompt_sha256": "6549191b64b6a7eadf7bd3be9d68263a332c70e24e98317c4b3e51a19c6fb5e7", "output": "down|6|pp|newly secured room block", "output_tokens": 11}
+{"id": "c396201ab50a1e", "prompt_sha256": "f0d801966bbe8f1a74e5de44b6277dd238f6ac273d14f2d003f5d1f91bb9931b", "output": "down|18|percent|newly adopted policy", "output_tokens": 11}
+{"id": "93e0087e6a7153", "prompt_sha256": "c8a0ecf35c0d6f7a8eae3f72f790a41adca87aa9534deccd6d2d1c9126343434", "output": "down|15|percent|decreased by 15%", "output_tokens": 15}
+{"id": "7ac21b613a17a0", "prompt_sha256": "1cff7c7fa46791c7b797b08decd425caef7783647f6bebe509a55dcfba5bce51", "output": "up|57|count|worsening weather", "output_tokens": 11}
+{"id": "b9318bb25b03ca", "prompt_sha256": "0a1d7b5a227c83592266cab0e30fe27aa027ec2d9986fd89b90dab9334fc5322", "output": "down|43|count|bookings fell", "output_tokens": 10}
+{"id": "74fcb3aed3bad1", "prompt_sha256": "90b1e971b74f02f4c6f06a0fd3626a22b08c5735d1473df31fcc7a77cb417eb7", "output": "up|16|USD|newly secured room block", "output_tokens": 12}
+{"id": "c6e0653a5f2084", "prompt_sha256": "68092d4c90ca4d2411bee6a9114092751dabe43ad29226c05438bed9ca5018c5", "output": "down|8|USD|fall of $8 in room rate", "output_tokens": 13}
+{"id": "c967a8ab139500", "prompt_sha256": "398fae16fc1ec6cfaa25568c0c428a2ee91443e37550792d9e724ae371a0ddb9", "output": "down|11|pp|worsening weather", "output_tokens": 11}
+{"id": "f177ed987d1e31", "prompt_sha256": "950b5cfc3d5e2c43cf5a0f956072a4665d1a907be850a3408aa7f2c46e5de585", "output": "up|22|USD|release of a room block", "output_tokens": 12}
+{"id": "644fa169706b68", "prompt_sha256": "633c2581ac8e562ce9e1688dbd2e7eff40749ecb8f561da65b28dd613d3bc95e", "output": "up|9|pp|forecast occupancy", "output_tokens": 8}
+{"id": "0a643037774d91", "prompt_sha256": "ac7acfacfb84532c4bdf7d49fc0728fb736d049b2db52228e611977ca737e520", "output": "down|35|USD|newly introduced policy", "output_tokens": 11}
+{"id": "efe7559e598c3b", "prompt_sha256": "2354473e80646db20ae683ffdee1b03b77fb3762f35f06758b794e84fc0869c2", "output": "down|5|percent|weakening booking pace", "output_tokens": 10}
+{"id": "4d5bd22c47f962", "prompt_sha256": "c69396846a2067682bdec70c08c9466d26f6662c0eb736d651c5f0ef961e22bc", "output": "up|13|pp|competitor markup", "output_tokens": 10}
+{"id": "3aa4be2d30d078", "prompt_sha256": "947072f24c58904c087ae78f523c64fd944c518c3806119be823e6bc20d043b1", "output": "up|32|USD|approved manual adjustment", "output_tokens": 10}
+{"id": "3809ca12c6476d", "prompt_sha256": "6505fdc249b11ec3a9d2df12fa26e402cffb1c0e4be45c6b4a4f9bb977f0a339", "output": "up|9|percent|decline in customer interest", "output_tokens": 11}
+{"id": "4d86abff5cf4ad", "prompt_sha256": "ca3451c8203c68c8b0517e2d3d7ef7095ac0e87d6d45d54d7a14e38011430f9e", "output": "up|16|pp|demand picking up", "output_tokens": 10}
+{"id": "60b76cb9328102", "prompt_sha256": "98fcd7bd91bba8b019b4aab2297ddad32d3e723faea76b561d932876da341abd", "output": "down|33|USD|severe weather", "output_tokens": 10}
+{"id": "270d6c32836c7e", "prompt_sha256": "cc63d9a89ac8ec082dce6814181912ee9795a3de89ac7cd781931069d5975edf", "output": "up|18|percent|lost group reservation", "output_tokens": 10}
+{"id": "af7bda0f6db793", "prompt_sha256": "18f253760ecf7b2b290355ad7e8255c89ffeac2d6b7a11059a999f9db5b22116", "output": "up|18|USD|newly adopted policy", "output_tokens": 11}
+{"id": "512db5ade306b4", "prompt_sha256": "3a61f97da913995f5c7136625370e6da2e6ed1910835915885208b0fd1d1703f", "output": "up|4|pp|up 4 percentage points", "output_tokens": 11}
+{"id": "ce32d04d10a889", "prompt_sha256": "555058f2294dcc61c4c5f35e2364ae56d9e7fd0678db09fb5969a8007fa589b5", "output": "up|45|USD|reversed policy decision", "output_tokens": 11}
+{"id": "fb33af78450782", "prompt_sha256": "b651269ced1c654ee21bc1c67e08fe8010a06abf829c5ce32ea5bf07d9c9e31c", "output": "down|21|USD|newly adopted policy", "output_tokens": 11}
+{"id": "efae1afee6c364", "prompt_sha256": "4f5bab9d36754059d9f90dca7a668d6988a992eeac3834061283756e0450b82c", "output": "up|10|USD|accelerating booking pace", "output_tokens": 12}
+{"id": "3bc37940916757", "prompt_sha256": "cfc3190560dd08986d95cd3c1e2fe91ea0d76c91a34b19d9f5e4b395f935f7dd", "output": "up|3|pp|faster booking pace", "output_tokens": 10}
+{"id": "c46a77afa14b25", "prompt_sha256": "012fe75008e9dcfb92d9565e269f0ee7a7900788b6ec1ed0370895a8eb8da9cd", "output": "down|13|percent|added group booking", "output_tokens": 10}
+{"id": "a857c7b4b24ae5", "prompt_sha256": "d48aa44d7f4a4fc785d373eae6a23b5e65f0b33685fba6b755c58fa033c140f3", "output": "up|20|pp|newly introduced policy", "output_tokens": 11}
+{"id": "2f5e5b02c1144d", "prompt_sha256": "4be41161bbf020aaa372f62789ccfa390f4f39e5217c90eda02e78c018660fab", "output": "down|3|pp|added group booking", "output_tokens": 9}
+{"id": "c8404063dc5681", "prompt_sha256": "7815febe5da888d44b848893331cfd0157d1797e925cec35635ca72b5f828155", "output": "up|4|pp|conference being scrapped", "output_tokens": 9}
+{"id": "ea042b2e603ebd", "prompt_sha256": "c3b29268daeb5ef15f4720fb0b44f17b8b74f49c2d8ebb7c9d9217e410ca9019", "output": "down|13|percent|decline in customer interest", "output_tokens": 12}
+{"id": "f375fe21c666a7", "prompt_sha256": "3bd46d14295210a847128afb26b08a50d85bdaf7dcbeea69e937be25a6c14334", "output": "down|44|count|faster booking pace", "output_tokens": 11}
+{"id": "c38c9a8fa09ff2", "prompt_sha256": "6763d9d82aadb925ec67fdadd10663a13767d21d6b7bd09462971f331ade81dd", "output": "up|20|count|severe weather", "output_tokens": 10}
+{"id": "d18fe3c5cb3b4d", "prompt_sha256": "7fd67988ba4434c629c744b3ca42da450b4dae09ef5d26b2e1d558298b73bedf", "output": "up|18|pp|decline in customer interest", "output_tokens": 12}
+{"id": "d709617ab47744", "prompt_sha256": "470db192dbda16c7a5d8657f29ff89e6f26cd6406e25178155df318ec6ed8de1", "output": "down|13|percent|competitor price cut", "output_tokens": 11}
+{"id": "4e595133ac6fbe", "prompt_sha256": "f12dae5c3a479d46ed098d06cf588d276cc8a62a803314c08298cfd1992babe4", "output": "down|4|count|accelerating order pace", "output_tokens": 11}
+{"id": "ff2f1529c9c00e", "prompt_sha256": "b328bfe8d1b8e385db591f8bcc7ad738dd2c202b39104be09cc560055f21656c", "output": "down|6|pp|newly adopted policy", "output_tokens": 10}
+{"id": "67ed90b51d3cc1", "prompt_sha256": "8e9a280c3fc2321a8c6c83104592493529ea8b224a67054606b094360f7f4dd5", "output": "down|9|USD|newly introduced policy", "output_tokens": 10}
+{"id": "5a0c036d039fb8", "prompt_sha256": "ff49fb4c9d670847209bed985689b26502d08c69eafe8ff558fff423ce33d5b0", "output": "up|8|pp|rollback of a rule change", "output_tokens": 11}
+{"id": "9384b0b94fb7ba", "prompt_sha256": "b77f1cda2c59afeda35adbd27e5301555be4276c1205996e08b64186896e729c", "output": "down|5|percent|accelerating booking pace", "output_tokens": 11}
+{"id": "435b17cc39720b", "prompt_sha256": "db9890cbcc52d3f6db217ea9cf4e399f5352582e68647ce04509ca5c50fef08f", "output": "down|51|count|rival raising its fees", "output_tokens": 11}
+{"id": "b9b1dc91a8b69f", "prompt_sha256": "0fc9f48c041bcc03f7b6a5061d2272d445130946c78c5e7c87aa28a3703260c1", "output": "up|29|count|newly introduced policy", "output_tokens": 11}
+{"id": "c4af6c8f829758", "prompt_sha256": "3c0d6c737424cc78683296f02503b125c50e751bffe4fda9d0d163ecc54f2b26", "output": "up|7|percent|accelerating order pace", "output_tokens": 11}
+{"id": "73c668029ccab0", "prompt_sha256": "bbbece2996ed092fa6ff5b1aea47c0ca94a9e1785f382bbd181058c0d02dc9ac", "output": "down|5|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "e84d7b3c1c2e90", "prompt_sha256": "eed0ef38f9d99816fbcbfc53587c030207485463449601fc1d8fec262f8ad8e7", "output": "down|9|percent|newly adopted policy", "output_tokens": 10}
+{"id": "9d8e3074576508", "prompt_sha256": "cabd92e7e4a313450ec8fad458887dec366aed963a3dbc6a8d4cd79017fa75bb", "output": "up|21|USD|weaker demand", "output_tokens": 10}
+{"id": "a494249e497aa6", "prompt_sha256": "e2df9ef3240eb2c85c857f832bb299eac8489a575b9ebabdcc335acb9941eb7a", "output": "up|20|count|increased by 20", "output_tokens": 13}
+{"id": "183035eba6beaf", "prompt_sha256": "16069664a5226ad17a026d655c5d8e61d6a110819db22526cb5d36c403b386f1", "output": "up|32|count|manager override being applied", "output_tokens": 11}
+{"id": "9bd0812f11996c", "prompt_sha256": "9ec5701fd917b7eeccf9a2092fe4d46ee2ecc31fc837b9397c44a855b6bf8a05", "output": "down|39|USD|competitor price cut", "output_tokens": 11}
+{"id": "b8b71f77b3e3c7", "prompt_sha256": "aa104692c429a885f6da7129247e3d82499f56f43b4cd6f17586f436a9f9f67c", "output": "down|10|percent|group pulling out", "output_tokens": 10}
+{"id": "191252c87f5457", "prompt_sha256": "220bf41cc5c646fbe2bd5b9e0dcee625cb6f11b271252aba555326e2c6f556a6", "output": "up|7|percent|manager override being applied", "output_tokens": 10}
+{"id": "21008c56eefb7e", "prompt_sha256": "ffdabf1ec34abf7ad0235c27add866d7be54f4dd7698b9531e51407857957f9d", "output": "down|4|percent|price reduction by a rival", "output_tokens": 11}
+{"id": "c82836156aeb49", "prompt_sha256": "342d5c46660ad756d0e1f92c6e2d7e5bb48165552615867c57150ab33fd5fdb9", "output": "down|16|percent|decline in customer interest", "output_tokens": 12}
+{"id": "3aabd15521fcbd", "prompt_sha256": "dd7f2f9364d8f4fa0b97d6293514b0429e589cc99edba9312289240e47761e18", "output": "up|54|USD|weaker demand", "output_tokens": 10}
+{"id": "1aa86715b2e110", "prompt_sha256": "73b3df19efa85e2e1a61838d5d5f52fbb9314733fd4dfb9044acbfba5d135481", "output": "down|27|USD|accelerating booking pace", "output_tokens": 12}
+{"id": "a0297f26108e2a", "prompt_sha256": "054849b28f625ee6258c9e43e9c52f64a73c7907aed364e56513cd62025c2eb7", "output": "up|15|USD|manager override being applied", "output_tokens": 11}
+{"id": "2e6af15f2b670a", "prompt_sha256": "690a4238937ca23b9171c4d5db8108feaf667caf721e4368090fcecc4d7a8970", "output": "down|23|USD|weaker demand", "output_tokens": 10}

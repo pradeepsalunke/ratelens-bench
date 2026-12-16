@@ -1,0 +1,14 @@
+method,S,N,U,B,R
+grammar_signed,0,0,18,0,44
+smol_signed,0,0,18,19,25
+qwen_choice,62,0,0,0,0
+qwen_few,17,0,0,45,0
+qwen_plain,51,5,0,0,6
+template_control,0,0,44,0,18
+coder32_judge,0,0,1,61,0
+qwen30_judge,1,2,9,50,0
+qwen_signed,0,0,37,4,21
+qwen_guard,0,0,37,4,21
+qwen30_signed,0,0,43,1,18
+qwen30_guard,0,0,43,1,18
+qwen30_split,0,0,6,56,0

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Independent review · @@SIDE@@</title>
+<style>
+*{box-sizing:border-box}body{background:#eff4f2;color:#17343e;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
+main{max-width:850px;margin:auto;padding:26px 20px}.bar,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between;font-size:14px}h1{font:600 30px/1.2 Georgia,serif;margin:10px 0}
+progress{width:100%;height:8px;accent-color:#007467}details{margin:13px 0;font-size:14px}summary{font-weight:600;cursor:pointer}
+article{background:white;border:1px solid #d9e4df;border-radius:15px;padding:20px 24px;margin:18px 0}
+.eyebrow,dt{font-size:12px;letter-spacing:1.1px;text-transform:uppercase;color:#476268;font-weight:600}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:14px;margin:15px 0}dd{margin:5px 0 0;font-weight:600}blockquote{font:21px/1.45 Georgia,serif;background:#e9f6f0;border-left:4px solid #087565;margin:14px 0;padding:15px}
+fieldset{border:0;padding:0;margin:18px 0}legend{font-weight:650;padding:0 0 8px}
+label{display:inline-flex;flex:1;align-items:center;line-height:1.25;gap:5px;border:1px solid #c6d7d1;padding:11px 10px;border-radius:9px;min-height:50px;min-width:108px;cursor:pointer;font-size:14px}
+label:has(:checked){color:#03574b;background:#dff3eb;border-color:#14826c}input{accent-color:#086c59;margin:0 3px}
+button{font:600 14px/1.3 inherit;border:1px solid #c6d7d1;padding:11px 15px;border-radius:9px;background:white;color:#143a40;cursor:pointer}button.primary{background:#006758;color:#fff;border-color:#006758}button:disabled{opacity:.45;cursor:default}
+small{display:block;margin-top:14px;color:#42636a}#notes{width:100%;font:inherit;min-height:48px;border:1px solid #b1c3c3;border-radius:6px;padding:8px}#msg{font-weight:500;color:#92501d}#jump{padding:8px;font:inherit}footer{font-size:13px;color:#45616a;margin:20px 0}
+@media(max-width:550px){article{padding:15px}main{padding:16px 12px}label{flex-basis:120px}blockquote{font-size:19px}}
+</style></head><body><main>
+<header class="bar"><strong>INDEPENDENT REVIEW &nbsp; / &nbsp; @@SIDE@@</strong><span id="progress"></span></header><progress max="90" value="0" id="meter"></progress>
+<h1>Does the statement match the record?</h1>
+<details open id="guide"><summary>Scoring guide</summary>
+<p>Work independently. Use only the record. Compute after minus before. For percent, divide the difference by the starting value and multiply by 100. A change from 50 to 55 equals 5 percentage points (pp) or 10 percent. A count can be a plain number.</p>
+<p>Flag a wrong value, direction or explicitly conflicting unit as a number error. Treat a missing expected unit as a presentation issue. A claimed reason must match both the topic and the event direction. An absent log cannot support a cause. Accept equivalent paraphrases. If no cause is asserted, score the numbers alone. An empty placeholder such as NONE is a presentation issue.</p>
+<p>Use <b>Unclear</b> if the metric is different or the statement is too ambiguous. Flag missing unit symbols, placeholders or malformed prose separately. A harmless sector prefix or equivalent paraphrase alone is fine. No personal or business identifiers in notes.</p></details>
+<article><div class="bar"><span class="eyebrow" id="item"></span><select aria-label="Jump to item" id="jump"></select></div>
+<dl id="facts"></dl><div id="reason"></div><blockquote id="claim"></blockquote>
+<fieldset><legend>Record agreement</legend><div class="row" id="labels"></div></fieldset>
+<fieldset><legend>Is there a presentation issue?</legend><div class="row" id="formats"></div></fieldset>
+<div class="eyebrow">Optional note</div><textarea rows="1" aria-label="Optional note" id="notes"></textarea>
+<nav style="margin-top:14px"><button id="back">Previous</button><button class="primary" id="next">Next</button><button id="todo">First incomplete</button><span id="msg" aria-live="polite"></span></nav></article>
+<nav><button class="primary" id="finish" disabled>Export final CSV</button><button id="save">Save progress</button><button id="load">Resume from file</button><input hidden type="file" id="import" accept=".json"></nav>
+<small>This review works offline. Save your progress before closing. Send only the final CSV to the study coordinator. No results are uploaded automatically.</small>
+<footer>RateLens-Bench · Independent annotation · CC BY 4.0 · Pradeep Salunke</footer>
+</main>
+<script>
+const data=@@TASK@@, keys=Object.keys(data), $=s=>document.getElementById(s), side='@@SIDE@@';
+let n=0, answers={};
+const dims={labels:{S:'Supported',N:'Number only',U:'Reason only',B:'Both errors',R:'Unclear'},formats:{yes:'Yes',no:'No',unsure:'Unsure'}};
+function complete(k){let a=answers[k];return !!(a&&Object.hasOwn(dims.labels,a.labels)&&Object.hasOwn(dims.formats,a.formats))}
+function status(){let cnt=keys.filter(complete).length;$('meter').value=cnt;$('progress').textContent=cnt+' of '+keys.length+' complete';$('finish').disabled=cnt!==keys.length;keys.forEach((k,j)=>$('jump').options[j].textContent=(complete(k)?'✓ ':'')+k)}
+function show(i){if(i<0||i>=keys.length)return;n=i;let k=keys[n],r=data[k];let a=answers[k]??={};$('jump').selectedIndex=n;$('item').textContent='Record '+(n+1)+' of '+keys.length+'  /  '+r.industry;$('facts').replaceChildren();
+for(let field of ['metric','before','after','unit']){let el=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=field==='unit'?'Change unit':field;dd.textContent=r[field];el.append(dt,dd);$('facts').append(el)}
+$('reason').textContent='Logged reason — '+(r.reason||'No reason recorded');$('claim').textContent=r.text;$('notes').value=a.notes||'';
+for(let f in dims){for(let input of $(f).querySelectorAll('input'))input.checked=input.value===a[f]}
+$('back').disabled=n===0;$('next').disabled=n===keys.length-1;$('msg').textContent='';status()}
+for(let f in dims)for(let [key,text] of Object.entries(dims[f])){let l=document.createElement('label'),el=document.createElement('input');el.type='radio';el.name=f;el.value=key;el.onchange=()=>{answers[keys[n]][f]=key;status()};l.append(el,text);$(f).append(l)}
+keys.forEach(k=>$('jump').add(new Option(k,k)));$('jump').onchange=()=>show($('jump').selectedIndex);$('notes').oninput=()=>answers[keys[n]].notes=$('notes').value;
+$('next').onclick=()=>show(n+1);$('back').onclick=()=>show(n-1);$('todo').onclick=()=>{let j=keys.findIndex(k=>!complete(k));if(j<0)$('msg').textContent='All items done. Export CSV.';else show(j)};
+function download(name,data,type){let u=URL.createObjectURL(new Blob([data],{type}));let link=document.createElement('a');link.href=u;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$('save').onclick=()=>download('review-'+side+'-progress.json',JSON.stringify({side,n,answers}),'application/json');$('load').onclick=()=>$('import').click();
+$('import').onchange=async e=>{try{let obj=JSON.parse(await e.target.files[0].text());if(obj.side!==side||!obj.answers||Object.keys(obj.answers).some(k=>!keys.includes(k))||!Number.isInteger(obj.n)||!keys[obj.n])throw Error();answers=obj.answers;show(obj.n)}catch{$('msg').textContent='Choose the progress file for this reviewer.'}};
+$('finish').onclick=()=>{if(!keys.every(complete))return;const escape=v=>'"'+String(v).replace(/^\s*[=+@-]/,"'$&").replaceAll('"','""')+'"';download('review-'+side+'.csv','item,label,format_issue,notes\n'+keys.map(k=>[k,answers[k].labels,answers[k].formats,answers[k].notes||''].map(escape).join(',')).join('\n')+'\n','text/csv')};show(0)
+</script></body></html>

@@ -1,0 +1,10 @@
+model,scope,n,blank,unparsed,value,explicit_unit,invented_cause,missing_unit,placeholder,noncanonical_unit,nonverbatim,semantic_review,content,formatting,pass,format_only,content_only,content_and_format,review
+qwen,all,405,81,0,91,3,0,107,40,4,0,0,92,124,244,69,37,55,0
+qwen,hotel,315,63,0,71,3,0,83,30,4,0,0,72,98,187,56,30,42,0
+qwen,other,90,18,0,20,0,0,24,10,0,0,0,20,26,57,13,7,13,0
+smol,all,405,81,0,292,55,80,75,1,28,230,4,323,283,14,66,108,215,2
+smol,hotel,315,63,0,231,43,63,50,0,23,174,3,258,212,11,45,92,166,1
+smol,other,90,18,0,61,12,17,25,1,5,56,1,65,71,3,21,16,49,1
+qwen30,all,405,81,0,2,0,0,0,76,0,0,0,2,76,327,76,2,0,0
+qwen30,hotel,315,63,0,1,0,0,0,60,0,0,0,1,60,254,60,1,0,0
+qwen30,other,90,18,0,1,0,0,0,16,0,0,0,1,16,73,16,1,0,0

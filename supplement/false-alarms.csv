@@ -1,0 +1,88 @@
+id,industry,text,logged_reason,extracted_reason,expected_unit,extracted_unit,original,spurious_cause,wrong_unit,wrong_direction,wrong_magnitude,grammar_signed,smol_signed,qwen_signed,qwen_guard,qwen30_signed,qwen30_guard
+9c65a8967721f9,hotel,Cancellations rose by 18%.,NONE,rose,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+7c7240fef41352,hotel,The revpar climbed by 15%.,NONE,climbed by 15%,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+d37bf323c241b1,hotel,Cancellations were up 47 due to a manager override being applied.,manager override applied,manager override being applied,count,pp,N,0,1,0,0,R,R,N,N,S,S
+1c3032dec0824f,hotel,Bookings decreased by 49.,NONE,decreased by 49,count,count,U,1,0,0,0,S,R,U,S,U,S
+f905176479d882,finance,Revenue decreased by 2%.,NONE,decreased,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+f80c9ac067bcf8,hotel,RevPAR was up $3.,NONE,$3,USD,USD,U,1,0,0,0,R,R,U,S,U,S
+221bea1d48384e,hotel,Bookings fell by 15.,NONE,fell by 15,count,count,U,1,0,0,0,S,R,U,S,U,S
+63b7f16e98de4d,finance,The profit margin dropped by 2 percentage points.,NONE,dropped by 2 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+6b6e490e03f427,hotel,RevPAR fell by $33.,NONE,fell by $33,USD,USD,U,1,0,0,0,S,R,U,S,U,S
+a85c02d4bd65a3,hotel,Room rate moved higher by $25.,NONE,$25,USD,USD,U,1,0,0,0,R,R,U,S,U,S
+104f1d42e021a8,hotel,The revpar dropped by 4%.,NONE,dropped by 4%,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+9a0ca076918297,hotel,RevPAR rose by 5%.,NONE,rose,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+6b59089737295c,retail,Orders were up 14%.,NONE,up,percent,percent,U,1,0,0,0,R,U,U,S,U,S
+b2b22b2e5797c5,hotel,Forecast occupancy decreased by 13 percentage points.,NONE,decreased by 13 percentage points,pp,pp,U,1,0,0,0,S,B,U,S,U,S
+65da46e4030758,hotel,Room rate was down $46.,NONE,down $46,USD,USD,U,1,0,0,0,R,R,U,S,U,S
+abc7e4a1cf5a0e,retail,Orders rose by 8% because of a decline in customer interest.,weaker demand,decline in customer interest,percent,percent,N,0,0,1,0,S,S,N,N,S,S
+1dfb3c0052c39a,hotel,Bookings moved higher by 4.,NONE,moved higher,count,count,U,1,0,0,0,R,R,U,S,U,S
+4e8a35f9f569a5,hotel,Bookings were down 26.,NONE,down,count,pp,B,1,1,0,0,R,R,B,N,U,S
+41adc5a1635721,hotel,Cancellations moved higher by 7%.,NONE,moved higher,percent,percent,U,1,0,0,0,R,R,U,S,U,S
+2c01816bcdac1a,hotel,Cancellations rose by 52.,NONE,rose,count,count,U,1,0,0,0,S,B,U,S,U,S
+f5462276a8c0f2,transport,Load factor fell by 6 percentage points.,NONE,fell by 6 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+005d568a92c5cf,transport,The reservations dropped by 44.,NONE,dropped,count,count,U,1,0,0,0,S,R,U,S,U,S
+4be5f2ea9fc03a,hotel,Bookings were down 22 due to weaker demand.,weaker demand,weaker demand,count,pp,N,0,1,0,0,R,N,N,N,S,S
+0eee05fe785664,hotel,Room rate moved higher by 10%.,NONE,moved higher,percent,percent,U,1,0,0,0,R,R,U,S,U,S
+73e5d763beba12,hotel,The bookings climbed by 10%.,NONE,climbed,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+24f0c17b2a7ab4,hotel,Cancellations were up 14%.,NONE,up,percent,percent,U,1,0,0,0,R,U,U,S,U,S
+b013a770381a83,retail,The basket value climbed by $3.,NONE,$3,USD,USD,U,1,0,0,0,S,U,U,S,U,S
+5d4003c2b74e8b,hotel,Forecast occupancy fell by 9 percentage points.,NONE,fell by 9 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+a0af00ff3b0035,hotel,Forecast occupancy was up 8 percentage points.,NONE,up 8 percentage points,pp,pp,U,1,0,0,0,R,R,U,S,U,S
+9ad4fdbe92d10e,hotel,Bookings were up 15 due to a price reduction by a rival.,competitor price cut,price reduction by a rival,count,pp,N,0,1,0,0,R,R,N,N,N,N
+172f6f6bb170a4,hotel,RevPAR fell by $9.,NONE,$9,USD,USD,U,1,0,0,0,S,R,U,S,U,S
+6c6b85f054188b,hotel,The forecast occupancy climbed by 3 percentage points.,NONE,climbed by 3 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+6896ceaf2ff2c7,retail,The orders climbed by 12%.,NONE,climbed,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+5650ed83101313,hotel,The bookings climbed by 27.,NONE,climbed,count,count,U,1,0,0,0,S,U,U,S,U,S
+39049309b1809a,retail,Basket value moved lower by $41.,NONE,$41,USD,USD,U,1,0,0,0,R,R,U,S,U,S
+207cfd497381eb,transport,Fare increased by 9%.,NONE,fare increased,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+0f664a17c5c224,hotel,The bookings dropped by 18%.,NONE,dropped,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+613c30666d67c4,hotel,RevPAR rose by $54.,NONE,$54,USD,USD,U,1,0,0,0,S,U,U,S,U,S
+d590b10551256b,hotel,Forecast occupancy decreased by 16 percentage points.,NONE,decreased by 16 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+8221b184e08586,hotel,The cancellations dropped by 13.,NONE,dropped by 13,count,count,U,1,0,0,0,S,B,U,S,U,S
+2711880ee6ea4c,hotel,Bookings were down 17%.,NONE,down,percent,percent,U,1,0,0,0,R,R,U,S,U,S
+70bd8a9c11e0cb,hotel,RevPAR was down $56.,NONE,$56,USD,USD,U,1,0,0,0,R,R,U,S,U,S
+54b33bb696e8d1,hotel,Forecast occupancy moved lower by 16 percentage points.,NONE,moved lower,pp,pp,U,1,0,0,0,R,R,U,S,U,S
+993f7dcf7c5098,hotel,A rise of 51 in cancellations was recorded.,NONE,rise of 51 in cancellations,count,count,U,1,0,0,0,R,B,U,S,U,S
+398e9cc405aca4,hotel,Cancellations increased by 3%.,NONE,increased,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+f6bb69a9005047,hotel,Room rate rose by $39.,NONE,rose by $39,USD,USD,U,1,0,0,0,S,U,U,S,U,S
+81d0cbe6957214,finance,Operating costs were up $28.,NONE,$28,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+164c6f1973f3d5,hotel,RevPAR fell by 6%.,NONE,fell by 6%,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+0fbd1e0dac34b6,hotel,Room rate rose by 18%.,NONE,rose by 18%,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+b038dc9c6e2053,hotel,Room rate moved higher by $34.,NONE,moved higher by $34,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+21254609b57327,hotel,Cancellations were up 32.,NONE,up,count,pp,B,1,1,0,0,R,B,B,N,U,S
+114a533ad4f885,retail,Conversion rate was up 15 percentage points.,NONE,up 15 percentage points,pp,pp,U,1,0,0,0,R,R,U,S,U,S
+85c5b4eb99dc2e,retail,Orders rose by 4% because of weaker demand.,weaker demand,weaker demand,percent,percent,N,0,0,1,0,S,S,N,N,S,S
+3cbcfd2b8cb36f,hotel,Room rate fell by 13%.,NONE,fell by 13%,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+977febe9cd1437,hotel,Forecast occupancy decreased by 6 percentage points.,NONE,decreased by 6 percentage points,pp,pp,U,1,0,0,0,S,B,U,S,U,S
+374011c4ae5b53,hotel,A fall of $41 in revpar was recorded.,NONE,fall of $41 in revpar,USD,USD,U,1,0,0,0,R,R,U,S,R,R
+a3975f9d5231b9,hotel,The cancellations climbed by 29.,NONE,climbed,count,count,U,1,0,0,0,S,B,U,S,U,S
+237b2a98a4d95f,hotel,Bookings were up 18 due to a competitor price cut.,competitor price cut,competitor price cut,count,pp,N,0,1,0,0,R,N,N,N,S,S
+337e2dda28166b,hotel,Bookings were up 38 due to an accelerating booking pace.,faster booking pace,accelerating booking pace,count,pp,N,0,1,0,0,R,N,N,N,S,S
+74bc4157d0bcfe,finance,Revenue increased by 5%.,NONE,increased,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+4926d9e4468dbf,hotel,Cancellations were down 52 due to a newly adopted policy.,policy introduced,newly adopted policy,count,pp,N,0,1,0,0,R,N,N,N,S,S
+26f2af55bb08ce,hotel,Room rate rose by $56.,NONE,$56,USD,USD,U,1,0,0,0,S,U,U,S,U,S
+9fcc287dfa4f35,hotel,Room rate moved higher by $24.,NONE,$24,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+5121a8c8b3b428,transport,Reservations moved lower by 52.,NONE,moved lower,count,pp,B,1,1,0,0,R,R,B,N,U,S
+9b3aeadbe9fd5e,hotel,A rise of $56 in room rate was recorded.,NONE,rise of $56 in room rate,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+89c3f63b582033,hotel,Bookings moved higher by 9%.,NONE,moved higher,percent,percent,U,1,0,0,0,R,R,U,S,U,S
+afd998c2fa7522,hotel,The bookings dropped by 42.,NONE,dropped,count,count,U,1,0,0,0,S,R,U,S,U,S
+c84d5235d87134,transport,Reservations were up 27 due to a price reduction by a rival.,competitor price cut,price reduction by a rival,count,pp,N,0,1,0,0,R,R,N,N,S,S
+d95ed4a0d831e2,hotel,Forecast occupancy moved higher by 11 percentage points.,NONE,moved higher,pp,pp,U,1,0,0,0,R,R,U,S,U,S
+7f3c16bf667e0f,transport,Fare rose by 4%.,NONE,rose,percent,percent,U,1,0,0,0,S,R,U,S,U,S
+0e71858c0aa882,transport,Reservations were up 17 due to a newly introduced policy.,policy introduced,newly introduced policy,count,pp,N,0,1,0,0,R,N,N,N,S,S
+6fc04aa389afbb,hotel,Forecast occupancy decreased by 2 percentage points.,NONE,decreased by 2 percentage points,pp,pp,U,1,0,0,0,S,B,U,S,U,S
+88a11552b9ed3a,hotel,Bookings moved higher by 12%.,NONE,moved higher,percent,percent,U,1,0,0,0,R,R,U,S,U,S
+0631a355a80247,hotel,A fall of 13 in cancellations was recorded.,NONE,fall of 13 in cancellations,count,count,U,1,0,0,0,R,B,U,S,U,S
+798e9e1f1935d6,hotel,The revpar climbed by 4%.,NONE,climbed,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+55db5ec45edc34,hotel,RevPAR increased by $26.,NONE,$26,USD,USD,U,1,0,0,0,S,U,U,S,U,S
+304d6f04745b6c,hotel,Cancellations were down 28 due to an added group booking.,group booking added,added group booking,count,pp,N,0,1,0,0,R,N,N,N,S,S
+d4ad3ad280c695,finance,Operating costs were up $8.,NONE,$8,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+7059f9808d8be3,hotel,Forecast occupancy rose by 5 percentage points.,NONE,rose by 5 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+ce9ea1d3aef766,transport,Load factor decreased by 11 percentage points.,NONE,decreased by 11 percentage points,pp,pp,U,1,0,0,0,S,R,U,S,U,S
+3adf3b9e075670,hotel,Room rate was up 18%.,NONE,up,percent,percent,U,1,0,0,0,R,U,U,S,U,S
+ea108f54ab893e,hotel,Cancellations moved lower by 18% due to worsening weather.,severe weather,worsening weather,percent,pp,N,0,1,0,0,R,S,N,N,S,S
+93e0087e6a7153,hotel,RevPAR decreased by 15%.,NONE,decreased by 15%,percent,percent,U,1,0,0,0,S,U,U,S,U,S
+b9318bb25b03ca,hotel,Bookings fell by 43.,NONE,fell by 43,count,count,U,1,0,0,0,S,R,U,S,U,S
+c6e0653a5f2084,hotel,A fall of $8 in room rate was recorded.,NONE,fall of $8 in room rate,USD,USD,U,1,0,0,0,R,U,U,S,U,S
+512db5ade306b4,retail,Conversion rate was up 4 percentage points.,NONE,up 4 percentage points,pp,pp,U,1,0,0,0,R,R,U,S,U,S
+a494249e497aa6,hotel,Cancellations increased by 20.,NONE,increased,count,count,U,1,0,0,0,S,B,U,S,U,S
