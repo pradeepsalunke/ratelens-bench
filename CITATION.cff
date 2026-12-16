@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use the benchmark, cite this version. Report the model and evaluation split."
+title: "RateLens-Bench: Checking numbers and reasons in business explanations"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: "Salunke"
+    given-names: "Pradeep"
+repository-code: "https://github.com/pradeepsalunke/ratelens-bench"
+license: CC-BY-4.0
+keywords:
+  - explanation verification
+  - revenue management
+  - numerical reasoning
+  - language models
+abstract: "A synthetic benchmark of paired claims and decision records in hotel revenue management and three related sectors. Includes local model outputs, error injections, signed comparison rules and reproducible diagnostics."
