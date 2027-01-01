@@ -6,13 +6,27 @@
 
 The dataset contains **450 synthetic records** and 900 paired statements. Hotels account for 360 records across five metrics and nine reason families. Retail, finance and transportation add 90 exploratory records. A separate set of **810 model-generated explanations** lets researchers study errors that were never injected.
 
+## Version 1.2.0 · Matched hotel explanations
+
+On the same 211 facts, the local 30B verifier with the boundary rule got **333/422 (78.9%)** correct on templates and **232/422 (55.0%)** on model-written prose. Deferrals counted as misses. The difference comprises 94 more deferrals and seven more wrong answers.
+
+The [matched comparison](transfer/README.md) includes all 450 main screening decisions, 211 pairs of notes and templates, the original and edited logs, saved extractions and 422 rows of local and hosted predictions. The labels depend on an AI screen. Two people audited a sample of that screen. Individual human responses remain private.
+
+Run the replay offline from the repository root with Python 3.9 or later.
+
+~~~sh
+python3 -B transfer/replay.py
+~~~
+
+[Screen decisions](transfer/screening.jsonl) · [Text pairs and logs](transfer/pairs.jsonl) · [Verdicts](transfer/verdicts.csv) · [How to cite](#how-to-cite)
+
 ## Version 1.1.0 · Larger models and error analysis
 
 The [updated evaluation](supplement/README.md) preserves the original test set. It includes two judges given the same coded inputs as the rules, a 30B generator and extractor, [precision and recall](supplement/classes.csv), [risk–coverage curves](supplement/risk-coverage.png) and an [audit of the 87 original false alarms](supplement/false-alarms.csv).
 
 On 810 test statements, 30B extraction with a post-hoc reason boundary check gave **771 exact labels (95.2%)**, seven false alarms on 405 clean claims and 27 reviews. The same extractor without that check scored 85.6%. A control programmed for all six known sentence forms scored 97.4%, the best result here. The templates make this an easier problem than verifying unrestricted prose.
 
-Run `python3 -B -m unittest discover -s supplement -v` and `python3 -B supplement/analyze.py` for the new tables. The historical results below use the original v1.0.0 protocol. The supplementary audit separates presentation failures from observable factual errors. Independent human validation remains pending.
+Run `python3 -B -m unittest discover -s supplement -v` and `python3 -B supplement/analyze.py` for the new tables. The historical results below use the original v1.0.0 protocol. The supplementary audit separates presentation failures from observable factual errors.
 
 ## Start here
 
@@ -63,14 +77,14 @@ Each model wrote one explanation per test record under a copy-and-compute prompt
 | Qwen3-4B-Instruct-2507, 4-bit | 91 (22.5%) | 110 | 0 | 151 |
 | SmolLM2-1.7B-Instruct | 292 (72.1%) | 130 | 80 | 336 |
 
-These are synthetic, template-based stress tests. Labels are programmatic, and independent human review remains outstanding. No employer or customer records were used. The benchmark measures agreement with a log. It cannot identify a real-world cause or estimate hotel revenue impact.
+These are synthetic, template-based stress tests. Labels are programmatic. Human review covered a sample. No employer or customer records were used. The benchmark measures agreement with a log. It cannot identify a real-world cause or estimate hotel revenue impact.
 
 ## How to cite
 
-Pradeep Salunke (2026). *RateLens-Bench: Checking Numbers and Reasons in Business Explanations*. Dataset and evaluation code, version 1.1.0.
+Pradeep Salunke (2026). *RateLens-Bench: Checking Numbers and Reasons in Business Explanations*. Dataset and evaluation code, version 1.2.0.
 
 Use [BibTeX](HOW_TO_CITE.bib) or [CITATION.cff](CITATION.cff). Report the split, model revision, prompt condition and handling of reviews. Please cite the model creators separately when using their models.
 
 ## License and attribution
 
-© 2026 Pradeep Salunke. Original benchmark data and text are available under [CC BY 4.0](LICENSE-DATA.txt). Give credit, link to [the license](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. Code in `src/` and `tests/` is available under [MIT](LICENSE). These grants apply to rights held by the contributor. Third-party models and libraries retain their own terms. Model weights are excluded. [Model sources and acknowledgments](docs/REPRODUCE.md#model-provenance).
+© 2026 Pradeep Salunke. Original benchmark data and text are available under [CC BY 4.0](LICENSE-DATA.txt). Give credit, link to [the license](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. Original evaluation and replay code is available under [MIT](LICENSE). These grants apply to rights held by the contributor. Third-party models and libraries retain their own terms. Model weights are excluded. [Model sources and acknowledgments](docs/REPRODUCE.md#model-provenance).
